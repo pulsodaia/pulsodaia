@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:12:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:41:26 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Monitoramento de IA em cibersegurança: Desafios na reprodução de vulnerabilidades</title>
+      <link>https://pulsodaia.com.br/feed/monitoramento-de-ia-em-ciberseguranca-desafios-na-reproducao-de-vulnerabilidades/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/monitoramento-de-ia-em-ciberseguranca-desafios-na-reproducao-de-vulnerabilidades/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:33:58 GMT</pubDate>
+      <description>Estudo no arXiv aponta falhas em métodos atuais de avaliação de agentes de IA para tarefas de cibersegurança.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2611.38092">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Novo Benchmark Avalia Geração de Imagens com Textos Longos e Complexos</title>
+      <link>https://pulsodaia.com.br/feed/novo-benchmark-avalia-geracao-de-imagens-com-textos-longos-e-complexos/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/novo-benchmark-avalia-geracao-de-imagens-com-textos-longos-e-complexos/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:33:46 GMT</pubDate>
+      <description>Pesquisadores lançam ferramenta para testar modelos de IA em cenários realistas de design.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2611.38066">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Hugging Face Revela Estado do Código Aberto em IA: A Ascensão dos Modelos de Linguagem Grandes</title>
+      <link>https://pulsodaia.com.br/feed/hugging-face-revela-estado-do-codigo-aberto-em-ia-a-ascensao-dos-modelos-de-ling/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/hugging-face-revela-estado-do-codigo-aberto-em-ia-a-ascensao-dos-modelos-de-ling/</guid>
+      <pubDate>Tue, 01 Dec 2026 10:33:34 GMT</pubDate>
+      <description>Plataforma de IA de código aberto continua a ser um pilar para o desenvolvimento e a colaboração global.</description>
+      <category>ANALISE</category>
+      <source url="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face</source>
+    </item>
     <item>
       <title>Olmicro: Modelos Híbridos de IA Eficientes e Abertos Lançados pela Hugging Face</title>
       <link>https://pulsodaia.com.br/feed/olmicro-modelos-hibridos-de-ia-eficientes-e-abertos-lancados-pela-hugging-face/</link>
@@ -430,33 +457,6 @@
       <description>A confiança em sistemas digitais é testada, com alertas de segurança e infraestrutura em risco.</description>
       <category>ANALISE</category>
       <source url="https://www.theverge.com/tech/1039851/major-tech-outages">The Verge AI</source>
-    </item>
-    <item>
-      <title>Data Centers: O Novo Alvo da Crítica à Big Tech</title>
-      <link>https://pulsodaia.com.br/feed/data-centers-o-novo-alvo-da-critica-a-big-tech/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/data-centers-o-novo-alvo-da-critica-a-big-tech/</guid>
-      <pubDate>Sun, 22 Nov 2026 23:29:15 GMT</pubDate>
-      <description>A infraestrutura por trás da IA, antes invisível, agora atrai escrutínio público e regulatório.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>OpenAI Debate Limites para o Desenvolvimento de IA: A Medida da Velocidade</title>
-      <link>https://pulsodaia.com.br/feed/openai-debate-limites-para-o-desenvolvimento-de-ia-a-medida-da-velocidade/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/openai-debate-limites-para-o-desenvolvimento-de-ia-a-medida-da-velocidade/</guid>
-      <pubDate>Sun, 22 Nov 2026 23:29:05 GMT</pubDate>
-      <description>O debate sobre desacelerar avanços em inteligência artificial ganha contornos técnicos e práticos.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Agentes de IA para Codificação Falham em Fluxo de Trabalho Real, Apesar de Bom Desempenho em Testes Isolados</title>
-      <link>https://pulsodaia.com.br/feed/agentes-de-ia-para-codificacao-falham-em-fluxo-de-trabalho-real-apesar-de-bom-de/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/agentes-de-ia-para-codificacao-falham-em-fluxo-de-trabalho-real-apesar-de-bom-de/</guid>
-      <pubDate>Sun, 22 Nov 2026 17:43:19 GMT</pubDate>
-      <description>Novos testes em ambiente simulado revelam limitações significativas na autonomia e na conclusão de tarefas complexas por modelos de IA.</description>
-      <category>ANALISE</category>
-      <source url="https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/">The Decoder</source>
     </item>
   </channel>
 </rss>
