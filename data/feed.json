@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-02T10:35:37.974Z",
+  "generated_at": "2026-12-03T14:53:47.212Z",
   "articles": [
+    {
+      "slug": "eva-bench-amplia-alcance-avaliacao-de-modelos-ganha-nuances-linguisticas",
+      "headline": "EVA-Bench Amplia Alcance: Avaliação de Modelos Ganha Nuances Linguísticas",
+      "subtitle": "Novas métricas de desempenho em modelos de linguagem revelam limitações que testes focados apenas em inglês podem mascarar.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "category": "opensource",
+      "tags": [
+        "eva-bench",
+        "modelos de linguagem",
+        "avaliação de ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "written_at": "2026-12-03T14:53:47.136Z",
+      "quality_score": 0.88,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "molmoweb-2-agentes-visuais-de-navegacao-na-web-evoluem-com-aprendizado-por-refor",
+      "headline": "MolmoWeb 2: Agentes Visuais de Navegação na Web Evoluem com Aprendizado por Reforço",
+      "subtitle": "Nova versão do modelo visa aprimorar a autonomia de IAs em tarefas online.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "opensource",
+      "tags": [
+        "agentes de ia",
+        "aprendizado por reforço",
+        "navegação web"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 02 Dec 2026 15:59:23 GMT",
+      "written_at": "2026-12-03T14:53:36.813Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "visionpsy2-modelos-de-linguagem-visual-menores-chegam-para-dispositivos",
+      "headline": "VisionPsy2: Modelos de Linguagem Visual Menores Chegam para Dispositivos",
+      "subtitle": "A busca por inteligência artificial mais acessível e eficiente em hardware limitado ganha um novo capítulo.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "opensource",
+      "tags": [
+        "vlm",
+        "on-device",
+        "ia acessivel"
+      ],
+      "read_time_min": 3,
+      "published_at": "Thu, 03 Dec 2026 05:01:31 GMT",
+      "written_at": "2026-12-03T14:53:26.948Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.gif"
+    },
     {
       "slug": "dr-tulu-2-agente-de-pesquisa-profunda-de-codigo-aberto-treinado-em-ambientes-sim",
       "headline": "DR Tulu 2: Agente de pesquisa profunda de código aberto treinado em ambientes simulados",
