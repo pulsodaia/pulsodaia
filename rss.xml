@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:00:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:17:01 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Nvidia Admite Falhas Internas em Documento da SEC; Investigação sobre Liderança Continua</title>
+      <link>https://pulsodaia.com.br/feed/nvidia-admite-falhas-internas-em-documento-da-sec-investigacao-sobre-lideranca-c/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/nvidia-admite-falhas-internas-em-documento-da-sec-investigacao-sobre-lideranca-c/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:09:43 GMT</pubDate>
+      <description>A gigante dos chips atribui atraso em relatório trimestral a problemas na "cultura corporativa".</description>
+      <category>ANALISE</category>
+      <source url="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">TechCrunch AI</source>
+    </item>
+    <item>
+      <title>ModelContext Protocol Atualiza Ferramentas de Servidor para IA</title>
+      <link>https://pulsodaia.com.br/feed/modelcontext-protocol-atualiza-ferramentas-de-servidor-para-ia/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/modelcontext-protocol-atualiza-ferramentas-de-servidor-para-ia/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:09:31 GMT</pubDate>
+      <description>Nova versão consolida pacotes e aprimora funcionalidades para desenvolvedores brasileiros.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0">MCP Spec</source>
+    </item>
+    <item>
+      <title>Claude Code 2.1.337 Melhora Interação e Integração de Plugins para Desenvolvedores</title>
+      <link>https://pulsodaia.com.br/feed/claude-code-2-1-337-melhora-interacao-e-integracao-de-plugins-para-desenvolvedor/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/claude-code-2-1-337-melhora-interacao-e-integracao-de-plugins-para-desenvolvedor/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:09:21 GMT</pubDate>
+      <description>Atualização foca em usabilidade e novas formas de adicionar funcionalidades, simplificando o fluxo de trabalho.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Claude Code</source>
+    </item>
     <item>
       <title>O Custo da Computação: A Barreira Real Para a IA Desenfreada</title>
       <link>https://pulsodaia.com.br/feed/o-custo-da-computacao-a-barreira-real-para-a-ia-desenfreada/</link>
@@ -430,33 +457,6 @@
       <description>A visão do CEO da gigante de chips sobre liderança e estrutura corporativa em um momento crítico para a empresa.</description>
       <category>FOUNDERS</category>
       <source url="https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Nvidia: Crítica de Yale Questiona o Verdadeiro Benefício para o Poder Industrial dos EUA</title>
-      <link>https://pulsodaia.com.br/feed/nvidia-critica-de-yale-questiona-o-verdadeiro-beneficio-para-o-poder-industrial-/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/nvidia-critica-de-yale-questiona-o-verdadeiro-beneficio-para-o-poder-industrial-/</guid>
-      <pubDate>Wed, 25 Nov 2026 02:09:03 GMT</pubDate>
-      <description>O retorno de Jensen Huang ao comando da Nvidia levanta preocupações sobre a exposição a litígios e o fornecimento de tecnologia avançada a adversários.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Claude Code 2.1.332: Novas Habilidades e Controle Refinado para Desenvolvedores de IA</title>
-      <link>https://pulsodaia.com.br/feed/claude-code-2-1-332-novas-habilidades-e-controle-refinado-para-desenvolvedores-d/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/claude-code-2-1-332-novas-habilidades-e-controle-refinado-para-desenvolvedores-d/</guid>
-      <pubDate>Wed, 25 Nov 2026 02:08:52 GMT</pubDate>
-      <description>Atualização do Claude Code introduz funcionalidades que prometem maior integração e segurança em fluxos de trabalho de IA.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://github.com/anthropics/claude-code/releases/tag/v2.1.332">Claude Code</source>
-    </item>
-    <item>
-      <title>IA sem treinamento monitora batimentos cardíacos por vídeo com precisão inédita</title>
-      <link>https://pulsodaia.com.br/feed/ia-sem-treinamento-monitora-batimentos-cardiacos-por-video-com-precisao-inedita/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-sem-treinamento-monitora-batimentos-cardiacos-por-video-com-precisao-inedita/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:23:46 GMT</pubDate>
-      <description>Nova abordagem promete avanço em telemedicina e wearables no Brasil.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://arxiv.org/abs/2611.28185">ArXiv cs.AI</source>
     </item>
   </channel>
 </rss>

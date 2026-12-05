@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-04T18:53:18.788Z",
+  "generated_at": "2026-12-05T13:09:43.523Z",
   "articles": [
+    {
+      "slug": "nvidia-admite-falhas-internas-em-documento-da-sec-investigacao-sobre-lideranca-c",
+      "headline": "Nvidia Admite Falhas Internas em Documento da SEC; Investigação sobre Liderança Continua",
+      "subtitle": "A gigante dos chips atribui atraso em relatório trimestral a problemas na \"cultura corporativa\".",
+      "eyebrow_category": "ANALISE",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "category": "mercado",
+      "tags": [
+        "nvidia",
+        "sec",
+        "governança corporativa"
+      ],
+      "read_time_min": 3,
+      "published_at": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "written_at": "2026-12-05T13:09:43.445Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "modelcontext-protocol-atualiza-ferramentas-de-servidor-para-ia",
+      "headline": "ModelContext Protocol Atualiza Ferramentas de Servidor para IA",
+      "subtitle": "Nova versão consolida pacotes e aprimora funcionalidades para desenvolvedores brasileiros.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "MCP Spec",
+      "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+      "category": "claude-code",
+      "tags": [
+        "mcp",
+        "servidores de ia",
+        "desenvolvimento de ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "2026-12-05T09:08:24Z",
+      "written_at": "2026-12-05T13:09:31.790Z",
+      "quality_score": 0.88,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "claude-code-2-1-337-melhora-interacao-e-integracao-de-plugins-para-desenvolvedor",
+      "headline": "Claude Code 2.1.337 Melhora Interação e Integração de Plugins para Desenvolvedores",
+      "subtitle": "Atualização foca em usabilidade e novas formas de adicionar funcionalidades, simplificando o fluxo de trabalho.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Claude Code",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "category": "claude-code",
+      "tags": [
+        "claude code",
+        "anthropic",
+        "desenvolvimento de ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "2026-12-04T19:25:32Z",
+      "written_at": "2026-12-05T13:09:21.508Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.jpg"
+    },
     {
       "slug": "o-custo-da-computacao-a-barreira-real-para-a-ia-desenfreada",
       "headline": "O Custo da Computação: A Barreira Real Para a IA Desenfreada",
