@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-06T21:46:35.003Z",
+  "generated_at": "2026-12-07T14:57:59.967Z",
   "articles": [
+    {
+      "slug": "swo-nova-abordagem-otimiza-agentes-de-ia-para-autoaprimoramento",
+      "headline": "SWO: Nova Abordagem Otimiza Agentes de IA para Autoaprimoramento",
+      "subtitle": "Pesquisadores apresentam um framework que promete reduzir a intervenção humana na correção de falhas de sistemas de IA complexos.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.06334",
+      "category": "research",
+      "tags": [
+        "agentes de ia",
+        "otimizacao",
+        "autoaprimoramento"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-07T14:57:59.923Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "modelos-de-linguagem-gigantes-autonomia-em-analise-de-decisao-depende-da-execuca",
+      "headline": "Modelos de Linguagem Gigantes: Autonomia em Análise de Decisão Depende da Execução",
+      "subtitle": "Um estudo no arXiv revela que a capacidade de LLMs em resolver problemas complexos de tomada de decisão varia drasticamente dependendo de como a computação é realizada.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.06327",
+      "category": "research",
+      "tags": [
+        "llm",
+        "analise de decisao",
+        "pesquisa ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-07T14:57:50.189Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "agentes-de-ia-personalizados-falham-em-captar-preferencias-implicitas",
+      "headline": "Agentes de IA Personalizados Falham em Captar Preferências Implícitas",
+      "subtitle": "Assistentes virtuais demonstram dificuldade em adaptar-se a mudanças sutis nas necessidades do usuário, mesmo com avanços em modelos de linguagem.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.06323",
+      "category": "research",
+      "tags": [
+        "ia",
+        "agentes de ia",
+        "personalização"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 07 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-07T14:57:39.562Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "procurador-geral-dos-eua-defende-nvidia-contra-acusacoes-criminais",
       "headline": "Procurador Geral dos EUA defende Nvidia contra acusações criminais",

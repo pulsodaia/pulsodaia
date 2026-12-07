@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:20:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:05:50 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>SWO: Nova Abordagem Otimiza Agentes de IA para Autoaprimoramento</title>
+      <link>https://pulsodaia.com.br/feed/swo-nova-abordagem-otimiza-agentes-de-ia-para-autoaprimoramento/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/swo-nova-abordagem-otimiza-agentes-de-ia-para-autoaprimoramento/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:57:59 GMT</pubDate>
+      <description>Pesquisadores apresentam um framework que promete reduzir a intervenção humana na correção de falhas de sistemas de IA complexos.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://arxiv.org/abs/2612.06334">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Modelos de Linguagem Gigantes: Autonomia em Análise de Decisão Depende da Execução</title>
+      <link>https://pulsodaia.com.br/feed/modelos-de-linguagem-gigantes-autonomia-em-analise-de-decisao-depende-da-execuca/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/modelos-de-linguagem-gigantes-autonomia-em-analise-de-decisao-depende-da-execuca/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:57:50 GMT</pubDate>
+      <description>Um estudo no arXiv revela que a capacidade de LLMs em resolver problemas complexos de tomada de decisão varia drasticamente dependendo de como a computação é realizada.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.06327">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Agentes de IA Personalizados Falham em Captar Preferências Implícitas</title>
+      <link>https://pulsodaia.com.br/feed/agentes-de-ia-personalizados-falham-em-captar-preferencias-implicitas/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/agentes-de-ia-personalizados-falham-em-captar-preferencias-implicitas/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:57:39 GMT</pubDate>
+      <description>Assistentes virtuais demonstram dificuldade em adaptar-se a mudanças sutis nas necessidades do usuário, mesmo com avanços em modelos de linguagem.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.06323">ArXiv cs.AI</source>
+    </item>
     <item>
       <title>Procurador Geral dos EUA defende Nvidia contra acusações criminais</title>
       <link>https://pulsodaia.com.br/feed/procurador-geral-dos-eua-defende-nvidia-contra-acusacoes-criminais/</link>
@@ -430,33 +457,6 @@
       <description>Pesquisa no arXiv propõe método para selecionar as melhores respostas geradas por modelos de linguagem.</description>
       <category>RESEARCH</category>
       <source url="https://arxiv.org/abs/2611.33161">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>Context Scaling: Nova Fronteira para Escalar Sistemas de IA</title>
-      <link>https://pulsodaia.com.br/feed/context-scaling-nova-fronteira-para-escalar-sistemas-de-ia/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/context-scaling-nova-fronteira-para-escalar-sistemas-de-ia/</guid>
-      <pubDate>Thu, 26 Nov 2026 07:51:23 GMT</pubDate>
-      <description>Pesquisa no arXiv aponta para otimização da capacidade de sistemas de IA em lidar com informações contextuais.</description>
-      <category>RESEARCH</category>
-      <source url="https://arxiv.org/abs/2611.33160">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>Nvidia Libera Modelo Nemotron 3.5 Parse para Desenvolvimento Aberto e Otimização</title>
-      <link>https://pulsodaia.com.br/feed/nvidia-libera-modelo-nemotron-3-5-parse-para-desenvolvimento-aberto-e-otimizacao/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/nvidia-libera-modelo-nemotron-3-5-parse-para-desenvolvimento-aberto-e-otimizacao/</guid>
-      <pubDate>Thu, 26 Nov 2026 07:51:10 GMT</pubDate>
-      <description>Novas capacidades de processamento de linguagem prometem acelerar a adoção de IA em empresas brasileiras.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin">Hugging Face</source>
-    </item>
-    <item>
-      <title>S&amp;P Avalia Rebaixamento de Crédito da Nvidia por Riscos de Governança e "Key Man"</title>
-      <link>https://pulsodaia.com.br/feed/s-p-avalia-rebaixamento-de-credito-da-nvidia-por-riscos-de-governanca-e-key-man/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/s-p-avalia-rebaixamento-de-credito-da-nvidia-por-riscos-de-governanca-e-key-man/</guid>
-      <pubDate>Wed, 25 Nov 2026 23:02:05 GMT</pubDate>
-      <description>Agência de classificação de risco considera a dependência excessiva em Jensen Huang um fator para a possível redução da nota.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">TechCrunch AI</source>
     </item>
   </channel>
 </rss>

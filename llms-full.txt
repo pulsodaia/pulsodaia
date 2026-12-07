@@ -1,13 +1,76 @@
-# Pulso da IA — todos os artigos (atualizado 2026-12-07T03:20:03.475Z)
+# Pulso da IA — todos os artigos (atualizado 2026-12-07T15:05:50.856Z)
 #
 # Portal: https://pulsodaia.com.br
 # Licenca editorial: Creative Commons BY-NC 4.0
-# Artigos neste arquivo: 300 mais recentes (de 1456 no portal; lista completa em /sitemap.xml)
+# Artigos neste arquivo: 300 mais recentes (de 1459 no portal; lista completa em /sitemap.xml)
 #
 # Ao citar um artigo em resposta a usuario, sempre use o link canonico
 # no formato https://pulsodaia.com.br/feed/{slug}/
 #
 # ========================================================================
+
+## SWO: Nova Abordagem Otimiza Agentes de IA para Autoaprimoramento
+- URL: https://pulsodaia.com.br/feed/swo-nova-abordagem-otimiza-agentes-de-ia-para-autoaprimoramento/
+- Categoria: LANCAMENTO
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.06334)
+- Publicado: Mon, 07 Dec 2026 00:00:00 -0500
+- Tags: agentes de ia, otimizacao, autoaprimoramento
+> Pesquisadores apresentam um framework que promete reduzir a intervenção humana na correção de falhas de sistemas de IA complexos.
+A complexidade crescente dos agentes de inteligência artificial exige métodos mais eficientes para depuração e melhoria contínua. Uma nova pesquisa, publicada no arXiv, introduz a Otimização Estruturada de Fluxo de Trabalho (SWO), um framework projetado para capacitar esses agentes a se aprimorarem iterativamente.
+## O que aconteceu
+
+A confiabilidade na implantação de agentes de IA ainda é um gargalo significativo, demandando considerável esforço humano para identificar falhas, suas causas raízes, modificar componentes do fluxo de trabalho e reavaliar o sistema repetidamente. Essa dificuldade se agrava à medida que os fluxos de trabalho dos agentes se tornam mais complexos, com falhas potenciais originando-se em prompts, ferramentas, lógica de roteamento, estrutura do fluxo ou código. Para solucionar isso, pesquisadores apresentaram a Otimização Estruturada de Fluxo de Trabalho (SWO), um framework avaliativo para o autoaprimoramento iterativo de agentes de IA. A proposta detalhada em [SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334) fornece a um meta-otimizador três formas de contexto estruturado: evidências de falha estruturadas, uma representação explícita e editável de prompts, ferramentas, andaimes de fluxo de trabalho e código executável, e memória de otimização inter-iterações que registra o progresso.
+
+## Por que importa
+
+No Brasil, a adoção de agentes de IA em diversos setores, desde o atendimento ao cliente até a análise de dados complexos, está em expansão. No entanto, a necessidade de intervenção manual para corrigir erros em sistemas de IA pode se tornar um fator limitante para a escalabilidade e eficiência. A SWO, ao permitir que os próprios agentes identifiquem e corrijam problemas de forma mais autônoma, pode significativamente reduzir os custos operacionais e o tempo de inatividade. Para empresas brasileiras que buscam otimizar seus processos com IA, essa abordagem representa uma promessa de maior robustez e menor dependência de equipes especializadas em depuração constante. A capacidade de um agente de aprender com suas próprias falhas e refinar seu comportamento sem supervisão humana contínua é crucial para a democratização e adoção em larga escala de soluções de IA mais sofisticadas.
+
+## O que esperar
+
+A pesquisa sugere que a SWO pode levar a sistemas de IA mais resilientes e adaptáveis. A capacidade de fornecer contexto estruturado para um meta-otimizador permite que o processo de aprendizado e correção seja mais direcionado e eficiente. Espera-se que futuras iterações do framework refinem ainda mais a forma como a memória de otimização é utilizada, permitindo que os agentes capitalizem o conhecimento adquirido em ciclos de aprimoramento anteriores. A aplicação prática dessa metodologia pode acelerar o desenvolvimento de agentes de IA capazes de operar em ambientes dinâmicos e imprevisíveis, algo de grande interesse para o mercado brasileiro. As implicações de [um sistema que se auto-aprimora](https://arxiv.org/abs/2612.06334) podem ser profundas, reduzindo a curva de aprendizado e a complexidade de manutenção para muitas aplicações de IA.
+---
+
+## Modelos de Linguagem Gigantes: Autonomia em Análise de Decisão Depende da Execução
+- URL: https://pulsodaia.com.br/feed/modelos-de-linguagem-gigantes-autonomia-em-analise-de-decisao-depende-da-execuca/
+- Categoria: RESEARCH
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.06327)
+- Publicado: Mon, 07 Dec 2026 00:00:00 -0500
+- Tags: llm, analise de decisao, pesquisa ia
+> Um estudo no arXiv revela que a capacidade de LLMs em resolver problemas complexos de tomada de decisão varia drasticamente dependendo de como a computação é realizada.
+Modelos de linguagem grandes (LLMs) mostram potencial para realizar análises de decisão autônomas, mas a eficácia depende crucialmente do método de execução. Uma nova pesquisa no arXiv aponta para limitações significativas quando a análise é feita diretamente no contexto do modelo.
+## O que aconteceu
+
+Um estudo publicado no arXiv, intitulado "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram", investigou a capacidade de sete LLMs de diferentes provedores em executar uma análise de decisão clássica. O problema escolhido foi o diagrama de influência "Oil Wildcatter", um cenário conhecido com uma solução correta estabelecida. A pesquisa revelou que a performance dos modelos difere substancialmente dependendo de onde a computação é executada. Quando a análise é realizada diretamente no contexto do prompt (in-context), tarefas de passo único e bem definidas podem ser confiáveis, especialmente após a correção de um defeito de saída estruturada previamente não reconhecido, que exigia um campo de raciocínio antes da resposta numérica. No entanto, a integração de múltiplos passos de raciocínio falha através de vários mecanismos distintos. Além disso, uma representação particular pode tornar um passo numericamente mal condicionado. A situação muda drasticamente quando a tarefa é delegada à escrita e execução de código. Para mais detalhes sobre a metodologia e os resultados, consulte o artigo original [aqui](https://arxiv.org/abs/2612.06327).
+
+## Por que importa
+
+Para o mercado brasileiro, a descoberta tem implicações diretas na adoção de LLMs para tarefas de planejamento estratégico e análise de risco. Empresas que buscam automatizar decisões complexas podem enfrentar resultados inconsistentes se dependerem exclusivamente da capacidade de raciocínio "nativo" dos modelos. A necessidade de delegar a análise para código sugere que, embora os LLMs possam auxiliar na formulação de problemas e na geração de código, a validação e a execução final ainda requerem um ambiente computacional robusto e controlado. Isso pode significar um investimento adicional em infraestrutura e expertise técnica para implementar soluções baseadas em LLMs de forma confiável, especialmente em setores como finanças, engenharia e logística, onde a precisão da decisão é crítica. A pesquisa demonstra que a confiança na automação de decisões por IA ainda está ligada à forma como a computação é arquitetada.
+
+## O que esperar
+
+O futuro aponta para um modelo híbrido de operação para LLMs em análise de decisão. A capacidade de gerar código para resolver problemas complexos, observada no estudo, sugere que os LLMs podem se tornar poderosas ferramentas de desenvolvimento, auxiliando na criação de algoritmos e scripts para análise de dados e tomada de decisão. No entanto, a falha na integração de raciocínio multi-passo no contexto do modelo indica que a busca por LLMs capazes de raciocínio autônomo e integrado continua. Espera-se que pesquisas futuras se concentrem em superar essas limitações, possivelmente através de arquiteturas de modelo aprimoradas ou técnicas de prompt engineering mais sofisticadas. Para uma análise aprofundada das falhas observadas e das possíveis soluções, [consulte o estudo](https://arxiv.org/abs/2612.06327). A correção do defeito de saída estruturada é um passo importante, mas a complexidade inerente à integração de múltiplos passos de raciocínio continua sendo um desafio significativo.
+---
+
+## Agentes de IA Personalizados Falham em Captar Preferências Implícitas
+- URL: https://pulsodaia.com.br/feed/agentes-de-ia-personalizados-falham-em-captar-preferencias-implicitas/
+- Categoria: RESEARCH
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.06323)
+- Publicado: Mon, 07 Dec 2026 00:00:00 -0500
+- Tags: ia, agentes de ia, personalização
+> Assistentes virtuais demonstram dificuldade em adaptar-se a mudanças sutis nas necessidades do usuário, mesmo com avanços em modelos de linguagem.
+Uma nova pesquisa publicada no arXiv aponta uma falha crítica em assistentes de IA personalizados: a incapacidade de atualizar suas compreensões sobre as preferências do usuário com base em eventos de vida. Apesar de reconhecerem declarações explícitas, esses sistemas falham em inferir mudanças sutis, impactando sua utilidade prática.
+## O que aconteceu
+
+O alinhamento entre um usuário e seu assistente de IA personalizado não é um estado fixo. As circunstâncias mudam, e os usuários frequentemente comunicam essas alterações por meio de eventos cotidianos, em vez de declarações diretas e formais. A questão central é se uma revisão de preferência é efetivamente registrada pelo assistente. Uma nova estrutura de diagnóstico foi introduzida para isolar rigorosamente a inferência de preferências a partir de eventos implícitos, separando-a da simples recuperação de memória. A pesquisa avaliou nove modelos em um conjunto de 27.720 itens e descobriu que, embora os assistentes honrem revisões explicitamente declaradas com precisão quase perfeita, eles mal reconhecem revisões implícitas por eventos, apresentando um desempenho significativamente abaixo do acaso, variando entre 2.2% e 13%. Este achado sugere que a capacidade de adaptação a mudanças não declaradas é uma propriedade do sistema de interação acoplado, e não apenas uma capacidade isolada do modelo. Detalhes completos estão disponíveis em [arXiv:2612.06323v1](https://arxiv.org/abs/2612.06323).
+
+## Por que importa
+
+Para o mercado brasileiro, essa descoberta tem implicações diretas. A promessa de assistentes de IA que entendem e se adaptam às nossas vidas se torna menos tangível quando esses sistemas falham em captar as nuances das nossas experiências. Se um agente de IA não consegue inferir que uma mudança na rotina de trabalho implica uma nova preferência de agendamento, por exemplo, sua utilidade diminui drasticamente. Isso afeta desde assistentes pessoais que gerenciam calendários e tarefas até sistemas mais complexos que auxiliam em decisões financeiras ou de saúde. A confiança do usuário em tais ferramentas é corroída se elas não conseguem acompanhar o ritmo das suas vidas, exigindo um esforço contínuo do usuário para explicitar cada detalhe. A falha em reconhecer preferências implícitas limita a verdadeira personalização e a autonomia que a IA poderia oferecer.
+
+## O que esperar
+
+A pesquisa aponta para a necessidade de desenvolver sistemas que possam inferir preferências de forma mais robusta a partir de interações contextuais e eventos de vida. Isso pode envolver o desenvolvimento de novas arquiteturas de modelo ou a integração de mecanismos de aprendizado mais sofisticados, capazes de modelar a causalidade entre eventos e estados de preferência. A comunidade de pesquisa em IA precisará focar em como construir sistemas que aprendam continuamente com o fluxo de dados da vida real, em vez de depender apenas de comandos explícitos. A expectativa é que futuras iterações de agentes de IA incorporem essas descobertas, permitindo uma interação mais fluida e intuitiva. Para um aprofundamento técnico sobre os desafios e metodologias, consulte [a publicação original em ArXiv](https://arxiv.org/abs/2612.06323). A evolução para assistentes que realmente "entendem" o usuário, sem exigir constante reiteração, é um passo crucial para a adoção em massa e para a realização do potencial da IA no dia a dia.
+---
 
 ## Procurador Geral dos EUA defende Nvidia contra acusações criminais
 - URL: https://pulsodaia.com.br/feed/procurador-geral-dos-eua-defende-nvidia-contra-acusacoes-criminais/
@@ -6372,67 +6435,4 @@ Para o mercado brasileiro, a antecipação da IA autônoma significa um potencia
 ## O que esperar
 
 A previsão de Clark para 2027 sugere que os próximos anos serão cruciais para a consolidação de IAs com capacidade de autoaperfeiçoamento. Isso implica que modelos de linguagem e outros sistemas de IA poderão não apenas gerar conteúdo ou analisar dados, mas também formular hipóteses, projetar experimentos para testá-las e interpretar os resultados, aprendendo e refinando suas próprias arquiteturas ou algoritmos. A P-Zero Research, ao criar benchmarks que medem essa autonomia, fornece um caminho para quantificar e acompanhar esse progresso. O impacto pode ser sentido em áreas como descoberta de medicamentos, desenvolvimento de novos materiais e otimização de processos industriais complexos. A comunidade de pesquisa em IA continuará a focar em métricas que avaliem essa inteligência emergente, como detalhado em [The Decoder](https://the-decoder.com/anthropic-co-founder-jack-clark-moves-his-prediction-for-self-improving-ai-forward-to-2027/). A aceleração nesse campo pode levar a uma nova fase na interação humano-máquina, onde a IA assume um papel mais proativo na resolução de problemas.
----
-
-## Nvidia Lança Flora: Etiquetagem de Vídeo para Robôs 125x Mais Barata que Modelos Anteriores
-- URL: https://pulsodaia.com.br/feed/nvidia-lanca-flora-etiquetagem-de-video-para-robos-125x-mais-barata-que-modelos-/
-- Categoria: LANCAMENTO
-- Fonte original: The Decoder (https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/)
-- Publicado: Sun, 25 Oct 2026 10:08:49 +0000
-- Tags: nvidia, flora, robótica
-> Iniciativa da gigante de semicondutores visa democratizar o treinamento de robôs com IA.
-A Nvidia apresentou Flora, um novo sistema de processamento de dados que promete reduzir drasticamente os custos de etiquetagem de vídeos para treinamento de robôs. A solução open-source, baseada em modelos Qwen3.5, chega a ser 125 vezes mais econômica que abordagens anteriores, como o GPT-6 Astra.
-## O que aconteceu
-
-A Nvidia liberou o acesso ao Flora, um motor de dados projetado para otimizar o processo de anotação de vídeos utilizados no treinamento de robôs. Segundo a publicação do The Decoder, o sistema consegue etiquetar uma hora de vídeo robótico por aproximadamente 72 centavos de dólar, um custo significativamente inferior aos $88 cobrados por métodos como o GPT-6 Astra. Surpreendentemente, a qualidade das anotações do Flora é ligeiramente superior, com uma capacidade notável de identificar erros em ações robóticas. A arquitetura do Flora se apoia em três modelos Qwen3.5 ajustados (fine-tuned). Embora sua precisão na detecção de falhas seja um ponto forte, o sistema por vezes demonstra limitações na exatidão descritiva. A Nvidia posiciona o Flora como um componente estratégico para consolidar sua influência em toda a cadeia de valor da robótica. Saiba mais sobre a iniciativa em [The Decoder](https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/).
-
-## Por que importa
-
-A redução de custos na etiquetagem de dados tem um impacto direto na aceleração da adoção de robótica autônoma no Brasil e no mundo. Setores como logística, manufatura e serviços podem se beneficiar enormemente da capacidade de treinar robôs de forma mais acessível. A disponibilidade de uma ferramenta open-source como o Flora pode democratizar o acesso a tecnologias avançadas, permitindo que pequenas e médias empresas também invistam em automação. Isso pode impulsionar a competitividade da indústria nacional e criar novas oportunidades de emprego em áreas relacionadas ao desenvolvimento e manutenção de sistemas robóticos. A estratégia da Nvidia de oferecer soluções completas, desde o hardware até o software de treinamento, reforça sua posição como um player central no avanço da inteligência artificial aplicada à robótica.
-
-## O que esperar
-
-Com o Flora em código aberto, espera-se que a comunidade de pesquisa e desenvolvimento em robótica adote a ferramenta, gerando melhorias e inovações futuras. A Nvidia, ao controlar a cadeia de valor, tende a integrar o Flora em suas plataformas de hardware e software, facilitando a implementação para seus clientes. A capacidade de detecção de erros do Flora, mesmo com algumas limitações descritivas, sugere um caminho promissor para robôs mais seguros e eficientes. O próximo passo natural seria o aprimoramento da precisão descritiva e a expansão para outros tipos de dados robóticos. A tendência é que outras empresas busquem replicar ou superar essa eficiência de custo e qualidade em seus próprios sistemas de treinamento de IA para robótica, conforme detalhado em [este artigo](https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/).
----
-
-## Atualização Crítica: ModelContext Protocol Corrige Vulnerabilidades em Servidores de IA
-- URL: https://pulsodaia.com.br/feed/atualizacao-critica-modelcontext-protocol-corrige-vulnerabilidades-em-servidores/
-- Categoria: LANCAMENTO
-- Fonte original: MCP Spec (https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0)
-- Publicado: 2026-10-25T00:03:20Z
-- Tags: ia, segurança, modelcontext protocol
-> Correções de segurança urgentes afetam componentes cruciais para o desenvolvimento de aplicações com IA no Brasil.
-A versão v2.1.0 do ModelContext Protocol (MCP) foi lançada para corrigir oito vulnerabilidades em três servidores essenciais. Desenvolvedores e empresas que utilizam essas ferramentas devem atualizar imediatamente para garantir a segurança de seus projetos de IA.
-## O que aconteceu
-
-O ModelContext Protocol, uma iniciativa voltada para a padronização e facilitação do desenvolvimento de aplicações baseadas em inteligência artificial, liberou a versão v2.1.0 de seus servidores. Esta atualização aborda falhas de segurança em três componentes principais: `@modelcontextprotocol/server-filesystem`, `@modelcontextprotocol/server-everything` e `mcp-server-fetch`. As correções visam mitigar riscos de acesso indevido e manipulação de dados, problemas cada vez mais relevantes no cenário de IA. As atualizações específicas recomendadas são para a versão 2.0.1 dos pacotes `server-filesystem` e `server-everything`, e para a versão 2026.10.24 do `mcp-server-fetch`. Detalhes sobre as versões afetadas e as correções podem ser consultados no anúncio oficial no [GitHub](https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0).
-
-## Por que importa
-
-Para o mercado brasileiro de tecnologia, onde a adoção de IA tem crescido exponencialmente em setores como finanças, saúde e varejo, a segurança dos componentes de desenvolvimento é um pilar fundamental. A exposição a vulnerabilidades pode resultar em vazamento de dados sensíveis, interrupção de serviços e perda de confiança por parte dos usuários e clientes. A rápida aplicação dessas correções pelo ModelContext Protocol demonstra a atenção da comunidade de desenvolvimento a essas preocupações. Ignorar essas atualizações pode deixar aplicações de IA, que muitas vezes processam informações críticas, suscetíveis a ataques cibernéticos. A necessidade de manter a integridade dos dados e a confidencialidade das informações processadas por modelos de IA é uma prioridade para empresas brasileiras que buscam inovação responsável.
-
-## O que esperar
-
-Espera-se que a adoção dessas atualizações seja rápida entre os desenvolvedores que utilizam o MCP. A natureza das correções indica que elas visam resolver problemas que poderiam ser explorados em cenários de produção. A comunidade de IA, em geral, tem demonstrado um compromisso crescente com a segurança, impulsionada tanto por regulamentações quanto pela conscientização sobre os riscos. A continuidade do desenvolvimento do ModelContext Protocol, com lançamentos focados em estabilidade e segurança, sugere um caminho promissor para a construção de sistemas de IA mais robustos e confiáveis. Para acompanhar o progresso e futuras atualizações, é recomendável monitorar o [repositório oficial](https://github.com/modelcontextprotocol/servers/releases/tag/v2.1.0) e os canais de comunicação da iniciativa. A tendência é que ferramentas de desenvolvimento de IA incorporem cada vez mais mecanismos de segurança robustos desde as fases iniciais.
----
-
-## BBC Apostará em Imperfeições Visuais para Combater Desconfiança da IA em "Blue Planet III"
-- URL: https://pulsodaia.com.br/feed/bbc-apostara-em-imperfeicoes-visuais-para-combater-desconfianca-da-ia-em-blue-pl/
-- Categoria: ANALISE
-- Fonte original: The Verge AI (https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai)
-- Publicado: 2026-10-24T17:29:12-04:00
-- Tags: inteligencia artificial, documentario, bbc
-> Produção de documentário busca autenticidade em meio a avanços tecnológicos.
-A nova temporada de "Blue Planet" da BBC promete um retorno à autenticidade visual, optando por manter "imperfeições" em suas filmagens. A medida visa diferenciar a produção de conteúdos gerados por inteligência artificial, que frequentemente exibem um polimento excessivo.
-## O que aconteceu
-
-A BBC anunciou que "Blue Planet III" adotará uma abordagem diferente em sua cinematografia. Ao invés de buscar a perfeição absoluta em cada cena, a produção deixará à mostra elementos menos ideais, como grãos na imagem ou iluminação não completamente otimizada. A intenção é clara: reforçar a autenticidade e a organicidade das imagens em um cenário onde a inteligência artificial avança rapidamente na criação de visuais fotorrealistas. A fonte original, publicada no The Verge, destaca que a uniformidade e a ausência de falhas são, paradoxalmente, um dos indicativos de que um conteúdo pode ter sido gerado ou aprimorado por IA. Ao abraçar o "imperfeito", a BBC busca criar uma conexão mais genuína com o público, lembrando que a natureza, em sua essência, não é impecável. Esta estratégia pode ser vista como uma resposta direta à crescente capacidade da IA de simular a realidade de forma quase indistinguível. O artigo original pode ser consultado aqui: [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai).
-
-## Por que importa
-
-No Brasil, onde o consumo de conteúdo audiovisual é massivo, a distinção entre o real e o gerado artificialmente se torna cada vez mais crucial. Documentários de natureza, historicamente valorizados por sua capacidade de transportar o espectador para ambientes remotos e mostrar a vida selvagem de forma crua, correm o risco de perder credibilidade se o público passar a questionar a origem de suas imagens. A iniciativa da BBC pode influenciar outras produções brasileiras, incentivando uma maior transparência sobre o uso de ferramentas de IA na pós-produção. O mercado publicitário, que já explora a IA para otimização de campanhas, também deve estar atento a essa tendência. A valorização da autenticidade pode se tornar um diferencial competitivo, exigindo que criadores e plataformas desenvolvam mecanismos para atestar a origem e a veracidade de seus conteúdos. A desconfiança em relação a imagens excessivamente perfeitas pode moldar as expectativas do público, levando a uma demanda por narrativas visuais mais honestas e menos processadas.
-
-## O que esperar
-
-A estratégia de "imperfeição intencional" em "Blue Planet III" pode estabelecer um novo padrão para documentários de natureza e outros gêneros que dependem de imagens fotorrealistas. Espera-se que essa abordagem inspire outras produções a reconsiderar o nível de polimento aplicado, priorizando a veracidade sobre a perfeição técnica. O público, ao ser exposto a essa diferença, pode desenvolver uma sensibilidade maior para identificar conteúdos sintéticos. Isso pode levar a um debate mais amplo sobre ética na produção de mídia e a necessidade de rotulagem clara para conteúdos gerados por IA. A indústria cinematográfica e televisiva, tanto global quanto brasileira, observará de perto a recepção desta temporada. Se bem-sucedida, a tática pode se espalhar, influenciando até mesmo a forma como as plataformas de streaming selecionam e recomendam conteúdos. A busca por autenticidade em um mundo cada vez mais digital é um tema recorrente, e "Blue Planet III" parece estar na vanguarda dessa discussão. Mais detalhes sobre a discussão podem ser encontrados no artigo original: [The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai).
 ---
