@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-09T03:32:05.278Z",
+  "generated_at": "2026-12-09T17:46:26.877Z",
   "articles": [
+    {
+      "slug": "avaliacao-de-memoria-em-agentes-de-ia-recall-eval-surge-para-testar-a-recuperaca",
+      "headline": "Avaliação de Memória em Agentes de IA: Recall-Eval Surge para Testar a Recuperação",
+      "subtitle": "A necessidade de verificar se as IAs lembram informações cruciais ganha uma nova ferramenta.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/recall-eval",
+      "category": "opensource",
+      "tags": [
+        "agentes de ia",
+        "memoria de ia",
+        "recall-eval"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "written_at": "2026-12-09T17:46:26.716Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "ibm-pesquisa-agentes-de-ia-despertam-para-acoes-autonomas-e-relatorios",
+      "headline": "IBM Pesquisa: Agentes de IA \"Despertam\" para Ações Autônomas e Relatórios",
+      "subtitle": "Nova abordagem da IBM permite que modelos de IA executem tarefas complexas com supervisão mínima, abrindo portas para automação inteligente.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "opensource",
+      "tags": [
+        "ia",
+        "agentes de ia",
+        "ibm research"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 09 Dec 2026 17:04:49 GMT",
+      "written_at": "2026-12-09T17:46:16.701Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "google-desenvolve-assistente-de-ia-para-auxiliar-formuladores-de-politicas-na-af",
+      "headline": "Google Desenvolve Assistente de IA para Auxiliar Formuladores de Políticas na África do Sul",
+      "subtitle": "A ferramenta busca agilizar a análise e teste de propostas de políticas públicas.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "category": "google",
+      "tags": [
+        "ia",
+        "politicas publicas",
+        "google ai"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "written_at": "2026-12-09T17:46:05.507Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
     {
       "slug": "google-e-kaggle-abrem-inscricoes-para-curso-intensivo-de-avaliacao-de-ia",
       "headline": "Google e Kaggle abrem inscrições para curso intensivo de avaliação de IA",

@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:39:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:08:58 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Avaliação de Memória em Agentes de IA: Recall-Eval Surge para Testar a Recuperação</title>
+      <link>https://pulsodaia.com.br/feed/avaliacao-de-memoria-em-agentes-de-ia-recall-eval-surge-para-testar-a-recuperaca/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/avaliacao-de-memoria-em-agentes-de-ia-recall-eval-surge-para-testar-a-recuperaca/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:46:26 GMT</pubDate>
+      <description>A necessidade de verificar se as IAs lembram informações cruciais ganha uma nova ferramenta.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://huggingface.co/blog/recall-eval">Hugging Face</source>
+    </item>
+    <item>
+      <title>IBM Pesquisa: Agentes de IA "Despertam" para Ações Autônomas e Relatórios</title>
+      <link>https://pulsodaia.com.br/feed/ibm-pesquisa-agentes-de-ia-despertam-para-acoes-autonomas-e-relatorios/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ibm-pesquisa-agentes-de-ia-despertam-para-acoes-autonomas-e-relatorios/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:46:16 GMT</pubDate>
+      <description>Nova abordagem da IBM permite que modelos de IA executem tarefas complexas com supervisão mínima, abrindo portas para automação inteligente.</description>
+      <category>RESEARCH</category>
+      <source url="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up">Hugging Face</source>
+    </item>
+    <item>
+      <title>Google Desenvolve Assistente de IA para Auxiliar Formuladores de Políticas na África do Sul</title>
+      <link>https://pulsodaia.com.br/feed/google-desenvolve-assistente-de-ia-para-auxiliar-formuladores-de-politicas-na-af/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/google-desenvolve-assistente-de-ia-para-auxiliar-formuladores-de-politicas-na-af/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:46:05 GMT</pubDate>
+      <description>A ferramenta busca agilizar a análise e teste de propostas de políticas públicas.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/">Google AI</source>
+    </item>
     <item>
       <title>Google e Kaggle abrem inscrições para curso intensivo de avaliação de IA</title>
       <link>https://pulsodaia.com.br/feed/google-e-kaggle-abrem-inscricoes-para-curso-intensivo-de-avaliacao-de-ia/</link>
@@ -430,33 +457,6 @@
       <description>A Google aposta em ferramentas de inteligência artificial para democratizar a criação de interfaces úteis no sistema operacional.</description>
       <category>LANCAMENTO</category>
       <source url="https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini">The Verge AI</source>
-    </item>
-    <item>
-      <title>ModelContext Protocol Corrige Vulnerabilidades Críticas em Servidores de IA</title>
-      <link>https://pulsodaia.com.br/feed/modelcontext-protocol-corrige-vulnerabilidades-criticas-em-servidores-de-ia/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/modelcontext-protocol-corrige-vulnerabilidades-criticas-em-servidores-de-ia/</guid>
-      <pubDate>Fri, 27 Nov 2026 22:36:16 GMT</pubDate>
-      <description>Atualização de segurança visa proteger infraestruturas que integram modelos de linguagem.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0">MCP Spec</source>
-    </item>
-    <item>
-      <title>Hugging Face Explora Geração de Vídeos com Trainium3 e LTX-2.5</title>
-      <link>https://pulsodaia.com.br/feed/hugging-face-explora-geracao-de-videos-com-trainium3-e-ltx-2-5/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/hugging-face-explora-geracao-de-videos-com-trainium3-e-ltx-2-5/</guid>
-      <pubDate>Fri, 27 Nov 2026 22:36:06 GMT</pubDate>
-      <description>Nova abordagem promete avanços na criação de conteúdo audiovisual por IA no Brasil.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/video-trainium3">Hugging Face</source>
-    </item>
-    <item>
-      <title>Sistemas Multiagente: Da Teoria à Prática com Hugging Face</title>
-      <link>https://pulsodaia.com.br/feed/sistemas-multiagente-da-teoria-a-pratica-com-hugging-face/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/sistemas-multiagente-da-teoria-a-pratica-com-hugging-face/</guid>
-      <pubDate>Fri, 27 Nov 2026 02:44:36 GMT</pubDate>
-      <description>A Hugging Face detalha como construir, treinar e avaliar sistemas complexos de inteligência artificial.</description>
-      <category>ANALISE</category>
-      <source url="https://huggingface.co/blog/training-swarms">Hugging Face</source>
     </item>
   </channel>
 </rss>
