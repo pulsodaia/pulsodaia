@@ -49,4 +49,14 @@ const files = [path.join(root, 'feed', 'index.html'), ...fs.readdirSync(pagesDir
 for (const f of files) for (const m of fs.readFileSync(f, 'utf8').matchAll(/<a href="\/feed\/([^/"]+)\/" class="(?:article|featured)-card"/g)) listed.add(m[1]);
 assert.deepStrictEqual(slugs.filter(sl => !listed.has(sl)), [], 'artigos orfaos fora de /feed/ e /feed/page/N/');
 
+// Consent: a escolha salva tem que ser reaplicada na proxima pagina (accept_all = analytics granted)
+const consentSrc = require('fs').readFileSync(require('path').join(__dirname, '..', 'assets', 'js', 'consent.js'), 'utf8');
+for (const [decision, expected] of [['accept_all', 'granted'], ['essential', 'denied']]) {
+  const window = {};
+  const localStorage = { getItem: () => JSON.stringify({ version: 1, decision }) };
+  require('vm').runInNewContext(consentSrc, { window, localStorage, gtag: (...a) => window.gtag(...a) });
+  const update = Array.from(window.dataLayer).find(a => a[0] === 'consent' && a[1] === 'update');
+  assert.strictEqual(update[2].analytics_storage, expected, decision);
+}
+
 console.log('ok: todos os checks passaram');
