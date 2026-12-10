@@ -1,0 +1,51 @@
+{
+  "id": "oai:arXiv.org:2612.13797v1",
+  "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+  "url": "https://arxiv.org/abs/2612.13797",
+  "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with median paired SI-SDR improvements of 0.51 dB for vocals (95% CI: [0.31, 0.67]; 39/50 tracks) and 0.96 dB for accompaniment (95% CI: [0.70, 1.31]; 43/50 tracks). BSS Eval SDR and CLAP-FAD also favoure",
+  "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "NeuralSound Supera Moises em Separação de Músicas, Revela Estudo",
+  "subtitle": "Pesquisa inédita no arXiv compara ferramentas de IA para isolamento vocal e instrumental.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "Uma análise detalhada comparou a performance de dois serviços populares de separação de fontes musicais, NeuralSound e Moises. A pesquisa buscou padronizar a avaliação dessas ferramentas, frequentemente usadas por produtores e DJs.",
+  "body_markdown": "## O que aconteceu\n\nUm estudo publicado no arXiv, intitulado \"A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation\", apresentou uma comparação direta entre NeuralSound e Moises. Utilizando todas as 50 gravações do conjunto de testes MUSDB18-HQ, a pesquisa focou na separação em duas trilhas: vocais e acompanhamento. Os autores processaram as mesmas misturas musicais em ambos os serviços, garantindo que as entradas fossem idênticas e não modificadas. A avaliação empregou métricas objetivas rigorosas, incluindo SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, SDR global, distâncias espectrais e a métrica Fr\\'echet Audio Distance (FAD) baseada em CLAP. Para garantir a robustez estatística, foram utilizados testes Wilcoxon signed-rank pareados com correção de Holm e intervalos de confiança bootstrap. Os resultados indicaram que o NeuralSound obteve pontuações superiores na maioria das métricas objetivas avaliadas. A pesquisa completa está disponível em [https://arxiv.org/abs/2612.13797](https://arxiv.org/abs/2612.13797).\n\n## Por que importa\n\nA separação de fontes musicais é uma tecnologia cada vez mais relevante para criadores de conteúdo, DJs e produtores musicais no Brasil. Ferramentas que permitem isolar vocais ou instrumentos de uma música existente abrem um leque de possibilidades para remixes, sampling e criação de novas obras. A falta de benchmarks padronizados dificultava a escolha da melhor ferramenta para cada necessidade. Este estudo oferece dados concretos para que profissionais brasileiros possam tomar decisões mais informadas sobre qual serviço de IA utilizar. A superioridade do NeuralSound em métricas objetivas sugere uma maior fidelidade e qualidade na separação, o que pode significar um ganho de tempo e um resultado final mais profissional para os usuários. A análise detalhada das métricas, como SI-SDR (Scale-Invariant Signal-to-Distortion Ratio), que mede a qualidade do sinal separado em relação à distorção, é crucial para entender as nuances da performance de cada serviço.\n\n## O que esperar\n\nCom a consolidação desses resultados, espera-se que o mercado de ferramentas de separação de música baseadas em IA se torne mais transparente. Usuários brasileiros poderão exigir maior qualidade e precisão das plataformas. A pesquisa pode incentivar o desenvolvimento de novas métricas de avaliação ou aprimoramentos nos algoritmos existentes, tanto por parte dos desenvolvedores de NeuralSound e Moises quanto por outras empresas que atuam no setor. A padronização da avaliação é um passo importante para o avanço contínuo da inteligência artificial aplicada à música. A análise detalhada dos resultados, incluindo as comparações estatísticas, como os testes de Wilcoxon, demonstra a seriedade da pesquisa e abre caminho para futuras investigações. Podemos esperar que mais estudos sigam este modelo para comparar outras ferramentas e funcionalidades no campo da IA musical, como a separação em mais de duas trilhas ou a remoção de ruídos específicos. Mais informações sobre o contexto e a metodologia podem ser encontradas em [https://arxiv.org/abs/2612.13797](https://arxiv.org/abs/2612.13797).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Um estudo publicado no arXiv, intitulado \"A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation\", apresentou uma comparação direta entre NeuralSound e Moises. Utilizando todas as 50 gravações do conjunto de testes MUSDB18-HQ, a pesquisa focou na separação em duas trilhas: vocais e acompanhamento. Os autores processaram as mesmas misturas musicais em ambos os serviços, garantindo que as entradas fossem idênticas e não modificadas. A avaliação empregou métricas objetivas rigorosas, incluindo SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, SDR global, distâncias espectrais e a métrica Fr\\'echet Audio Distance (FAD) baseada em CLAP. Para garantir a robustez estatística, foram utilizados testes Wilcoxon signed-rank pareados com correção de Holm e intervalos de confiança bootstrap. Os resultados indicaram que o NeuralSound obteve pontuações superiores na maioria das métricas objetivas avaliadas. A pesquisa completa está disponível em <a href=\"https://arxiv.org/abs/2612.13797\" target=\"_blank\" rel=\"external noopener\">https://arxiv.org/abs/2612.13797</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>A separação de fontes musicais é uma tecnologia cada vez mais relevante para criadores de conteúdo, DJs e produtores musicais no Brasil. Ferramentas que permitem isolar vocais ou instrumentos de uma música existente abrem um leque de possibilidades para remixes, sampling e criação de novas obras. A falta de benchmarks padronizados dificultava a escolha da melhor ferramenta para cada necessidade. Este estudo oferece dados concretos para que profissionais brasileiros possam tomar decisões mais informadas sobre qual serviço de IA utilizar. A superioridade do NeuralSound em métricas objetivas sugere uma maior fidelidade e qualidade na separação, o que pode significar um ganho de tempo e um resultado final mais profissional para os usuários. A análise detalhada das métricas, como SI-SDR (Scale-Invariant Signal-to-Distortion Ratio), que mede a qualidade do sinal separado em relação à distorção, é crucial para entender as nuances da performance de cada serviço.</p>\n\n<h2>O que esperar</h2>\n\n<p>Com a consolidação desses resultados, espera-se que o mercado de ferramentas de separação de música baseadas em IA se torne mais transparente. Usuários brasileiros poderão exigir maior qualidade e precisão das plataformas. A pesquisa pode incentivar o desenvolvimento de novas métricas de avaliação ou aprimoramentos nos algoritmos existentes, tanto por parte dos desenvolvedores de NeuralSound e Moises quanto por outras empresas que atuam no setor. A padronização da avaliação é um passo importante para o avanço contínuo da inteligência artificial aplicada à música. A análise detalhada dos resultados, incluindo as comparações estatísticas, como os testes de Wilcoxon, demonstra a seriedade da pesquisa e abre caminho para futuras investigações. Podemos esperar que mais estudos sigam este modelo para comparar outras ferramentas e funcionalidades no campo da IA musical, como a separação em mais de duas trilhas ou a remoção de ruídos específicos. Mais informações sobre o contexto e a metodologia podem ser encontradas em <a href=\"https://arxiv.org/abs/2612.13797\" target=\"_blank\" rel=\"external noopener\">https://arxiv.org/abs/2612.13797</a>.</p>",
+  "tags": [
+    "ia musical",
+    "separacao de audio",
+    "pesquisa"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.88,
+  "seo_keywords": [
+    "inteligencia artificial",
+    "musica",
+    "separacao de fontes",
+    "NeuralSound",
+    "Moises",
+    "benchmark"
+  ],
+  "meta_description_seo": "Estudo compara NeuralSound e Moises em separacao de musicas, revelando superioridade do NeuralSound em metricas objetivas. Analise para criadores.",
+  "faq": [
+    {
+      "q": "Qual ferramenta de IA se saiu melhor na separacao de musicas segundo o estudo?",
+      "a": "O estudo comparativo indicou que o NeuralSound obteve pontuacoes superiores na maioria das metricas objetivas de avaliacao quando comparado ao Moises."
+    },
+    {
+      "q": "Quais musicas foram usadas no teste de comparacao?",
+      "a": "A pesquisa utilizou todas as 50 gravacoes do conjunto de testes MUSDB18-HQ, focando na separacao em duas trilhas: vocais e acompanhamento."
+    },
+    {
+      "q": "Quais foram as principais metricas usadas para avaliar as ferramentas?",
+      "a": "As principais metricas objetivas incluem SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, SDR global, distancias espectrais e a Fr\\'echet Audio Distance (FAD) baseada em CLAP."
+    }
+  ],
+  "written_at": "2026-12-10T07:33:45.637Z",
+  "slug": "neuralsound-supera-moises-em-separacao-de-musicas-revela-estudo",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
