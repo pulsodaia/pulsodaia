@@ -57,13 +57,6 @@
     });
   }
 
-  var stored = loadStored();
-  if (stored) {
-    // Usuario ja decidiu antes, aplicar
-    applyConsent(stored.decision === 'accept_all' ? ACCEPT_ALL : stored.decision === 'essential' ? ESSENTIAL_ONLY : stored.decision);
-    return; // nao mostra banner
-  }
-
   var ACCEPT_ALL = {
     'ad_storage': 'granted',
     'ad_user_data': 'granted',
@@ -85,6 +78,13 @@
     'security_storage': 'granted',
     '_decision': 'essential'
   };
+
+  var stored = loadStored();
+  if (stored) {
+    // Usuario ja decidiu antes, aplicar
+    applyConsent(stored.decision === 'accept_all' ? ACCEPT_ALL : stored.decision === 'essential' ? ESSENTIAL_ONLY : stored.decision);
+    return; // nao mostra banner
+  }
 
   // 4. Renderiza banner
   function renderBanner() {
