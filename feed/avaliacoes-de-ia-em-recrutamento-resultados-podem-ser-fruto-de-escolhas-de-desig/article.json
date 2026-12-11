@@ -1,0 +1,52 @@
+{
+  "id": "oai:arXiv.org:2612.15599v1",
+  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+  "url": "https://arxiv.org/abs/2612.15599",
+  "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "Avaliações de IA em Recrutamento: Resultados Podem Ser Fruto de Escolhas de Design?",
+  "subtitle": "Estudo aponta divergências significativas em estudos sobre viés em IA para triagem de currículos.",
+  "eyebrow_category": "ANALISE",
+  "lead": "Um novo estudo publicado no arXiv revela que as conclusões de pesquisas sobre viés em sistemas de IA para triagem de currículos podem variar drasticamente, dependendo das escolhas de design feitas pelos pesquisadores. A flexibilidade da IA, embora benéfica, abre margens para interpretações distintas de resultados.",
+  "body_markdown": "## O que aconteceu\n\nPesquisadores analisaram 40 artigos científicos focados em vieses de gênero e raça em sistemas de Inteligência Artificial (IA) para triagem de currículos. O estudo, disponível no [arXiv cs.AI](https://arxiv.org/abs/2612.15599), identificou que, apesar de abordarem a mesma questão central e utilizarem metodologias semelhantes, esses estudos apresentaram conclusões notavelmente divergentes. Essa variação é atribuída à grande quantidade de \"graus de liberdade\" que os pesquisadores possuem no desenho de avaliações de IA. Pequenas diferenças na formulação das tarefas, nos tipos de entrada de dados ou na própria estrutura experimental podem alterar substancialmente os achados. A análise decompôs os designs de avaliação em 46 dimensões distintas, buscando entender as fontes dessa inconsistência.\n\n## Por que importa\n\nNo Brasil, onde a adoção de IA no RH ganha força para otimizar processos seletivos, a clareza sobre a confiabilidade dessas ferramentas é crucial. Se os próprios estudos acadêmicos divergem em suas conclusões sobre viés, como empresas podem garantir que seus sistemas de IA sejam justos e imparciais? A falta de padronização nas avaliações pode levar à implementação de sistemas que, inadvertidamente, perpetuam ou até amplificam desigualdades existentes no mercado de trabalho. Compreender as nuances do design experimental é fundamental para que o setor corporativo possa exigir e desenvolver IA de recrutamento mais robusta e ética, evitando que os resultados sejam meros artefatos de escolhas metodológicas.\n\n## O que esperar\n\nO estudo sugere a necessidade de maior rigor e transparência na concepção de experimentos para avaliar IA. A adaptação de abordagens de design experimental integrativo, oriundas das ciências sociais, pode ser um caminho para padronizar e tornar mais comparáveis os resultados de diferentes estudos. Para o futuro, espera-se que a comunidade de pesquisa em IA adote diretrizes mais claras para a elaboração de avaliações, especialmente em áreas sensíveis como o recrutamento. Isso permitirá que empresas e reguladores tenham maior confiança na performance e na equidade dos sistemas de IA utilizados. Pesquisadores interessados em aprofundar o tema podem consultar o [artigo completo no arXiv](https://arxiv.org/abs/2612.15599) para entender as 46 dimensões analisadas.",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Pesquisadores analisaram 40 artigos científicos focados em vieses de gênero e raça em sistemas de Inteligência Artificial (IA) para triagem de currículos. O estudo, disponível no <a href=\"https://arxiv.org/abs/2612.15599\" target=\"_blank\" rel=\"external noopener\">arXiv cs.AI</a>, identificou que, apesar de abordarem a mesma questão central e utilizarem metodologias semelhantes, esses estudos apresentaram conclusões notavelmente divergentes. Essa variação é atribuída à grande quantidade de \"graus de liberdade\" que os pesquisadores possuem no desenho de avaliações de IA. Pequenas diferenças na formulação das tarefas, nos tipos de entrada de dados ou na própria estrutura experimental podem alterar substancialmente os achados. A análise decompôs os designs de avaliação em 46 dimensões distintas, buscando entender as fontes dessa inconsistência.</p>\n\n<h2>Por que importa</h2>\n\n<p>No Brasil, onde a adoção de IA no RH ganha força para otimizar processos seletivos, a clareza sobre a confiabilidade dessas ferramentas é crucial. Se os próprios estudos acadêmicos divergem em suas conclusões sobre viés, como empresas podem garantir que seus sistemas de IA sejam justos e imparciais? A falta de padronização nas avaliações pode levar à implementação de sistemas que, inadvertidamente, perpetuam ou até amplificam desigualdades existentes no mercado de trabalho. Compreender as nuances do design experimental é fundamental para que o setor corporativo possa exigir e desenvolver IA de recrutamento mais robusta e ética, evitando que os resultados sejam meros artefatos de escolhas metodológicas.</p>\n\n<h2>O que esperar</h2>\n\n<p>O estudo sugere a necessidade de maior rigor e transparência na concepção de experimentos para avaliar IA. A adaptação de abordagens de design experimental integrativo, oriundas das ciências sociais, pode ser um caminho para padronizar e tornar mais comparáveis os resultados de diferentes estudos. Para o futuro, espera-se que a comunidade de pesquisa em IA adote diretrizes mais claras para a elaboração de avaliações, especialmente em áreas sensíveis como o recrutamento. Isso permitirá que empresas e reguladores tenham maior confiança na performance e na equidade dos sistemas de IA utilizados. Pesquisadores interessados em aprofundar o tema podem consultar o <a href=\"https://arxiv.org/abs/2612.15599\" target=\"_blank\" rel=\"external noopener\">artigo completo no arXiv</a> para entender as 46 dimensões analisadas.</p>",
+  "tags": [
+    "ia",
+    "recrutamento",
+    "viés"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "inteligência artificial",
+    "recrutamento",
+    "viés de gênero",
+    "viés racial",
+    "triagem de currículos",
+    "design de pesquisa",
+    "avaliação de IA"
+  ],
+  "meta_description_seo": "Estudo revela que conclusões sobre viés em IA para recrutamento variam por escolhas de design. Implicações para o mercado brasileiro.",
+  "faq": [
+    {
+      "q": "Por que os resultados de estudos sobre viés em IA para triagem de currículos divergem tanto?",
+      "a": "A flexibilidade inerente aos sistemas de IA e as diversas opções de design que os pesquisadores têm ao formular experimentos podem levar a conclusões distintas, mesmo quando a questão de pesquisa é a mesma."
+    },
+    {
+      "q": "Quais são as implicações disso para empresas que usam IA no RH?",
+      "a": "Empresas precisam ser cautelosas e entender que os resultados de ferramentas de IA podem ser influenciados pelas escolhas de como elas foram avaliadas. Isso exige maior rigor na seleção e desenvolvimento de sistemas para garantir imparcialidade."
+    },
+    {
+      "q": "O que pode ser feito para tornar as avaliações de IA mais confiáveis?",
+      "a": "A comunidade de pesquisa pode adotar abordagens mais padronizadas e transparentes no design experimental, inspiradas em métodos das ciências sociais, para que os resultados sejam mais comparáveis e confiáveis."
+    }
+  ],
+  "written_at": "2026-12-11T17:55:15.509Z",
+  "slug": "avaliacoes-de-ia-em-recrutamento-resultados-podem-ser-fruto-de-escolhas-de-desig",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}

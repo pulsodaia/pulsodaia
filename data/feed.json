@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-11T01:21:58.748Z",
+  "generated_at": "2026-12-11T17:55:15.722Z",
   "articles": [
+    {
+      "slug": "avaliacoes-de-ia-em-recrutamento-resultados-podem-ser-fruto-de-escolhas-de-desig",
+      "headline": "Avaliações de IA em Recrutamento: Resultados Podem Ser Fruto de Escolhas de Design?",
+      "subtitle": "Estudo aponta divergências significativas em estudos sobre viés em IA para triagem de currículos.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.15599",
+      "category": "research",
+      "tags": [
+        "ia",
+        "recrutamento",
+        "viés"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-11T17:55:15.509Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "hugging-face-facilita-transferencia-de-dados-em-larga-escala-para-modelos-de-ia",
+      "headline": "Hugging Face Facilita Transferência de Dados em Larga Escala para Modelos de IA",
+      "subtitle": "Nova funcionalidade permite mover petabytes de dados do S3 para a plataforma, agilizando o desenvolvimento de IA no Brasil.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/hf-s3ream",
+      "category": "opensource",
+      "tags": [
+        "hugging face",
+        "amazon s3",
+        "transferencia de dados"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "written_at": "2026-12-11T17:55:05.500Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "inteligencia-artificial-em-grupo-quando-a-colaboracao-de-modelos-supera-o-trabal",
+      "headline": "Inteligência Artificial em Grupo: Quando a Colaboração de Modelos Supera o Trabalho Individual",
+      "subtitle": "A Hugging Face explora os cenários onde a comunicação entre múltiplos modelos de IA oferece vantagens claras.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/training-swarms-part-2",
+      "category": "opensource",
+      "tags": [
+        "ia",
+        "colaboracao",
+        "modelos de linguagem"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "written_at": "2026-12-11T17:54:53.384Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "google-search-live-ganha-respostas-visuais-para-conversas-por-voz",
       "headline": "Google Search Live Ganha Respostas Visuais para Conversas por Voz",
