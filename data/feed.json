@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-11T17:55:15.722Z",
+  "generated_at": "2026-12-12T09:19:02.959Z",
   "articles": [
+    {
+      "slug": "robo-de-entrega-mutavel-nova-aposta-do-cofundador-da-zoox",
+      "headline": "Robô de entrega mutável: nova aposta do cofundador da Zoox",
+      "subtitle": "A Hyprlabs, de Tim Kentley-Klay, promete eliminar taxas de entrega com tecnologia adaptável.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "mercado",
+      "tags": [
+        "robótica",
+        "logística",
+        "veículos autônomos"
+      ],
+      "read_time_min": 3,
+      "published_at": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "written_at": "2026-12-12T09:19:02.795Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "claude-code-aprimora-seguranca-e-integracao-com-novos-recursos",
+      "headline": "Claude Code Aprimora Segurança e Integração com Novos Recursos",
+      "subtitle": "Atualização do modelo de código da Anthropic introduz controles de segurança e melhorias de observabilidade para desenvolvedores.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Claude Code",
+      "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "category": "claude-code",
+      "tags": [
+        "claude",
+        "ia",
+        "desenvolvedor"
+      ],
+      "read_time_min": 4,
+      "published_at": "2026-12-11T19:54:56Z",
+      "written_at": "2026-12-12T09:18:50.993Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "deepmind-acelera-rede-eletrica-com-ia-em-milissegundos",
+      "headline": "DeepMind Acelera Rede Elétrica com IA em Milissegundos",
+      "subtitle": "Soluções de inteligência artificial do Google prometem otimizar o fluxo de energia em sistemas complexos.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "google",
+      "tags": [
+        "ia",
+        "redes eletricas",
+        "deepmind"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "written_at": "2026-12-12T09:18:39.694Z",
+      "quality_score": 0.9,
+      "hero_image": null
+    },
     {
       "slug": "avaliacoes-de-ia-em-recrutamento-resultados-podem-ser-fruto-de-escolhas-de-desig",
       "headline": "Avaliações de IA em Recrutamento: Resultados Podem Ser Fruto de Escolhas de Design?",
