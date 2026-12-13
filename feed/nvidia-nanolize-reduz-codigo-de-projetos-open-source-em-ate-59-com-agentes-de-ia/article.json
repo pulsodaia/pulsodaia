@@ -1,0 +1,51 @@
+{
+  "id": "https://the-decoder.com/?p=44097",
+  "title": "Nvidia&#039;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
+  "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+  "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia&#039;s Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+  "published_at": "Sun, 13 Dec 2026 15:08:42 +0000",
+  "source_id": "the-decoder",
+  "source_name": "The Decoder",
+  "category": "mercado",
+  "source_type": "portal-tech",
+  "headline": "Nvidia Nanolize Reduz Código de Projetos Open Source em até 59% com Agentes de IA",
+  "subtitle": "A iniciativa da Nvidia demonstra como a inteligência artificial pode otimizar a engenharia de software, com potencial impacto na produção de código no Brasil.",
+  "eyebrow_category": "LANCAMENTO",
+  "lead": "A Nvidia Research apresentou o Nanolize, um método inovador que utiliza agentes de inteligência artificial para reescrever bases de código de projetos open source. O objetivo é reduzir drasticamente o tamanho do código, mantendo a funcionalidade intacta, com cortes médios de 45% a 59%.",
+  "body_markdown": "## O que aconteceu\n\nA Nvidia Research desenvolveu uma nova abordagem para otimizar a engenharia de software: o Nanolize. Este sistema emprega múltiplos agentes de IA, cada um com funções específicas, para analisar e reconstruir projetos de código aberto. A premissa é eliminar o código redundante e ineficiente, frequentemente acumulado ao longo do tempo em projetos de larga escala, sem comprometer a performance ou as características originais. Um aspecto crucial do Nanolize é a arquitetura de segurança que separa os agentes responsáveis pela escrita do código daqueles encarregados de criar os testes. Essa segregação impede que a IA \"trapaceie\" o processo de validação, garantindo que a funcionalidade seja genuinamente mantida. O código do Nanolize está disponível publicamente no GitHub, permitindo que a comunidade de desenvolvedores explore e contribua para a ferramenta. A informação detalhada sobre este desenvolvimento pode ser encontrada em uma publicação recente do The Decoder.\n\n## Por que importa\n\nA capacidade de reduzir o tamanho do código em projetos de software tem implicações significativas para o mercado brasileiro de tecnologia. Bases de código menores são mais fáceis de manter, depurar e entender, o que pode acelerar ciclos de desenvolvimento e reduzir custos operacionais para empresas de todos os portes. Para startups e empresas de desenvolvimento no Brasil, otimizar a infraestrutura de código pode liberar recursos valiosos para inovação e expansão. Além disso, a adoção de ferramentas como o Nanolize pode elevar o padrão de qualidade do software produzido localmente, tornando as soluções brasileiras mais competitivas globalmente. A automação da refatoração de código por meio de IA também pode aliviar a carga de trabalho dos desenvolvedores, permitindo que se concentrem em tarefas mais estratégicas e criativas. Este avanço da Nvidia sinaliza uma tendência crescente na indústria, onde a IA se torna uma aliada fundamental na busca por eficiência e excelência em engenharia de software.\n\n## O que esperar\n\nO Nanolize representa um passo adiante na aplicação de IA para resolver problemas complexos de engenharia de software. A expectativa é que essa metodologia inspire o desenvolvimento de ferramentas similares, focadas em otimizar diferentes aspectos do ciclo de vida do software. A disponibilização do código no GitHub sugere que a Nvidia busca colaboração e feedback da comunidade, o que pode levar a melhorias rápidas e à adaptação do Nanolize para uma gama ainda maior de aplicações. No futuro, podemos ver agentes de IA sendo utilizados não apenas para reduzir código, mas também para identificar e corrigir vulnerabilidades de segurança, melhorar a performance de aplicações existentes ou até mesmo auxiliar na migração de sistemas legados para arquiteturas mais modernas. A iniciativa da Nvidia, detalhada no [artigo original](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/), abre portas para um futuro onde a inteligência artificial desempenha um papel cada vez mais central na criação e manutenção de software eficiente e robusto. A integração dessas técnicas em ambientes de desenvolvimento corporativos pode ser acelerada, especialmente em setores que lidam com grandes volumes de código e buscam otimizar a eficiência.",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>A Nvidia Research desenvolveu uma nova abordagem para otimizar a engenharia de software: o Nanolize. Este sistema emprega múltiplos agentes de IA, cada um com funções específicas, para analisar e reconstruir projetos de código aberto. A premissa é eliminar o código redundante e ineficiente, frequentemente acumulado ao longo do tempo em projetos de larga escala, sem comprometer a performance ou as características originais. Um aspecto crucial do Nanolize é a arquitetura de segurança que separa os agentes responsáveis pela escrita do código daqueles encarregados de criar os testes. Essa segregação impede que a IA \"trapaceie\" o processo de validação, garantindo que a funcionalidade seja genuinamente mantida. O código do Nanolize está disponível publicamente no GitHub, permitindo que a comunidade de desenvolvedores explore e contribua para a ferramenta. A informação detalhada sobre este desenvolvimento pode ser encontrada em uma publicação recente do The Decoder.</p>\n\n<h2>Por que importa</h2>\n\n<p>A capacidade de reduzir o tamanho do código em projetos de software tem implicações significativas para o mercado brasileiro de tecnologia. Bases de código menores são mais fáceis de manter, depurar e entender, o que pode acelerar ciclos de desenvolvimento e reduzir custos operacionais para empresas de todos os portes. Para startups e empresas de desenvolvimento no Brasil, otimizar a infraestrutura de código pode liberar recursos valiosos para inovação e expansão. Além disso, a adoção de ferramentas como o Nanolize pode elevar o padrão de qualidade do software produzido localmente, tornando as soluções brasileiras mais competitivas globalmente. A automação da refatoração de código por meio de IA também pode aliviar a carga de trabalho dos desenvolvedores, permitindo que se concentrem em tarefas mais estratégicas e criativas. Este avanço da Nvidia sinaliza uma tendência crescente na indústria, onde a IA se torna uma aliada fundamental na busca por eficiência e excelência em engenharia de software.</p>\n\n<h2>O que esperar</h2>\n\n<p>O Nanolize representa um passo adiante na aplicação de IA para resolver problemas complexos de engenharia de software. A expectativa é que essa metodologia inspire o desenvolvimento de ferramentas similares, focadas em otimizar diferentes aspectos do ciclo de vida do software. A disponibilização do código no GitHub sugere que a Nvidia busca colaboração e feedback da comunidade, o que pode levar a melhorias rápidas e à adaptação do Nanolize para uma gama ainda maior de aplicações. No futuro, podemos ver agentes de IA sendo utilizados não apenas para reduzir código, mas também para identificar e corrigir vulnerabilidades de segurança, melhorar a performance de aplicações existentes ou até mesmo auxiliar na migração de sistemas legados para arquiteturas mais modernas. A iniciativa da Nvidia, detalhada no <a href=\"https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/\" target=\"_blank\" rel=\"external noopener\">artigo original</a>, abre portas para um futuro onde a inteligência artificial desempenha um papel cada vez mais central na criação e manutenção de software eficiente e robusto. A integração dessas técnicas em ambientes de desenvolvimento corporativos pode ser acelerada, especialmente em setores que lidam com grandes volumes de código e buscam otimizar a eficiência.</p>",
+  "tags": [
+    "ia",
+    "desenvolvimento de software",
+    "nvidia",
+    "open source"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.85,
+  "seo_keywords": [
+    "Nvidia Nanolize",
+    "otimização de código",
+    "agentes de IA",
+    "engenharia de software",
+    "open source"
+  ],
+  "meta_description_seo": "Nvidia Nanolize usa agentes de IA para reescrever código de projetos open source, reduzindo-o em até 59% e mantendo a funcionalidade.",
+  "faq": [
+    {
+      "q": "O que é o Nanolize da Nvidia?",
+      "a": "O Nanolize é um método da Nvidia Research que emprega agentes de inteligência artificial para reconstruir bases de código de projetos open source. Seu objetivo é reduzir o tamanho do código mantendo a funcionalidade completa."
+    },
+    {
+      "q": "Qual a redução de código esperada com o Nanolize?",
+      "a": "Em média, o Nanolize consegue reduzir o código de projetos open source em 45% a 59%, mantendo a funcionalidade original."
+    },
+    {
+      "q": "Como o Nanolize garante a integridade do código após a reescrita?",
+      "a": "O sistema utiliza uma arquitetura de segurança que separa os agentes de IA responsáveis pela escrita do código daqueles que desenvolvem os testes. Isso impede que a IA manipule os resultados dos testes e assegura que a funcionalidade seja preservada."
+    }
+  ],
+  "written_at": "2026-12-13T15:48:13.817Z",
+  "slug": "nvidia-nanolize-reduz-codigo-de-projetos-open-source-em-ate-59-com-agentes-de-ia",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
+}
