@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-13T15:48:26.246Z",
+  "generated_at": "2026-12-14T06:15:55.913Z",
   "articles": [
+    {
+      "slug": "precisao-de-respostas-em-ia-evidencias-e-verificabilidade-em-sistemas-rag",
+      "headline": "Precisão de Respostas em IA: Evidências e Verificabilidade em Sistemas RAG",
+      "subtitle": "Um estudo aponta a fragilidade na rastreabilidade de informações geradas por modelos de linguagem, mesmo quando as respostas são corretas.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.17422",
+      "category": "research",
+      "tags": [
+        "ia",
+        "rag",
+        "proveniencia de dados"
+      ],
+      "read_time_min": 4,
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-14T06:15:55.796Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "modelos-de-linguagem-geram-estrategias-de-trading-automatizado",
+      "headline": "Modelos de Linguagem Geram Estratégias de Trading Automatizado",
+      "subtitle": "Pesquisa no ArXiv propõe framework para criar algoritmos de investimento com LLMs, prometendo mais transparência e controlabilidade.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.17405",
+      "category": "research",
+      "tags": [
+        "ia",
+        "trading",
+        "finanças"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-14T06:15:45.109Z",
+      "quality_score": 0.88,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "auditoria-de-ia-verifica-fidelidade-semantica-em-formalizacao-autonoma",
+      "headline": "Auditoria de IA Verifica Fidelidade Semântica em Formalização Autônoma",
+      "subtitle": "Novos métodos de verificação garantem que sistemas de IA representem corretamente a matemática que buscam formalizar.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.17398",
+      "category": "research",
+      "tags": [
+        "ia",
+        "formalizacao",
+        "logica"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-14T06:15:35.020Z",
+      "quality_score": 0.88,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "agentes-de-ia-assumem-tarefas-manuais-em-arquivos-gpt-6-3-astra-opera-scanner-de",
       "headline": "Agentes de IA assumem tarefas manuais em arquivos: GPT-6.3 Astra opera scanner de microfilmes em 20 minutos",
