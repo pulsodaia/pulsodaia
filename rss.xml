@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:23:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:57:01 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Oracle afirma ter financiamento para expansão de IA até 2030</title>
+      <link>https://pulsodaia.com.br/feed/oracle-afirma-ter-financiamento-para-expansao-de-ia-ate-2030/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/oracle-afirma-ter-financiamento-para-expansao-de-ia-ate-2030/</guid>
+      <pubDate>Tue, 15 Dec 2026 04:49:54 GMT</pubDate>
+      <description>A gigante de tecnologia busca tranquilizar investidores sobre seus planos de infraestrutura de inteligência artificial.</description>
+      <category>MERCADO</category>
+      <source url="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">TechCrunch AI</source>
+    </item>
+    <item>
+      <title>Claude Code Aprimora Revisão de Código e Segurança em Pull Requests</title>
+      <link>https://pulsodaia.com.br/feed/claude-code-aprimora-revisao-de-codigo-e-seguranca-em-pull-requests/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/claude-code-aprimora-revisao-de-codigo-e-seguranca-em-pull-requests/</guid>
+      <pubDate>Tue, 15 Dec 2026 04:49:44 GMT</pubDate>
+      <description>Novas funcionalidades visam otimizar o fluxo de trabalho de desenvolvedores e proteger contra ações de risco.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://github.com/anthropics/claude-code/releases/tag/v2.1.347">Claude Code</source>
+    </item>
+    <item>
+      <title>IA Gera Programas Autoverificáveis a Partir de Instruções</title>
+      <link>https://pulsodaia.com.br/feed/ia-gera-programas-autoverificaveis-a-partir-de-instrucoes/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-gera-programas-autoverificaveis-a-partir-de-instrucoes/</guid>
+      <pubDate>Tue, 15 Dec 2026 04:49:25 GMT</pubDate>
+      <description>Nova técnica compila requisições em código, reduzindo erros e aumentando confiabilidade.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face</source>
+    </item>
     <item>
       <title>Precisão de Respostas em IA: Evidências e Verificabilidade em Sistemas RAG</title>
       <link>https://pulsodaia.com.br/feed/precisao-de-respostas-em-ia-evidencias-e-verificabilidade-em-sistemas-rag/</link>
@@ -430,33 +457,6 @@
       <description>Nova versão do modelo visa aprimorar a autonomia de IAs em tarefas online.</description>
       <category>LANCAMENTO</category>
       <source url="https://huggingface.co/blog/allenai/molmoweb2">Hugging Face</source>
-    </item>
-    <item>
-      <title>VisionPsy2: Modelos de Linguagem Visual Menores Chegam para Dispositivos</title>
-      <link>https://pulsodaia.com.br/feed/visionpsy2-modelos-de-linguagem-visual-menores-chegam-para-dispositivos/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/visionpsy2-modelos-de-linguagem-visual-menores-chegam-para-dispositivos/</guid>
-      <pubDate>Thu, 03 Dec 2026 14:53:26 GMT</pubDate>
-      <description>A busca por inteligência artificial mais acessível e eficiente em hardware limitado ganha um novo capítulo.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/qvac/visionpsy2-blog">Hugging Face</source>
-    </item>
-    <item>
-      <title>DR Tulu 2: Agente de pesquisa profunda de código aberto treinado em ambientes simulados</title>
-      <link>https://pulsodaia.com.br/feed/dr-tulu-2-agente-de-pesquisa-profunda-de-codigo-aberto-treinado-em-ambientes-sim/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/dr-tulu-2-agente-de-pesquisa-profunda-de-codigo-aberto-treinado-em-ambientes-sim/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:35:37 GMT</pubDate>
-      <description>Pesquisadores lançam modelo de IA capaz de operar em diversas tarefas e cenários virtuais.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/allenai/dr-tulu2">Hugging Face</source>
-    </item>
-    <item>
-      <title>CellGemma: IA do Google DeepMind prevê respostas celulares para acelerar pesquisa em câncer</title>
-      <link>https://pulsodaia.com.br/feed/cellgemma-ia-do-google-deepmind-preve-respostas-celulares-para-acelerar-pesquisa/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/cellgemma-ia-do-google-deepmind-preve-respostas-celulares-para-acelerar-pesquisa/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:35:02 GMT</pubDate>
-      <description>Novos modelos de IA prometem otimizar o desenvolvimento de terapias anticâncer, com potencial impacto na ciência brasileira.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind</source>
     </item>
   </channel>
 </rss>
