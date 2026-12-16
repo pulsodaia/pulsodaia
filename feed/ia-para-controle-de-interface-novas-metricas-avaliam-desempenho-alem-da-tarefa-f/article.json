@@ -1,0 +1,53 @@
+{
+  "id": "oai:arXiv.org:2612.22981v1",
+  "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+  "url": "https://arxiv.org/abs/2612.22981",
+  "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6\\% to lead in text at 95.6\\%. These aggregate gains also conceal",
+  "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "IA para Controle de Interface: Novas Métricas Avaliam Desempenho Além da Tarefa Final",
+  "subtitle": "Pesquisa no ArXiv propõe benchmark para distinguir sucesso na execução de tarefas da habilidade de interagir com sistemas.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "Um novo estudo publicado no ArXiv introduz o ScreenPlay, um benchmark que visa separar a capacidade de um agente de IA em completar uma tarefa da sua habilidade em interagir com interfaces gráficas. A pesquisa destaca que o desempenho em tarefas computacionais não deve ser o único critério de avaliação para agentes de software.",
+  "body_markdown": "## O que aconteceu\n\nA pesquisa \"Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act\" (arXiv:2612.22981) apresenta o ScreenPlay, um conjunto de 90 tarefas originadas de seis projetos de jogos open-source. O objetivo é avaliar agentes de IA que operam em interfaces de computador, utilizando observações de screenshots e controles de teclado e mouse. A originalidade reside na separação explícita entre a conclusão de uma tarefa e a forma como o agente navega e interage com o ambiente visual. Em 45 dessas tarefas, foram adicionados estados em linguagem natural e ações simbólicas com limites definidos, mantendo as regras e objetivos dos jogos. Os resultados preliminares, com cinco modelos avaliados, indicam que mudanças na interface podem alterar o \"vencedor\" entre os modelos, mesmo com melhorias gerais de desempenho em todos eles. Isso sugere que a dificuldade em tarefas de IA pode residir tanto na lógica subjacente quanto na interação com o sistema. Para mais detalhes sobre a metodologia, consulte o [artigo original](https://arxiv.org/abs/2612.22981).\n\n## Por que importa\n\nA distinção proposta é crucial para o avanço de agentes de IA que interagem com o mundo digital de forma autônoma, algo com crescente aplicação no mercado brasileiro. Empresas que desenvolvem ou utilizam automação de processos robóticos (RPA), assistentes virtuais corporativos ou ferramentas de produtividade baseadas em IA, frequentemente enfrentam desafios relacionados à adaptabilidade dos agentes a diferentes layouts de interface ou a mudanças sutis em sistemas operacionais e aplicações. Um agente que falha em uma tarefa pode ter um problema de raciocínio ou de navegação. O ScreenPlay oferece uma maneira de diagnosticar qual aspecto precisa de aprimoramento. Isso pode levar a sistemas de IA mais robustos e confiáveis, capazes de operar em ambientes menos controlados e mais dinâmicos, como os encontrados em muitas empresas brasileiras que dependem de sistemas legados e interfaces variadas. A capacidade de um agente \"ver\" e \"agir\" corretamente em uma interface, independentemente de quão complexa seja a tarefa em si, é um fator determinante para a sua utilidade prática.\n\n## O que esperar\n\nA introdução do ScreenPlay abre caminho para o desenvolvimento de métricas de avaliação mais refinadas para agentes de IA. Espera-se que futuras pesquisas utilizem este benchmark para criar modelos que demonstrem maior generalização entre diferentes interfaces e que sejam mais resilientes a alterações em elementos visuais. A pesquisa indica que a arquitetura do modelo e a forma como ele processa informações visuais e de controle são tão importantes quanto a sua capacidade de planejar e executar ações. A disponibilização de um benchmark com dados e tarefas bem definidas facilitará a comparação entre diferentes abordagens de pesquisa. A comunidade de IA, incluindo pesquisadores e desenvolvedores no Brasil, poderá usar o ScreenPlay para testar e aprimorar a performance de seus agentes. O estudo sugere que a combinação de observações visuais com representações simbólicas pode ser uma direção promissora para o desenvolvimento de agentes mais competentes. Acompanhe as atualizações e aplicações deste trabalho em [fontes acadêmicas](https://arxiv.org/abs/2612.22981).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>A pesquisa \"Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act\" (arXiv:2612.22981) apresenta o ScreenPlay, um conjunto de 90 tarefas originadas de seis projetos de jogos open-source. O objetivo é avaliar agentes de IA que operam em interfaces de computador, utilizando observações de screenshots e controles de teclado e mouse. A originalidade reside na separação explícita entre a conclusão de uma tarefa e a forma como o agente navega e interage com o ambiente visual. Em 45 dessas tarefas, foram adicionados estados em linguagem natural e ações simbólicas com limites definidos, mantendo as regras e objetivos dos jogos. Os resultados preliminares, com cinco modelos avaliados, indicam que mudanças na interface podem alterar o \"vencedor\" entre os modelos, mesmo com melhorias gerais de desempenho em todos eles. Isso sugere que a dificuldade em tarefas de IA pode residir tanto na lógica subjacente quanto na interação com o sistema. Para mais detalhes sobre a metodologia, consulte o <a href=\"https://arxiv.org/abs/2612.22981\" target=\"_blank\" rel=\"external noopener\">artigo original</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>A distinção proposta é crucial para o avanço de agentes de IA que interagem com o mundo digital de forma autônoma, algo com crescente aplicação no mercado brasileiro. Empresas que desenvolvem ou utilizam automação de processos robóticos (RPA), assistentes virtuais corporativos ou ferramentas de produtividade baseadas em IA, frequentemente enfrentam desafios relacionados à adaptabilidade dos agentes a diferentes layouts de interface ou a mudanças sutis em sistemas operacionais e aplicações. Um agente que falha em uma tarefa pode ter um problema de raciocínio ou de navegação. O ScreenPlay oferece uma maneira de diagnosticar qual aspecto precisa de aprimoramento. Isso pode levar a sistemas de IA mais robustos e confiáveis, capazes de operar em ambientes menos controlados e mais dinâmicos, como os encontrados em muitas empresas brasileiras que dependem de sistemas legados e interfaces variadas. A capacidade de um agente \"ver\" e \"agir\" corretamente em uma interface, independentemente de quão complexa seja a tarefa em si, é um fator determinante para a sua utilidade prática.</p>\n\n<h2>O que esperar</h2>\n\n<p>A introdução do ScreenPlay abre caminho para o desenvolvimento de métricas de avaliação mais refinadas para agentes de IA. Espera-se que futuras pesquisas utilizem este benchmark para criar modelos que demonstrem maior generalização entre diferentes interfaces e que sejam mais resilientes a alterações em elementos visuais. A pesquisa indica que a arquitetura do modelo e a forma como ele processa informações visuais e de controle são tão importantes quanto a sua capacidade de planejar e executar ações. A disponibilização de um benchmark com dados e tarefas bem definidas facilitará a comparação entre diferentes abordagens de pesquisa. A comunidade de IA, incluindo pesquisadores e desenvolvedores no Brasil, poderá usar o ScreenPlay para testar e aprimorar a performance de seus agentes. O estudo sugere que a combinação de observações visuais com representações simbólicas pode ser uma direção promissora para o desenvolvimento de agentes mais competentes. Acompanhe as atualizações e aplicações deste trabalho em <a href=\"https://arxiv.org/abs/2612.22981\" target=\"_blank\" rel=\"external noopener\">fontes acadêmicas</a>.</p>",
+  "tags": [
+    "agentes de ia",
+    "benchmark",
+    "interface de usuário",
+    "aprendizado de máquina"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "agentes de IA",
+    "controle de interface",
+    "benchmark de IA",
+    "ScreenPlay",
+    "ArXiv",
+    "observação visual",
+    "ações simbólicas"
+  ],
+  "meta_description_seo": "Pesquisa no ArXiv apresenta ScreenPlay, benchmark para avaliar agentes de IA além da conclusão de tarefas, focando na interação com interfaces.",
+  "faq": [
+    {
+      "q": "O que é o benchmark ScreenPlay?",
+      "a": "ScreenPlay é um novo conjunto de 90 tarefas baseado em jogos open-source, projetado para avaliar a capacidade de agentes de IA em interagir com interfaces gráficas de computador, separando essa habilidade da simples conclusão de tarefas."
+    },
+    {
+      "q": "Qual a principal contribuição deste estudo?",
+      "a": "O estudo propõe distinguir entre o que um agente de IA consegue realizar (a tarefa) e como ele faz isso (sua percepção e ação na interface), oferecendo um método para diagnosticar falhas em agentes."
+    },
+    {
+      "q": "Como o ScreenPlay ajuda a avaliar agentes de IA?",
+      "a": "Ele fornece um ambiente controlado com observações visuais e controles de teclado/mouse, permitindo analisar se um agente falha por falta de raciocínio na tarefa ou por dificuldades em navegar e interagir com a interface."
+    }
+  ],
+  "written_at": "2026-12-16T15:15:09.604Z",
+  "slug": "ia-para-controle-de-interface-novas-metricas-avaliam-desempenho-alem-da-tarefa-f",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
