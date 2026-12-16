@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-16T15:15:09.633Z",
+  "generated_at": "2026-12-16T22:59:23.759Z",
   "articles": [
+    {
+      "slug": "hugging-face-lanca-tokenizers-v1-0-0-mais-rapido-correto-e-universal",
+      "headline": "Hugging Face Lança Tokenizers v1.0.0: Mais Rápido, Correto e Universal",
+      "subtitle": "Atualização da biblioteca de processamento de texto promete agilizar e padronizar a forma como modelos de linguagem entendem e manipulam dados textuais no Brasil.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "opensource",
+      "tags": [
+        "tokenizers",
+        "hugging face",
+        "nlp"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "written_at": "2026-12-16T22:59:23.604Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.gif"
+    },
+    {
+      "slug": "hugging-face-expoe-desafios-de-seguranca-em-ia-generativa",
+      "headline": "Hugging Face Expõe Desafios de Segurança em IA Generativa",
+      "subtitle": "Plataforma detalha riscos e medidas de proteção em novo documento.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "opensource",
+      "tags": [
+        "seguranca de ia",
+        "ia generativa",
+        "hugging face"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 16 Dec 2026 12:20:44 GMT",
+      "written_at": "2026-12-16T22:59:13.520Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "google-lanca-gemini-titanium-para-defesa-cibernetica-de-fronteira",
+      "headline": "Google Lança Gemini Titanium para Defesa Cibernética de Fronteira",
+      "subtitle": "Nova geração de modelos de IA promete avanços significativos na proteção contra ameaças digitais.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "google",
+      "tags": [
+        "ia",
+        "ciberseguranca",
+        "google"
+      ],
+      "read_time_min": 3,
+      "published_at": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "written_at": "2026-12-16T22:59:03.282Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "ia-para-controle-de-interface-novas-metricas-avaliam-desempenho-alem-da-tarefa-f",
       "headline": "IA para Controle de Interface: Novas Métricas Avaliam Desempenho Além da Tarefa Final",
