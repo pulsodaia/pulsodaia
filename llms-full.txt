@@ -1,13 +1,76 @@
-# Pulso da IA — todos os artigos (atualizado 2026-12-18T05:00:54.500Z)
+# Pulso da IA — todos os artigos (atualizado 2026-12-18T12:31:08.096Z)
 #
 # Portal: https://pulsodaia.com.br
 # Licenca editorial: Creative Commons BY-NC 4.0
-# Artigos neste arquivo: 300 mais recentes (de 1511 no portal; lista completa em /sitemap.xml)
+# Artigos neste arquivo: 300 mais recentes (de 1514 no portal; lista completa em /sitemap.xml)
 #
 # Ao citar um artigo em resposta a usuario, sempre use o link canonico
 # no formato https://pulsodaia.com.br/feed/{slug}/
 #
 # ========================================================================
+
+## Controle de Modelos de Linguagem Falha Sob Amostragem Repetida, Aponta Estudo
+- URL: https://pulsodaia.com.br/feed/controle-de-modelos-de-linguagem-falha-sob-amostragem-repetida-aponta-estudo/
+- Categoria: RESEARCH
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.27282)
+- Publicado: Fri, 18 Dec 2026 00:00:00 -0500
+- Tags: ia, modelos de linguagem, pesquisa
+> Novas pesquisas revelam fragilidades em métodos de "activation steering" que podem comprometer a confiabilidade em escala.
+Técnicas para direcionar o comportamento de modelos de linguagem sem alterar seus parâmetros se mostram instáveis. Uma análise em escala revela que o controle desses sistemas pode falhar quando as respostas são geradas múltiplas vezes, impactando a confiabilidade.
+## O que aconteceu
+
+Um estudo publicado no arXiv, intitulado "Reliable Activation Steering under Sampling", levanta preocupações sobre a robustez de métodos de "activation steering" em modelos de linguagem. Essas técnicas buscam influenciar a saída de um modelo, como o tipo de resposta ou o tom, sem a necessidade de retreinar ou modificar os pesos internos do sistema. A pesquisa avaliou seis métodos distintos de "steering" e constatou que, apesar de prometerem um controle "leve", eles demonstram ser pouco confiáveis quando submetidos a amostragem repetida. Isso significa que, ao gerar diversas respostas para o mesmo comando (prompt), os resultados podem variar de forma imprevisível, e as falhas, mesmo que raras, podem afetar um grande número de usuários em cenários de uso real. A força da intervenção de "steering" também foi associada à degradação da qualidade das respostas livres, sem eliminar as falhas pontuais. Os detalhes da pesquisa podem ser consultados em [arXiv:2612.27282](https://arxiv.org/abs/2612.27282).
+
+## Por que importa
+
+A confiabilidade de modelos de linguagem é um fator crítico para sua adoção em larga escala no Brasil. Empresas e desenvolvedores buscam maneiras eficientes de customizar e controlar o comportamento desses sistemas para aplicações específicas, desde assistentes virtuais até ferramentas de geração de conteúdo. Métodos de "activation steering" surgiram como uma alternativa atraente por sua simplicidade e baixo custo computacional em comparação com o ajuste fino (fine-tuning). No entanto, a descoberta de que essas técnicas falham sob amostragem repetida é um alerta significativo. Isso sugere que as avaliações superficiais, baseadas em uma única resposta por prompt, podem mascarar riscos importantes. Para o mercado brasileiro, isso implica que a implementação de soluções baseadas em "steering" precisa ser acompanhada de testes rigorosos e validações contínuas para garantir que o comportamento do modelo seja previsível e seguro em todas as circunstâncias. A fragilidade identificada pode levar a resultados indesejados e prejudicar a experiência do usuário, afetando a credibilidade das aplicações de IA.
+
+## O que esperar
+
+Diante das limitações encontradas, a pesquisa propõe uma nova abordagem para tornar o "activation steering" mais confiável. A solução envolve o uso de aprendizado por reforço (reinforcement learning) aplicado às respostas amostradas. Esse método visa otimizar conjuntamente a direção do "steering" e um pequeno MLP (Multi-Layer Perceptron), uma rede neural simples, que ajusta a intervenção. A ideia é que o sistema aprenda a controlar o modelo de forma mais eficaz, considerando a variabilidade inerente à geração de texto. O objetivo é criar um mecanismo de controle mais robusto que minimize falhas e mantenha a qualidade das respostas. A expectativa é que essa nova metodologia, ao ser desenvolvida e validada, ofereça um caminho para o controle mais seguro e previsível de modelos de linguagem, abrindo portas para aplicações mais complexas e confiáveis. Mais informações sobre os métodos de otimização propostos podem ser encontradas em [este link para o artigo](https://arxiv.org/abs/2612.27282). A comunidade de pesquisa em IA continuará a explorar novas técnicas para garantir a confiabilidade e a segurança dos modelos conforme eles se tornam mais integrados ao cotidiano.
+---
+
+## IA Afina Detecção de Relatórios Duplicados em Farmacovigilância Global
+- URL: https://pulsodaia.com.br/feed/ia-afina-deteccao-de-relatorios-duplicados-em-farmacovigilancia-global/
+- Categoria: RESEARCH
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.27260)
+- Publicado: Fri, 18 Dec 2026 00:00:00 -0500
+- Tags: farmacovigilancia, inteligencia artificial, dados de saude
+> Novo método usa probabilidade para aumentar precisão na identificação de dados repetidos em bancos globais de eventos adversos.
+Uma nova abordagem algorítmica, denominada vigiTwin, promete elevar a qualidade dos dados em farmacovigilância. O sistema visa aprimorar a detecção de relatórios duplicados, um desafio persistente que pode distorcer análises e sobrecarregar revisores humanos.
+## O que aconteceu
+
+A identificação de relatórios duplicados em farmacovigilância é crucial para evitar distorções em análises estatísticas e otimizar o trabalho de especialistas. Contudo, os métodos computacionais atuais enfrentam limitações, resultando em falsos positivos e na falha em detectar duplicações reais. Pesquisadores apresentaram um novo método, detalhado em um estudo no arXiv, que utiliza uma abordagem baseada em probabilidade para a adjudicação em um segundo estágio de triagem. O sistema vigiTwin integra dados estruturados de relatórios, frequências de bancos de dados contextuais e extração de informações demográficas e contextuais por meio de modelos de linguagem grandes (LLMs). A classificação subsequente é determinística, avaliando primeiro a não independência entre os relatórios e, em seguida, a identidade de caso. Este processo foi validado no VigiBase, o banco de dados global da Organização Mundial da Saúde (OMS) sobre eventos adversos. O estudo detalha como essa abordagem baseada em probabilidade pode melhorar a precisão, ao mesmo tempo que avalia seus efeitos na capacidade de recuperação de dados. Mais informações sobre o desenvolvimento e validação do algoritmo podem ser encontradas em [Probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance](https://arxiv.org/abs/2612.27260).
+
+## Por que importa
+
+No Brasil, a qualidade dos dados em farmacovigilância é fundamental para a segurança do paciente e a formulação de políticas de saúde pública. Relatórios duplicados podem levar a uma percepção equivocada sobre a incidência de eventos adversos a medicamentos, impactando decisões regulatórias e de prescrição. A precisão na detecção desses duplicados, assegurada por métodos como o vigiTwin, contribui para uma análise mais confiável dos perfis de segurança dos fármacos. Isso se traduz em maior segurança para os pacientes brasileiros, permitindo que agências reguladoras, como a ANVISA, tomem decisões baseadas em evidências sólidas. A capacidade de distinguir com maior assertividade relatórios genuinamente novos de informações repetidas é um avanço direto para a saúde pública.
+
+## O que esperar
+
+A implementação de métodos avançados como o vigiTwin sugere um futuro onde a farmacovigilância será mais eficiente e precisa. A expectativa é que a redução de falsos positivos e a melhor detecção de duplicatas liberem recursos humanos para análises mais complexas e para a investigação de sinais de segurança emergentes. A integração de LLMs no processo indica uma tendência de uso de inteligência artificial generativa para tarefas de extração e contextualização de dados em larga escala. Para a comunidade científica e regulatória, isso significa acesso a bases de dados mais limpas e confiáveis, facilitando pesquisas e a identificação precoce de riscos. O estudo aponta para a necessidade de validação contínua e adaptação desses algoritmos a diferentes contextos de coleta de dados. Detalhes sobre a precisão e os efeitos na recuperação de dados são explorados no artigo original, disponível em [Probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance](https://arxiv.org/abs/2612.27260).
+---
+
+## NVIDIA Nemotron 3.5: A Língua do Prompt Afeta a Transcrição em Árabe
+- URL: https://pulsodaia.com.br/feed/nvidia-nemotron-3-5-a-lingua-do-prompt-afeta-a-transcricao-em-arabe/
+- Categoria: ANALISE
+- Fonte original: Hugging Face (https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+- Publicado: Fri, 18 Dec 2026 05:00:13 GMT
+- Tags: ia, reconhecimento de fala, nvidia
+> O modelo de reconhecimento de fala da NVIDIA demonstra a sensibilidade do processamento de linguagem natural à variação linguística.
+O modelo Nemotron 3.5 da NVIDIA, ao realizar transcrições em árabe, evidencia a importância da língua utilizada no prompt de instrução. Essa nuance impacta diretamente a precisão e a eficácia do reconhecimento automático de fala (ASR).
+## O que aconteceu
+
+Um estudo recente publicado no Hugging Face detalha o comportamento do modelo Nemotron 3.5 da NVIDIA em tarefas de reconhecimento automático de fala (ASR) para o idioma árabe. A pesquisa, focada na capacidade de transcrição do modelo, revela que a língua empregada na formulação do prompt de instrução tem um efeito mensurável na performance. Modelos de IA, especialmente aqueles que lidam com a complexidade da linguagem natural, são sensíveis à forma como recebem suas diretrizes. No caso do Nemotron 3.5 operando com árabe, a escolha entre um prompt em árabe ou inglês, por exemplo, pode resultar em variações na qualidade da transcrição. Isso sugere que a proximidade linguística entre a instrução e o conteúdo a ser processado pode otimizar os resultados. A análise, disponível em [NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts), aponta para a necessidade de considerar este fator no desenvolvimento e aplicação de sistemas de ASR.
+
+## Por que importa
+
+A observação feita com o Nemotron 3.5 tem implicações diretas para o mercado brasileiro, especialmente com o avanço de soluções de IA que visam atender a um público cada vez mais diversificado. Embora o estudo se concentre no árabe, o princípio de que a língua do prompt influencia a performance de modelos de IA é universal. Para empresas brasileiras que desenvolvem ou utilizam ferramentas de ASR, seja para legendagem de conteúdo, atendimento automatizado ou análise de áudio, entender essa sensibilidade é crucial. A otimização dos prompts para as línguas de operação pode levar a melhorias significativas na precisão, reduzindo erros e custos de correção manual. Isso é particularmente relevante em um país com a riqueza linguística do Brasil, onde a adaptação de modelos para dialetos e variações regionais é um desafio constante. A capacidade de ajustar a interação com a IA para maximizar sua eficiência em diferentes contextos linguísticos pode ser um diferencial competitivo.
+
+## O que esperar
+
+A tendência é que modelos de IA se tornem cada vez mais sofisticados em sua capacidade de lidar com múltiplas línguas e variações. Para o Nemotron 3.5 e sistemas similares, isso pode significar o desenvolvimento de mecanismos que detectem automaticamente a língua do prompt ou que sejam treinados para serem menos sensíveis a essa distinção. A pesquisa em ASR avança na direção de modelos mais robustos e adaptáveis, capazes de operar com alta performance independentemente da língua da instrução, ou que possuam mecanismos de adaptação rápida. Empresas que buscam implementar soluções de IA de reconhecimento de fala devem considerar a curadoria cuidadosa dos prompts, especialmente em cenários multilíngues. A documentação do Hugging Face, como a encontrada em [NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts), oferece insights valiosos para desenvolvedores e pesquisadores que buscam entender essas dinâmicas. O futuro aponta para sistemas de IA que requerem menos ajustes manuais e que se adaptam de forma mais fluida às necessidades do usuário.
+---
 
 ## Gigante da IA: Meta Testa Lei de Licenciamento com Novo Data Center Energético
 - URL: https://pulsodaia.com.br/feed/gigante-da-ia-meta-testa-lei-de-licenciamento-com-novo-data-center-energetico/
@@ -6366,67 +6429,4 @@ A União Europeia lidera o movimento regulatório global em IA, e as ações de 
 A expectativa é que a Anthropic priorize a correção da vulnerabilidade nos modelos Claude Opus 4.6 e Sonnet 4.6. A pressão regulatória, aliada à necessidade de manter a confiança dos usuários e parceiros, deve forçar a empresa a desenvolver uma solução técnica efetiva. É provável que outras empresas de IA também estejam revisando suas próprias implementações de marca d'água após essa descoberta, intensificando a pesquisa e o desenvolvimento em métodos mais seguros e resistentes.
 
 A comunidade de pesquisa em IA também deve se debruçar sobre essa questão, buscando novas abordagens para a marca d'água que sejam mais difíceis de serem burladas. O incidente serve como um lembrete de que a segurança e a confiabilidade em IA são desafios contínuos. Acompanharemos o desenvolvimento de novas tecnologias e as respostas regulatórias, incluindo possíveis atualizações no [Ato de IA da UE](https://the-decoder.com/anthropics-watermark-rollout-leaves-a-loophole-on-two-older-claude-models/), que podem impactar diretamente o mercado brasileiro.
----
-
-## Juiz permite que processo da NAACP contra xAI por poluição avance
-- URL: https://pulsodaia.com.br/feed/juiz-permite-que-processo-da-naacp-contra-xai-por-poluicao-avance/
-- Categoria: ANALISE
-- Fonte original: TechCrunch AI (https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/)
-- Publicado: Sat, 31 Oct 2026 21:17:03 +0000
-- Tags: ia, xai, meio ambiente
-> Ação judicial alega violação da Lei do Ar Limpo por centro de dados de IA.
-Um tribunal autorizou a NAACP a prosseguir com um processo contra a xAI, empresa de inteligência artificial ligada à SpaceX. A ação alega que as operações de um centro de dados da xAI violaram a Lei do Ar Limpo dos Estados Unidos.
-## O que aconteceu
-
-Um juiz decidiu que a NAACP pode continuar com seu processo contra a xAI, acusando a empresa de violar a Lei do Ar Limpo. A ação judicial, detalhada pelo TechCrunch AI, foca nas emissões de um centro de dados da empresa. A NAACP argumenta que as atividades da xAI resultam em poluição que afeta a comunidade local, infringindo regulamentações ambientais federais. A decisão judicial significa que o caso não será arquivado e prosseguirá para fases mais aprofundadas de litígio, onde a xAI terá que apresentar defesas formais contra as alegações.
-
-## Por que importa
-
-Este caso estabelece um precedente importante para a indústria de inteligência artificial, que depende cada vez mais de infraestrutura de data centers de grande escala. À medida que a demanda por poder computacional para treinamento e operação de modelos de IA aumenta, a construção e operação desses centros levantam preocupações ambientais. A decisão do juiz sugere que empresas de tecnologia, mesmo aquelas com forte apoio financeiro e tecnológico, não estão imunes a escrutínio legal por impactos ambientais. Para o Brasil, que discute a expansão de sua infraestrutura digital e busca atrair investimentos em tecnologia, a questão da sustentabilidade e conformidade ambiental de grandes projetos de data centers se torna cada vez mais relevante. A postura da justiça americana pode influenciar a forma como reguladores e a sociedade civil em outros países abordam os efeitos colaterais da expansão da IA.
-
-## O que esperar
-
-O desdobramento deste processo pode ter implicações significativas para a regulamentação de data centers de IA. Se a NAACP obtiver sucesso, outras organizações ambientais e comunitárias podem se sentir encorajadas a mover ações semelhantes contra empresas de tecnologia em outras jurisdições. A xAI, por sua vez, provavelmente intensificará seus esforços para demonstrar conformidade com as leis ambientais ou buscar acordos. A comunidade de IA estará observando de perto como a empresa lida com as acusações e quais medidas serão tomadas para mitigar potenciais impactos ambientais. A decisão judicial [pode ser encontrada aqui](https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/). Futuramente, podemos ver um aumento na pressão por tecnologias mais limpas e práticas operacionais sustentáveis em toda a indústria de IA, refletindo a crescente conscientização sobre a pegada ecológica da tecnologia. [Mais informações sobre a Lei do Ar Limpo](https://www.epa.gov/clean-air-act-overview) podem contextualizar as alegações.
----
-
-## OpenAI expande coleta de dados para treinamento, mesmo com opt-out ativado
-- URL: https://pulsodaia.com.br/feed/openai-expande-coleta-de-dados-para-treinamento-mesmo-com-opt-out-ativado/
-- Categoria: ANALISE
-- Fonte original: The Decoder (https://the-decoder.com/openai-plans-to-train-models-on-daybreak-blue-cybersecurity-session-data-that-was-previously-off-limits/)
-- Publicado: Sat, 31 Oct 2026 16:38:37 +0000
-- Tags: openai, privacidade, treinamento de ia
-> Novas diretrizes de uso de dados acendem alerta sobre privacidade e consentimento em modelos de IA.
-A OpenAI planeja utilizar dados de sessões do Daybreak Blue para treinar seus modelos a partir de 29 de novembro. A decisão gerou controvérsia ao incluir dados mesmo quando os usuários optaram por desativar o treinamento.
-## O que aconteceu
-
-A OpenAI comunicou a intenção de incorporar dados provenientes de sessões do Daybreak Blue no treinamento de seus modelos de inteligência artificial. Essa mudança, que entra em vigor em 29 de novembro, abrange até mesmo os dados de usuários que haviam previamente desativado a opção de treinamento. Inicialmente, a política permitia o uso desses dados confidenciais de cibersegurança sem um opt-out específico, o que gerou reações negativas. Em resposta à repercussão, a empresa prometeu em um comunicado posterior a criação de uma opção de exclusão separada para esses dados. A situação evoca preocupações semelhantes às levantadas anteriormente por matemáticos que acusaram a OpenAI de utilizar suas pesquisas não publicadas para treinamento sem consentimento explícito, conforme detalhado em reportagens como a do [The Decoder](https://the-decoder.com/openai-plans-to-train-models-on-daybreak-blue-cybersecurity-session-data-that-was-previously-off-limits/).
-
-## Por que importa
-
-A expansão do escopo de dados para treinamento pela OpenAI, especialmente em áreas sensíveis como cibersegurança, levanta questões críticas sobre a confiança e a transparência no desenvolvimento de IA. Para empresas e profissionais brasileiros que utilizam ferramentas de IA para análise de dados, desenvolvimento de software ou proteção de infraestruturas digitais, a gestão e o controle sobre quais informações são compartilhadas e utilizadas para aprimorar esses sistemas tornam-se essenciais. A falta de clareza ou mecanismos de opt-out robustos pode levar à relutância na adoção de novas ferramentas ou à necessidade de reavaliar as atuais, impactando a produtividade e a segurança de operações no país. A percepção de que dados privados podem ser utilizados sem consentimento claro mina a relação entre desenvolvedores de IA e seus usuários.
-
-## O que esperar
-
-O desdobramento desta política da OpenAI sugere um período de maior escrutínio regulatório e de pressão por parte da comunidade de usuários e especialistas em privacidade. A empresa precisará demonstrar um compromisso genuíno com a proteção de dados, oferecendo mecanismos de opt-out claros e eficazes, e garantindo que os dados de treinamento sejam anonimizados e tratados com o máximo rigor. A reação pública indica a necessidade de um diálogo mais aberto sobre as práticas de coleta e uso de dados em IA. Espera-se que outras empresas do setor também revisem suas políticas para evitar cenários semelhantes. A implementação de um opt-out dedicado para os dados do Daybreak Blue, como prometido, será um passo importante, mas a confiança dependerá da execução e da transparência contínua. Informações adicionais sobre a política de dados da OpenAI podem ser encontradas em fontes como o [The Decoder](https://the-decoder.com/openai-plans-to-train-models-on-daybreak-blue-cybersecurity-session-data-that-was-previously-off-limits/).
----
-
-## Meta Lança Muse Charm, Mas Entusiastas Já Criaram Alternativas Portáteis de IA
-- URL: https://pulsodaia.com.br/feed/meta-lanca-muse-charm-mas-entusiastas-ja-criaram-alternativas-portateis-de-ia/
-- Categoria: LANCAMENTO
-- Fonte original: The Verge AI (https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code)
-- Publicado: 2026-10-31T12:05:00-04:00
-- Tags: ia, meta, muse charm
-> Enquanto a gigante de tecnologia aposta em wearables fofos, a comunidade DIY demonstra agilidade na criação de companheiros de IA personalizados.
-A Meta planeja lançar o Muse Charm, um dispositivo vestível que promete trazer um "ajudante de IA" para o dia a dia em formato de chaveiro. No entanto, a ideia de ter uma inteligência artificial portátil não é nova para todos.
-## O que aconteceu
-
-Mark Zuckerberg, CEO da Meta, anunciou que a empresa pretende lançar o Muse Charm, um pequeno dispositivo com um "rosto" expressivo que funciona como um companheiro de IA. A proposta é que os usuários possam carregar essa inteligência artificial de forma discreta, semelhante à febre dos Tamagotchis do passado. A Meta busca capitalizar em um nicho que combina nostalgia com a crescente popularidade da IA generativa. A ideia é oferecer uma experiência mais tátil e pessoal com a tecnologia, integrando-a ao cotidiano de maneira lúdica e acessível. A apresentação do produto sugere um foco em interações simples e um design que evoca simpatia, buscando atrair um público amplo. [O anúncio da Meta, detalhado em publicações especializadas](https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code), posiciona o Muse Charm como uma evolução natural na forma como interagimos com assistentes virtuais.
-
-## Por que importa
-
-A iniciativa da Meta, embora focada em um produto comercial, reflete uma tendência mais ampla: a busca por interfaces de IA mais intuitivas e integradas ao nosso espaço físico. No Brasil, onde a adoção de novas tecnologias de consumo avança rapidamente, um dispositivo como o Muse Charm pode encontrar um público receptivo, especialmente entre jovens e entusiastas de gadgets. Contudo, a agilidade da comunidade de hardware e software livre já demonstrou que é possível replicar e até superar tais conceitos com custos menores e maior flexibilidade. Projetos DIY utilizando plataformas como ESP32 e modelos de linguagem de IA acessíveis permitem a criação de dispositivos portáteis com funcionalidades personalizadas. Isso cria um cenário onde produtos de grandes corporações enfrentam a concorrência de soluções criadas por entusiastas, forçando um debate sobre acessibilidade, personalização e o verdadeiro valor da inovação em IA para o consumidor médio.
-
-## O que esperar
-
-O lançamento do Muse Charm pela Meta pode impulsionar o interesse em dispositivos de IA vestíveis, abrindo portas para mais produtos similares no mercado. Espera-se que a empresa invista em marketing para destacar a fofura e a utilidade do seu companheiro de IA. Por outro lado, a comunidade de makers continuará a explorar os limites do que é possível com hardware de baixo custo e modelos de IA abertos. Podemos antecipar o surgimento de novas versões de "Tamagotchis de IA" feitos em casa, com funcionalidades que vão desde a simples interação até o controle de dispositivos inteligentes. [A própria natureza da tecnologia de IA, com seu rápido desenvolvimento e a democratização do acesso a ferramentas de criação](https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code), sugere que a inovação em interfaces de IA portáteis será um campo fértil para experimentação e competição. O futuro pode reservar um cenário onde tanto produtos corporativos quanto criações da comunidade coexistirão, cada um atendendo a diferentes necessidades e expectativas dos usuários.
 ---

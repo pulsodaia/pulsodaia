@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-18T04:53:45.854Z",
+  "generated_at": "2026-12-18T12:23:30.575Z",
   "articles": [
+    {
+      "slug": "controle-de-modelos-de-linguagem-falha-sob-amostragem-repetida-aponta-estudo",
+      "headline": "Controle de Modelos de Linguagem Falha Sob Amostragem Repetida, Aponta Estudo",
+      "subtitle": "Novas pesquisas revelam fragilidades em métodos de \"activation steering\" que podem comprometer a confiabilidade em escala.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.27282",
+      "category": "research",
+      "tags": [
+        "ia",
+        "modelos de linguagem",
+        "pesquisa"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-18T12:23:30.514Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "ia-afina-deteccao-de-relatorios-duplicados-em-farmacovigilancia-global",
+      "headline": "IA Afina Detecção de Relatórios Duplicados em Farmacovigilância Global",
+      "subtitle": "Novo método usa probabilidade para aumentar precisão na identificação de dados repetidos em bancos globais de eventos adversos.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.27260",
+      "category": "research",
+      "tags": [
+        "farmacovigilancia",
+        "inteligencia artificial",
+        "dados de saude"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-18T12:23:19.869Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "nvidia-nemotron-3-5-a-lingua-do-prompt-afeta-a-transcricao-em-arabe",
+      "headline": "NVIDIA Nemotron 3.5: A Língua do Prompt Afeta a Transcrição em Árabe",
+      "subtitle": "O modelo de reconhecimento de fala da NVIDIA demonstra a sensibilidade do processamento de linguagem natural à variação linguística.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "category": "opensource",
+      "tags": [
+        "ia",
+        "reconhecimento de fala",
+        "nvidia"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "written_at": "2026-12-18T12:23:06.779Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpeg"
+    },
     {
       "slug": "gigante-da-ia-meta-testa-lei-de-licenciamento-com-novo-data-center-energetico",
       "headline": "Gigante da IA: Meta Testa Lei de Licenciamento com Novo Data Center Energético",
