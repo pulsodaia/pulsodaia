@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-18T12:23:30.575Z",
+  "generated_at": "2026-12-18T18:44:40.576Z",
   "articles": [
+    {
+      "slug": "anthropic-busca-cientistas-para-validar-milhares-de-hipoteses-biologicas-geradas",
+      "headline": "Anthropic Busca Cientistas Para Validar Milhares de Hipóteses Biológicas Geradas por IA",
+      "subtitle": "A startup de IA quer acelerar descobertas científicas com auxílio humano, oferecendo incentivos financeiros.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "category": "mercado",
+      "tags": [
+        "ia",
+        "biologia",
+        "pesquisa cientifica",
+        "anthropic"
+      ],
+      "read_time_min": 3,
+      "published_at": "2026-12-18T08:00:03-05:00",
+      "written_at": "2026-12-18T18:44:40.342Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "chatgpt-ganha-visao-openai-integra-chat-por-video-ao-modelo",
+      "headline": "ChatGPT Ganha Visão: OpenAI Integra Chat por Vídeo ao Modelo",
+      "subtitle": "A capacidade de interagir visualmente com a IA abre novas frentes para aplicações no Brasil.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "category": "mercado",
+      "tags": [
+        "chatgpt",
+        "openai",
+        "videochat"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "written_at": "2026-12-18T18:44:29.917Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.jpeg"
+    },
+    {
+      "slug": "adaptadores-unificados-para-qwen4-simplificam-codificacao-de-agentes-de-ia",
+      "headline": "Adaptadores Unificados para Qwen4 Simplificam Codificação de Agentes de IA",
+      "subtitle": "Novos adaptadores LoRA prometem eficiência em diferentes níveis de raciocínio para modelos Qwen4, impactando o desenvolvimento de aplicações de IA no Brasil.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "opensource",
+      "tags": [
+        "ia",
+        "modelos de linguagem",
+        "qwen4",
+        "hugging face",
+        "adaptadores lora"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "written_at": "2026-12-18T18:44:19.878Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "controle-de-modelos-de-linguagem-falha-sob-amostragem-repetida-aponta-estudo",
       "headline": "Controle de Modelos de Linguagem Falha Sob Amostragem Repetida, Aponta Estudo",
