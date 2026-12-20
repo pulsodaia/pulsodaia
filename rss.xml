@@ -6,8 +6,26 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:01:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:24:03 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Senado Americano Aprova Novas Restrições à Exportação de Chips</title>
+      <link>https://pulsodaia.com.br/feed/senado-americano-aprova-novas-restricoes-a-exportacao-de-chips/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/senado-americano-aprova-novas-restricoes-a-exportacao-de-chips/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:16:48 GMT</pubDate>
+      <description>Medida impacta cadeias de suprimentos globais e o desenvolvimento de IA no Brasil.</description>
+      <category>MERCADO</category>
+      <source url="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch AI</source>
+    </item>
+    <item>
+      <title>Diretor de 'Duna' Afirma Ausência de IA no Filme, Levanta Questões sobre Criatividade Humana</title>
+      <link>https://pulsodaia.com.br/feed/diretor-de-duna-afirma-ausencia-de-ia-no-filme-levanta-questoes-sobre-criativida/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/diretor-de-duna-afirma-ausencia-de-ia-no-filme-levanta-questoes-sobre-criativida/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:16:37 GMT</pubDate>
+      <description>A declaração de Denis Villeneuve reacende o debate sobre o papel da inteligência artificial na arte.</description>
+      <category>ANALISE</category>
+      <source url="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">TechCrunch AI</source>
+    </item>
     <item>
       <title>Nadella: IA favorece cibercriminosos; laboratórios devem focar em defesa</title>
       <link>https://pulsodaia.com.br/feed/nadella-ia-favorece-cibercriminosos-laboratorios-devem-focar-em-defesa/</link>
@@ -439,24 +457,6 @@
       <description>Novas funcionalidades visam otimizar o fluxo de trabalho de desenvolvedores e proteger contra ações de risco.</description>
       <category>LANCAMENTO</category>
       <source url="https://github.com/anthropics/claude-code/releases/tag/v2.1.347">Claude Code</source>
-    </item>
-    <item>
-      <title>IA Gera Programas Autoverificáveis a Partir de Instruções</title>
-      <link>https://pulsodaia.com.br/feed/ia-gera-programas-autoverificaveis-a-partir-de-instrucoes/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-gera-programas-autoverificaveis-a-partir-de-instrucoes/</guid>
-      <pubDate>Tue, 15 Dec 2026 04:49:25 GMT</pubDate>
-      <description>Nova técnica compila requisições em código, reduzindo erros e aumentando confiabilidade.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face</source>
-    </item>
-    <item>
-      <title>Precisão de Respostas em IA: Evidências e Verificabilidade em Sistemas RAG</title>
-      <link>https://pulsodaia.com.br/feed/precisao-de-respostas-em-ia-evidencias-e-verificabilidade-em-sistemas-rag/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/precisao-de-respostas-em-ia-evidencias-e-verificabilidade-em-sistemas-rag/</guid>
-      <pubDate>Mon, 14 Dec 2026 06:15:55 GMT</pubDate>
-      <description>Um estudo aponta a fragilidade na rastreabilidade de informações geradas por modelos de linguagem, mesmo quando as respostas são corretas.</description>
-      <category>RESEARCH</category>
-      <source url="https://arxiv.org/abs/2612.17422">ArXiv cs.AI</source>
     </item>
   </channel>
 </rss>
