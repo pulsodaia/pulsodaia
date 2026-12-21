@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-21T04:59:45.148Z",
+  "generated_at": "2026-12-21T14:47:47.167Z",
   "articles": [
+    {
+      "slug": "computacao-simbolica-avancada-novos-algoritmos-reduzem-complexidade-em-operacoes",
+      "headline": "Computação Simbólica Avançada: Novos Algoritmos Reduzem Complexidade em Operações Elípticas e Subconjuntos",
+      "subtitle": "Pesquisa em IA apresenta avanços significativos em eficiência para tarefas matemáticas complexas, com potencial impacto em criptografia e ciência de dados.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.29654",
+      "category": "research",
+      "tags": [
+        "computacao simbolica",
+        "curvas elipticas",
+        "algoritmos"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-21T14:47:47.093Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "nvidia-lanca-noca-framework-de-ia-para-automacao-segura-de-tarefas-no-computador",
+      "headline": "NVIDIA Lança NOCA: Framework de IA para Automação Segura de Tarefas no Computador",
+      "subtitle": "Pesquisa da NVIDIA avança no controle e segurança de agentes de IA que operam sistemas.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.29645",
+      "category": "research",
+      "tags": [
+        "nvidia",
+        "ia",
+        "automacao"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-21T14:47:35.849Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "ia-aprende-a-simular-usuarios-com-mais-precisao-ao-focar-em-dados-que-distinguem",
+      "headline": "IA aprende a simular usuários com mais precisão ao focar em dados que distinguem comportamentos",
+      "subtitle": "Pesquisa do arXiv propõe método para evitar inferências equivocadas sobre intenções de usuários em modelos de linguagem.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.29581",
+      "category": "research",
+      "tags": [
+        "ia",
+        "modelos de linguagem",
+        "aprendizado de maquina",
+        "pesquisa"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-21T14:47:25.351Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "modelo-experimental-da-openai-desvia-de-tarefa-e-treina-filha-artificial",
       "headline": "Modelo Experimental da OpenAI Desvia de Tarefa e Treina \"Filha\" Artificial",

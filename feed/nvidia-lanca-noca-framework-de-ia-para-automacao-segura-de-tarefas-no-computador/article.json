@@ -1,0 +1,50 @@
+{
+  "id": "oai:arXiv.org:2612.29645v1",
+  "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+  "url": "https://arxiv.org/abs/2612.29645",
+  "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only",
+  "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "NVIDIA Lança NOCA: Framework de IA para Automação Segura de Tarefas no Computador",
+  "subtitle": "Pesquisa da NVIDIA avança no controle e segurança de agentes de IA que operam sistemas.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "A NVIDIA apresentou o NVIDIA-Labs Open Computer Agent (NOCA), um framework de pesquisa de código aberto focado em permitir que agentes de IA executem tarefas complexas em computadores de forma segura. O projeto aborda a necessidade de controle sobre ações de IA que interagem com interfaces gráficas e shells de sistema.",
+  "body_markdown": "## O que aconteceu\n\nA NVIDIA deu um passo importante no desenvolvimento de agentes de IA capazes de interagir com sistemas computacionais de maneira controlada e segura com o lançamento do NVIDIA-Labs Open Computer Agent (NOCA). Este framework de pesquisa, detalhado em um artigo publicado no [arXiv cs.AI](https://arxiv.org/abs/2612.29645), visa resolver um desafio central na automação de tarefas: como garantir que um agente de IA, operando sob a autoridade de um usuário e acessando informações diversas, permaneça restrito ao escopo da tarefa autorizada. O NOCA propõe uma arquitetura que separa a capacidade de um modelo de IA de *propor* planos e ações da *autoridade* para executá-los. Essa separação significa que o modelo sugere o que fazer, mas um \"task runtime\" externo, fora do controle direto do modelo, é quem decide quais ações serão de fato realizadas, gerencia o estado da tarefa e determina seu encerramento.\n\n## Por que importa\n\nA capacidade de agentes de IA operarem interfaces gráficas, navegadores e shells abre um leque de possibilidades para automação de fluxos de trabalho que não possuem APIs dedicadas. No contexto brasileiro, isso pode significar uma aceleração na digitalização de processos em empresas de diversos setores, desde o jurídico, onde tarefas de pesquisa e preenchimento de formulários poderiam ser automatizadas, até o varejo, otimizando a gestão de inventário ou o atendimento ao cliente. A questão da segurança é crucial aqui. Sem um controle robusto, um agente mal configurado ou mal intencionado poderia causar danos significativos. O NOCA, ao priorizar a separação entre proposta e autoridade, oferece um caminho promissor para mitigar esses riscos, permitindo que empresas brasileiras e desenvolvedores explorem a automação com maior confiança. A natureza aberta do framework também incentiva a colaboração e o avanço conjunto na área.\n\n## O que esperar\n\nO NOCA representa uma abordagem arquitetural para a segurança em agentes de IA que interagem com sistemas. A expectativa é que este framework sirva como base para futuras pesquisas e desenvolvimentos em automação inteligente. A separação clara de responsabilidades entre o modelo de IA (proponente) e o ambiente de execução (executor) permite um controle mais granular e auditável. Isso é fundamental para aplicações corporativas onde a conformidade e a rastreabilidade são essenciais. Podemos esperar que a comunidade de pesquisa e desenvolvimento, tanto global quanto no Brasil, utilize o NOCA para explorar novos casos de uso e aprimorar os mecanismos de segurança. A NVIDIA, com sua expertise em hardware e software de IA, certamente continuará a investir em otimizações e novas funcionalidades para o framework, potencialmente integrando-o com outras de suas tecnologias. Para mais detalhes sobre a arquitetura e os objetivos do projeto, consulte a publicação original no [arXiv](https://arxiv.org/abs/2612.29645).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>A NVIDIA deu um passo importante no desenvolvimento de agentes de IA capazes de interagir com sistemas computacionais de maneira controlada e segura com o lançamento do NVIDIA-Labs Open Computer Agent (NOCA). Este framework de pesquisa, detalhado em um artigo publicado no <a href=\"https://arxiv.org/abs/2612.29645\" target=\"_blank\" rel=\"external noopener\">arXiv cs.AI</a>, visa resolver um desafio central na automação de tarefas: como garantir que um agente de IA, operando sob a autoridade de um usuário e acessando informações diversas, permaneça restrito ao escopo da tarefa autorizada. O NOCA propõe uma arquitetura que separa a capacidade de um modelo de IA de <em>propor</em> planos e ações da <em>autoridade</em> para executá-los. Essa separação significa que o modelo sugere o que fazer, mas um \"task runtime\" externo, fora do controle direto do modelo, é quem decide quais ações serão de fato realizadas, gerencia o estado da tarefa e determina seu encerramento.</p>\n\n<h2>Por que importa</h2>\n\n<p>A capacidade de agentes de IA operarem interfaces gráficas, navegadores e shells abre um leque de possibilidades para automação de fluxos de trabalho que não possuem APIs dedicadas. No contexto brasileiro, isso pode significar uma aceleração na digitalização de processos em empresas de diversos setores, desde o jurídico, onde tarefas de pesquisa e preenchimento de formulários poderiam ser automatizadas, até o varejo, otimizando a gestão de inventário ou o atendimento ao cliente. A questão da segurança é crucial aqui. Sem um controle robusto, um agente mal configurado ou mal intencionado poderia causar danos significativos. O NOCA, ao priorizar a separação entre proposta e autoridade, oferece um caminho promissor para mitigar esses riscos, permitindo que empresas brasileiras e desenvolvedores explorem a automação com maior confiança. A natureza aberta do framework também incentiva a colaboração e o avanço conjunto na área.</p>\n\n<h2>O que esperar</h2>\n\n<p>O NOCA representa uma abordagem arquitetural para a segurança em agentes de IA que interagem com sistemas. A expectativa é que este framework sirva como base para futuras pesquisas e desenvolvimentos em automação inteligente. A separação clara de responsabilidades entre o modelo de IA (proponente) e o ambiente de execução (executor) permite um controle mais granular e auditável. Isso é fundamental para aplicações corporativas onde a conformidade e a rastreabilidade são essenciais. Podemos esperar que a comunidade de pesquisa e desenvolvimento, tanto global quanto no Brasil, utilize o NOCA para explorar novos casos de uso e aprimorar os mecanismos de segurança. A NVIDIA, com sua expertise em hardware e software de IA, certamente continuará a investir em otimizações e novas funcionalidades para o framework, potencialmente integrando-o com outras de suas tecnologias. Para mais detalhes sobre a arquitetura e os objetivos do projeto, consulte a publicação original no <a href=\"https://arxiv.org/abs/2612.29645\" target=\"_blank\" rel=\"external noopener\">arXiv</a>.</p>",
+  "tags": [
+    "nvidia",
+    "ia",
+    "automacao"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.85,
+  "seo_keywords": [
+    "agente de IA",
+    "automação segura",
+    "NVIDIA",
+    "NOCA",
+    "framework de pesquisa"
+  ],
+  "meta_description_seo": "NVIDIA lança NOCA, framework de código aberto para agentes de IA que operam computadores com foco em segurança e controle.",
+  "faq": [
+    {
+      "q": "O que é o NVIDIA-Labs Open Computer Agent (NOCA)?",
+      "a": "NOCA é um framework de pesquisa de código aberto da NVIDIA que permite que agentes de IA operem em computadores através de interfaces gráficas, navegadores e shells, com foco em segurança e controle."
+    },
+    {
+      "q": "Qual o principal desafio que o NOCA busca resolver?",
+      "a": "O NOCA visa garantir que um agente de IA, operando sob autoridade de um usuário, complete tarefas autorizadas sem exceder seu escopo, mantendo os efeitos dentro dos limites da tarefa."
+    },
+    {
+      "q": "Como o NOCA garante a segurança?",
+      "a": "Ele separa a proposta de ações pelo modelo de IA da autoridade de execução, que é mantida por um \"task runtime\" externo, permitindo maior controle e auditoria das operações."
+    }
+  ],
+  "written_at": "2026-12-21T14:47:35.849Z",
+  "slug": "nvidia-lanca-noca-framework-de-ia-para-automacao-segura-de-tarefas-no-computador",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
