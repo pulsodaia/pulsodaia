@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-12-21T14:47:47.167Z",
+  "generated_at": "2026-12-21T22:54:53.351Z",
   "articles": [
+    {
+      "slug": "ia-generativa-controla-robos-em-simulacao-avancada",
+      "headline": "IA Generativa Controla Robôs em Simulação Avançada",
+      "subtitle": "Novos métodos conectam linguagem natural à ação física em ambientes virtuais.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "opensource",
+      "tags": [
+        "ia generativa",
+        "robótica",
+        "simulação"
+      ],
+      "read_time_min": 4,
+      "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "written_at": "2026-12-21T22:54:53.093Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "ia-para-dispositivos-moveis-lfm3-com-dflash2-acelera-processamento-em-ate-4-5x",
+      "headline": "IA para Dispositivos Móveis: LFM3 com DFlash2 Acelera Processamento em até 4.5x",
+      "subtitle": "Novas otimizações prometem modelos de linguagem mais eficientes em smartphones e laptops.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "opensource",
+      "tags": [
+        "ia",
+        "modelos de linguagem",
+        "otimizacao",
+        "hugging face"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "written_at": "2026-12-21T22:54:42.997Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.gif"
+    },
+    {
+      "slug": "google-compila-70-dicas-de-ia-para-usuarios-em-2026",
+      "headline": "Google compila 70 dicas de IA para usuários em 2026",
+      "subtitle": "Plataforma de IA da gigante de tecnologia detalha novas funcionalidades e usos práticos.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "Google AI",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "category": "google",
+      "tags": [
+        "google ai",
+        "gemini",
+        "inteligência artificial"
+      ],
+      "read_time_min": 3,
+      "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "written_at": "2026-12-21T22:54:33.402Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
     {
       "slug": "computacao-simbolica-avancada-novos-algoritmos-reduzem-complexidade-em-operacoes",
       "headline": "Computação Simbólica Avançada: Novos Algoritmos Reduzem Complexidade em Operações Elípticas e Subconjuntos",
