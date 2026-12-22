@@ -1,0 +1,50 @@
+{
+  "id": "oai:arXiv.org:2612.31455v1",
+  "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+  "url": "https://arxiv.org/abs/2612.31455",
+  "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and visual quality (L3). The levels represent progressively demanding criteria rather than strict seque",
+  "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "Nova Ferramenta Avalia Geração de Apresentações por IA para o Mundo Corporativo",
+  "subtitle": "Pesquisadores lançam benchmark para medir a qualidade de apresentações criadas por modelos de linguagem, visando aplicações práticas.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "A criação de apresentações por inteligência artificial é um passo importante para a automação de tarefas de escritório. No entanto, a avaliação da qualidade dessas gerações tem sido um desafio. Um novo benchmark, o DeskEval-Slides, surge para preencher essa lacuna, oferecendo uma análise detalhada e alinhada com o uso profissional.",
+  "body_markdown": "## O que aconteceu\n\nPesquisadores apresentaram o DeskEval-Slides, um novo benchmark projetado para avaliar a geração de apresentações por modelos de linguagem grandes (LLMs). O objetivo é oferecer uma métrica mais precisa e alinhada com as demandas do ambiente de trabalho. O benchmark é composto por 192 tarefas de geração de apresentações completas, distribuídas em oito domínios de aplicação. Essa diversidade busca refletir a variedade de solicitações encontradas no mundo real, cobrindo um amplo espectro de capacidades dos modelos. A avaliação proposta é granular, permitindo identificar falhas específicas que métricas agregadas poderiam mascarar. O estudo detalha a metodologia em seu artigo disponível no arXiv: <a href=\"https://arxiv.org/abs/2612.31455\" target=\"_blank\" rel=\"external noopener\">DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</a>.\n\n## Por que importa\n\nNo Brasil, empresas e profissionais buscam cada vez mais otimizar fluxos de trabalho com o auxílio da IA. A capacidade de gerar apresentações de alta qualidade e confiáveis é crucial para a produtividade em áreas como marketing, vendas e educação corporativa. Benchmarks anteriores, embora úteis, frequentemente apresentavam pontuações gerais que não detalhavam onde os modelos falhavam. Isso dificultava o aprimoramento de sistemas para tarefas específicas. O DeskEval-Slides aborda essa questão ao fornecer uma análise detalhada, permitindo que desenvolvedores identifiquem e corrijam problemas pontuais, como a coesão do conteúdo, a adequação visual ou a precisão das informações. Essa granularidade é essencial para que as ferramentas de IA se tornem verdadeiramente úteis no dia a dia profissional brasileiro, facilitando a criação de materiais mais eficazes e personalizados.\n\n## O que esperar\n\nCom o DeskEval-Slides, espera-se um avanço na qualidade das ferramentas de geração de apresentações por IA. A disponibilidade deste benchmark incentiva o desenvolvimento de modelos mais robustos e capazes de atender às expectativas do mercado. A metodologia de avaliação baseada em evidências, descrita no artigo, promete guiar futuras pesquisas e melhorias. A tendência é que os LLMs evoluam para entregar não apenas o conteúdo, mas também a estrutura e o estilo adequados para cada tipo de apresentação. Isso pode significar menos tempo gasto em tarefas repetitivas e mais foco na estratégia e na comunicação. A comunidade de pesquisa poderá utilizar o <a href=\"https://arxiv.org/abs/2612.31455\" target=\"_blank\" rel=\"external noopener\">DeskEval-Slides</a> para comparar o desempenho de diferentes modelos e impulsionar a inovação no campo da geração de artefatos de escritório por IA.",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Pesquisadores apresentaram o DeskEval-Slides, um novo benchmark projetado para avaliar a geração de apresentações por modelos de linguagem grandes (LLMs). O objetivo é oferecer uma métrica mais precisa e alinhada com as demandas do ambiente de trabalho. O benchmark é composto por 192 tarefas de geração de apresentações completas, distribuídas em oito domínios de aplicação. Essa diversidade busca refletir a variedade de solicitações encontradas no mundo real, cobrindo um amplo espectro de capacidades dos modelos. A avaliação proposta é granular, permitindo identificar falhas específicas que métricas agregadas poderiam mascarar. O estudo detalha a metodologia em seu artigo disponível no arXiv: <a href=\"https://arxiv.org/abs/2612.31455\" target=\"_blank\" rel=\"external noopener\">DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>No Brasil, empresas e profissionais buscam cada vez mais otimizar fluxos de trabalho com o auxílio da IA. A capacidade de gerar apresentações de alta qualidade e confiáveis é crucial para a produtividade em áreas como marketing, vendas e educação corporativa. Benchmarks anteriores, embora úteis, frequentemente apresentavam pontuações gerais que não detalhavam onde os modelos falhavam. Isso dificultava o aprimoramento de sistemas para tarefas específicas. O DeskEval-Slides aborda essa questão ao fornecer uma análise detalhada, permitindo que desenvolvedores identifiquem e corrijam problemas pontuais, como a coesão do conteúdo, a adequação visual ou a precisão das informações. Essa granularidade é essencial para que as ferramentas de IA se tornem verdadeiramente úteis no dia a dia profissional brasileiro, facilitando a criação de materiais mais eficazes e personalizados.</p>\n\n<h2>O que esperar</h2>\n\n<p>Com o DeskEval-Slides, espera-se um avanço na qualidade das ferramentas de geração de apresentações por IA. A disponibilidade deste benchmark incentiva o desenvolvimento de modelos mais robustos e capazes de atender às expectativas do mercado. A metodologia de avaliação baseada em evidências, descrita no artigo, promete guiar futuras pesquisas e melhorias. A tendência é que os LLMs evoluam para entregar não apenas o conteúdo, mas também a estrutura e o estilo adequados para cada tipo de apresentação. Isso pode significar menos tempo gasto em tarefas repetitivas e mais foco na estratégia e na comunicação. A comunidade de pesquisa poderá utilizar o <a href=\"https://arxiv.org/abs/2612.31455\" target=\"_blank\" rel=\"external noopener\">DeskEval-Slides</a> para comparar o desempenho de diferentes modelos e impulsionar a inovação no campo da geração de artefatos de escritório por IA.</p>",
+  "tags": [
+    "ia",
+    "apresentacoes",
+    "benchmark"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "geração de apresentações por IA",
+    "LLM",
+    "benchmark corporativo",
+    "DeskEval-Slides",
+    "avaliação de IA"
+  ],
+  "meta_description_seo": "Novo benchmark DeskEval-Slides avalia a qualidade de apresentações geradas por IA. Foco em uso corporativo e análise granular para aprimoramento.",
+  "faq": [
+    {
+      "q": "O que é o DeskEval-Slides?",
+      "a": "É um novo benchmark desenvolvido para avaliar a qualidade e a adequação das apresentações criadas por modelos de linguagem grandes (LLMs), focado em cenários de uso profissional."
+    },
+    {
+      "q": "Por que este benchmark é importante para empresas?",
+      "a": "Ele permite uma avaliação mais precisa da capacidade da IA em gerar apresentações úteis e confiáveis, auxiliando na escolha e aprimoramento de ferramentas para otimizar fluxos de trabalho corporativos."
+    },
+    {
+      "q": "O que o DeskEval-Slides mede especificamente?",
+      "a": "O benchmark avalia a geração de apresentações de forma detalhada, cobrindo diversas dimensões de qualidade e permitindo diagnosticar falhas específicas em vez de apenas fornecer uma pontuação geral."
+    }
+  ],
+  "written_at": "2026-12-22T21:20:31.246Z",
+  "slug": "nova-ferramenta-avalia-geracao-de-apresentacoes-por-ia-para-o-mundo-corporativo",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}

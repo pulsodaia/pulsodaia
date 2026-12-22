@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:25:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:27:57 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Nova Ferramenta Avalia Geração de Apresentações por IA para o Mundo Corporativo</title>
+      <link>https://pulsodaia.com.br/feed/nova-ferramenta-avalia-geracao-de-apresentacoes-por-ia-para-o-mundo-corporativo/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/nova-ferramenta-avalia-geracao-de-apresentacoes-por-ia-para-o-mundo-corporativo/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:20:31 GMT</pubDate>
+      <description>Pesquisadores lançam benchmark para medir a qualidade de apresentações criadas por modelos de linguagem, visando aplicações práticas.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.31455">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>IA em Revisão Científica: Menos Clichês, Mais Trabalho para Editores</title>
+      <link>https://pulsodaia.com.br/feed/ia-em-revisao-cientifica-menos-cliches-mais-trabalho-para-editores/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-em-revisao-cientifica-menos-cliches-mais-trabalho-para-editores/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:20:21 GMT</pubDate>
+      <description>Estudo no arXiv aponta para paradoxos no uso de inteligência artificial no processo de avaliação de artigos acadêmicos.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.31382">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Ciência de Materiais Resiste à IA: Um Desafio Fundamental para Algoritmos</title>
+      <link>https://pulsodaia.com.br/feed/ciencia-de-materiais-resiste-a-ia-um-desafio-fundamental-para-algoritmos/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ciencia-de-materiais-resiste-a-ia-um-desafio-fundamental-para-algoritmos/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:20:10 GMT</pubDate>
+      <description>Novos estudos apontam para limites da inteligência artificial na solução de problemas complexos da ciência de materiais.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.31364">ArXiv cs.AI</source>
+    </item>
     <item>
       <title>Escalada de Sanções: EUA Endurece Controle de Exportação de Chips Pós-Escândalo Nvidia</title>
       <link>https://pulsodaia.com.br/feed/escalada-de-sancoes-eua-endurece-controle-de-exportacao-de-chips-pos-escandalo-n/</link>
@@ -430,33 +457,6 @@
       <description>Ferramenta de IA da Meta agora cria conteúdo visual, antecipando um volume maior de material gerado artificialmente.</description>
       <category>LANCAMENTO</category>
       <source url="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Higgsfield Acelera com Vídeo Gerado por IA: O Que Move o Crescimento Rápido</title>
-      <link>https://pulsodaia.com.br/feed/higgsfield-acelera-com-video-gerado-por-ia-o-que-move-o-crescimento-rapido/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/higgsfield-acelera-com-video-gerado-por-ia-o-que-move-o-crescimento-rapido/</guid>
-      <pubDate>Thu, 17 Dec 2026 05:28:47 GMT</pubDate>
-      <description>A startup de vídeo com IA detalha sua estratégia de expansão em um mercado cada vez mais competitivo.</description>
-      <category>ANÁLISE</category>
-      <source url="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Claude Code Recebe Atualização com Foco em Estabilidade</title>
-      <link>https://pulsodaia.com.br/feed/claude-code-recebe-atualizacao-com-foco-em-estabilidade/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/claude-code-recebe-atualizacao-com-foco-em-estabilidade/</guid>
-      <pubDate>Thu, 17 Dec 2026 05:28:36 GMT</pubDate>
-      <description>A Anthropic lança a versão v2.1.351 de seu modelo de código, priorizando aprimoramentos técnicos.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://github.com/anthropics/claude-code/releases/tag/v2.1.351">Claude Code</source>
-    </item>
-    <item>
-      <title>Hugging Face Lança Tokenizers v1.0.0: Mais Rápido, Correto e Universal</title>
-      <link>https://pulsodaia.com.br/feed/hugging-face-lanca-tokenizers-v1-0-0-mais-rapido-correto-e-universal/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/hugging-face-lanca-tokenizers-v1-0-0-mais-rapido-correto-e-universal/</guid>
-      <pubDate>Wed, 16 Dec 2026 22:59:23 GMT</pubDate>
-      <description>Atualização da biblioteca de processamento de texto promete agilizar e padronizar a forma como modelos de linguagem entendem e manipulam dados textuais no Brasil.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face</source>
     </item>
   </channel>
 </rss>
