@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:10:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:47:59 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>HERMES: Modelo de Linguagem Pré-treinado para Previsão Intradiária de Ações</title>
+      <link>https://pulsodaia.com.br/feed/hermes-modelo-de-linguagem-pre-treinado-para-previsao-intradiaria-de-acoes/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/hermes-modelo-de-linguagem-pre-treinado-para-previsao-intradiaria-de-acoes/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:42:56 GMT</pubDate>
+      <description>Nova arquitetura de IA promete análises financeiras mais precisas em janelas de tempo curtas.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://arxiv.org/abs/2612.35709">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>CoPack-Agents: Otimizando Agentes de IA em Hardware Local para Eficiência Máxima</title>
+      <link>https://pulsodaia.com.br/feed/copack-agents-otimizando-agentes-de-ia-em-hardware-local-para-eficiencia-maxima/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/copack-agents-otimizando-agentes-de-ia-em-hardware-local-para-eficiencia-maxima/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:42:46 GMT</pubDate>
+      <description>Nova solução aborda gargalos de memória e agendamento em execuções complexas de IA.</description>
+      <category>LANCAMENTO</category>
+      <source url="https://arxiv.org/abs/2612.35695">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>IA Avançada Simula Adversários em Jogos de Guerra, Otimizando Planejamento Militar</title>
+      <link>https://pulsodaia.com.br/feed/ia-avancada-simula-adversarios-em-jogos-de-guerra-otimizando-planejamento-milita/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-avancada-simula-adversarios-em-jogos-de-guerra-otimizando-planejamento-milita/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:42:35 GMT</pubDate>
+      <description>Novos modelos de linguagem interpretam doutrina e inteligência para criar oponentes artificiais mais realistas.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.35591">ArXiv cs.AI</source>
+    </item>
     <item>
       <title>Grammarly Resolve Processo por Uso Indevido de Nomes em Recurso de IA</title>
       <link>https://pulsodaia.com.br/feed/grammarly-resolve-processo-por-uso-indevido-de-nomes-em-recurso-de-ia/</link>
@@ -430,33 +457,6 @@
       <description>Nova ferramenta promete agilizar a pesquisa em dados de saúde, integrando texto e imagens.</description>
       <category>LANCAMENTO</category>
       <source url="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google AI</source>
-    </item>
-    <item>
-      <title>RSIGraph: Novo Planejador IA Avança Raciocínio em Grafos Complexos</title>
-      <link>https://pulsodaia.com.br/feed/rsigraph-novo-planejador-ia-avanca-raciocinio-em-grafos-complexos/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/rsigraph-novo-planejador-ia-avanca-raciocinio-em-grafos-complexos/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:45:27 GMT</pubDate>
-      <description>Pesquisa acadêmica propõe método para superar limitações atuais de LLMs em tarefas de grafos.</description>
-      <category>RESEARCH</category>
-      <source url="https://arxiv.org/abs/2612.25152">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>Google DeepMind Apresenta Gemini Titanium para Defesa Cibernética Avançada</title>
-      <link>https://pulsodaia.com.br/feed/google-deepmind-apresenta-gemini-titanium-para-defesa-cibernetica-avancada/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/google-deepmind-apresenta-gemini-titanium-para-defesa-cibernetica-avancada/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:45:17 GMT</pubDate>
-      <description>Nova ferramenta promete elevar a segurança digital com inteligência artificial.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind</source>
-    </item>
-    <item>
-      <title>Google DeepMind Avança em Conversas Naturais com Gemini Live Duplex 1</title>
-      <link>https://pulsodaia.com.br/feed/google-deepmind-avanca-em-conversas-naturais-com-gemini-live-duplex-1/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/google-deepmind-avanca-em-conversas-naturais-com-gemini-live-duplex-1/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:45:06 GMT</pubDate>
-      <description>Novas capacidades da IA prometem interações mais fluidas e contextuais para usuários brasileiros.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind</source>
     </item>
   </channel>
 </rss>

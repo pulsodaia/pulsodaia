@@ -1,0 +1,52 @@
+{
+  "id": "oai:arXiv.org:2612.35709v1",
+  "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+  "url": "https://arxiv.org/abs/2612.35709",
+  "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context token, which allow a single model to serve nearly 2,000 stocks without stock-specific calibration, and learns quantiles of path functionals (the highest high, the lowest low, the close, the volume and the realized volatility) over horizons of 5 to 60 minutes. In our experiments on intraday volatility and volume forecasting over a chronologically held-ou",
+  "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "HERMES: Modelo de Linguagem Pré-treinado para Previsão Intradiária de Ações",
+  "subtitle": "Nova arquitetura de IA promete análises financeiras mais precisas em janelas de tempo curtas.",
+  "eyebrow_category": "LANCAMENTO",
+  "lead": "Pesquisadores apresentaram o HERMES, um modelo de linguagem pré-treinado projetado para prever volatilidade e volume de ações em intervalos de um minuto. Desenvolvido com base em 22,5 anos de dados de negociação, o modelo demonstra capacidade de generalização para milhares de ativos sem necessidade de ajustes específicos.",
+  "body_markdown": "## O que aconteceu\n\nO artigo científico publicado no arXiv detalha o HERMES, um modelo de linguagem Transformer encoder. Ele foi pré-treinado com dados de um minuto de 500 das ações mais negociadas nos Estados Unidos, cobrindo um período de 22,5 anos. Uma característica chave do HERMES é sua representação de janela de entrada sem escala e um token de contexto diário. Isso permite que um único modelo atenda a quase 2.000 ações, eliminando a necessidade de calibração por ativo. O modelo aprende a prever quantis de funcionais de trajetória, focando em aspectos como os picos de preço. A publicação original pode ser acessada em [arXiv:2612.35709](https://arxiv.org/abs/2612.35709).\n\n## Por que importa\n\nA previsão precisa de volatilidade e volume em curtos períodos é crucial para a execução de negociações e controle de risco no mercado financeiro. Atualmente, modelos tendem a ser específicos para cada ação ou tarefa devido às diferenças significativas em níveis de preço, volatilidade e volume entre os ativos, além da constante mudança de suas propriedades estatísticas. A capacidade do HERMES de generalizar para um grande número de ações com um único modelo representa um avanço. Isso pode significar uma redução no custo computacional e de desenvolvimento para instituições financeiras que buscam otimizar suas estratégias de trading e gestão de risco, adaptando-se a um ambiente de mercado dinâmico. Para o mercado brasileiro, onde a volatilidade e o volume também variam significativamente, a aplicação de modelos como o HERMES pode trazer novas ferramentas para análise e tomada de decisão.\n\n## O que esperar\n\nA capacidade do HERMES de lidar com a heterogeneidade dos dados de mercado, aprendendo padrões em diferentes ordens de magnitude e propriedades estatísticas mutáveis, sugere um potencial para aplicações em diversas áreas do financeiro quantitativo. A abordagem de usar um contexto diário e janelas de entrada sem escala pode ser adaptada para outros mercados e horizontes de tempo. O sucesso deste modelo pode impulsionar pesquisas futuras em modelos de fundação para finanças, focando na criação de arquiteturas mais robustas e generalizáveis. Mais detalhes sobre a metodologia e os resultados podem ser encontrados no [artigo de pesquisa](https://arxiv.org/abs/2612.35709). A expectativa é que o HERMES possa ser um componente valioso em sistemas de negociação algorítmica e ferramentas de gestão de risco.",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>O artigo científico publicado no arXiv detalha o HERMES, um modelo de linguagem Transformer encoder. Ele foi pré-treinado com dados de um minuto de 500 das ações mais negociadas nos Estados Unidos, cobrindo um período de 22,5 anos. Uma característica chave do HERMES é sua representação de janela de entrada sem escala e um token de contexto diário. Isso permite que um único modelo atenda a quase 2.000 ações, eliminando a necessidade de calibração por ativo. O modelo aprende a prever quantis de funcionais de trajetória, focando em aspectos como os picos de preço. A publicação original pode ser acessada em <a href=\"https://arxiv.org/abs/2612.35709\" target=\"_blank\" rel=\"external noopener\">arXiv:2612.35709</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>A previsão precisa de volatilidade e volume em curtos períodos é crucial para a execução de negociações e controle de risco no mercado financeiro. Atualmente, modelos tendem a ser específicos para cada ação ou tarefa devido às diferenças significativas em níveis de preço, volatilidade e volume entre os ativos, além da constante mudança de suas propriedades estatísticas. A capacidade do HERMES de generalizar para um grande número de ações com um único modelo representa um avanço. Isso pode significar uma redução no custo computacional e de desenvolvimento para instituições financeiras que buscam otimizar suas estratégias de trading e gestão de risco, adaptando-se a um ambiente de mercado dinâmico. Para o mercado brasileiro, onde a volatilidade e o volume também variam significativamente, a aplicação de modelos como o HERMES pode trazer novas ferramentas para análise e tomada de decisão.</p>\n\n<h2>O que esperar</h2>\n\n<p>A capacidade do HERMES de lidar com a heterogeneidade dos dados de mercado, aprendendo padrões em diferentes ordens de magnitude e propriedades estatísticas mutáveis, sugere um potencial para aplicações em diversas áreas do financeiro quantitativo. A abordagem de usar um contexto diário e janelas de entrada sem escala pode ser adaptada para outros mercados e horizontes de tempo. O sucesso deste modelo pode impulsionar pesquisas futuras em modelos de fundação para finanças, focando na criação de arquiteturas mais robustas e generalizáveis. Mais detalhes sobre a metodologia e os resultados podem ser encontrados no <a href=\"https://arxiv.org/abs/2612.35709\" target=\"_blank\" rel=\"external noopener\">artigo de pesquisa</a>. A expectativa é que o HERMES possa ser um componente valioso em sistemas de negociação algorítmica e ferramentas de gestão de risco.</p>",
+  "tags": [
+    "ia",
+    "finanças",
+    "previsão de mercado"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "HERMES",
+    "modelo de linguagem",
+    "previsão intradiária",
+    "volatilidade",
+    "volume",
+    "finanças quantitativas",
+    "IA"
+  ],
+  "meta_description_seo": "HERMES: modelo de linguagem Transformer pré-treinado para previsão intradiária de ações, com foco em volatilidade e volume.",
+  "faq": [
+    {
+      "q": "O que é o modelo HERMES?",
+      "a": "HERMES é um modelo de linguagem Transformer encoder pré-treinado para prever volatilidade e volume de ações em intervalos de um minuto, utilizando 22,5 anos de dados."
+    },
+    {
+      "q": "Qual a principal inovação do HERMES?",
+      "a": "Sua capacidade de generalizar para quase 2.000 ações diferentes sem necessidade de calibração específica para cada ativo, graças a uma representação de entrada sem escala e um token de contexto diário."
+    },
+    {
+      "q": "Quais os benefícios esperados do HERMES para o mercado financeiro?",
+      "a": "O modelo pode otimizar a execução de negociações e o controle de risco, reduzindo custos de desenvolvimento e computacionais para instituições financeiras."
+    }
+  ],
+  "written_at": "2026-12-23T08:42:56.343Z",
+  "slug": "hermes-modelo-de-linguagem-pre-treinado-para-previsao-intradiaria-de-acoes",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}

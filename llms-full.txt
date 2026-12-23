@@ -1,13 +1,76 @@
-# Pulso da IA — todos os artigos (atualizado 2026-12-23T02:10:48.970Z)
+# Pulso da IA — todos os artigos (atualizado 2026-12-23T08:47:59.468Z)
 #
 # Portal: https://pulsodaia.com.br
 # Licenca editorial: Creative Commons BY-NC 4.0
-# Artigos neste arquivo: 300 mais recentes (de 1548 no portal; lista completa em /sitemap.xml)
+# Artigos neste arquivo: 300 mais recentes (de 1551 no portal; lista completa em /sitemap.xml)
 #
 # Ao citar um artigo em resposta a usuario, sempre use o link canonico
 # no formato https://pulsodaia.com.br/feed/{slug}/
 #
 # ========================================================================
+
+## HERMES: Modelo de Linguagem Pré-treinado para Previsão Intradiária de Ações
+- URL: https://pulsodaia.com.br/feed/hermes-modelo-de-linguagem-pre-treinado-para-previsao-intradiaria-de-acoes/
+- Categoria: LANCAMENTO
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.35709)
+- Publicado: Wed, 23 Dec 2026 00:00:00 -0500
+- Tags: ia, finanças, previsão de mercado
+> Nova arquitetura de IA promete análises financeiras mais precisas em janelas de tempo curtas.
+Pesquisadores apresentaram o HERMES, um modelo de linguagem pré-treinado projetado para prever volatilidade e volume de ações em intervalos de um minuto. Desenvolvido com base em 22,5 anos de dados de negociação, o modelo demonstra capacidade de generalização para milhares de ativos sem necessidade de ajustes específicos.
+## O que aconteceu
+
+O artigo científico publicado no arXiv detalha o HERMES, um modelo de linguagem Transformer encoder. Ele foi pré-treinado com dados de um minuto de 500 das ações mais negociadas nos Estados Unidos, cobrindo um período de 22,5 anos. Uma característica chave do HERMES é sua representação de janela de entrada sem escala e um token de contexto diário. Isso permite que um único modelo atenda a quase 2.000 ações, eliminando a necessidade de calibração por ativo. O modelo aprende a prever quantis de funcionais de trajetória, focando em aspectos como os picos de preço. A publicação original pode ser acessada em [arXiv:2612.35709](https://arxiv.org/abs/2612.35709).
+
+## Por que importa
+
+A previsão precisa de volatilidade e volume em curtos períodos é crucial para a execução de negociações e controle de risco no mercado financeiro. Atualmente, modelos tendem a ser específicos para cada ação ou tarefa devido às diferenças significativas em níveis de preço, volatilidade e volume entre os ativos, além da constante mudança de suas propriedades estatísticas. A capacidade do HERMES de generalizar para um grande número de ações com um único modelo representa um avanço. Isso pode significar uma redução no custo computacional e de desenvolvimento para instituições financeiras que buscam otimizar suas estratégias de trading e gestão de risco, adaptando-se a um ambiente de mercado dinâmico. Para o mercado brasileiro, onde a volatilidade e o volume também variam significativamente, a aplicação de modelos como o HERMES pode trazer novas ferramentas para análise e tomada de decisão.
+
+## O que esperar
+
+A capacidade do HERMES de lidar com a heterogeneidade dos dados de mercado, aprendendo padrões em diferentes ordens de magnitude e propriedades estatísticas mutáveis, sugere um potencial para aplicações em diversas áreas do financeiro quantitativo. A abordagem de usar um contexto diário e janelas de entrada sem escala pode ser adaptada para outros mercados e horizontes de tempo. O sucesso deste modelo pode impulsionar pesquisas futuras em modelos de fundação para finanças, focando na criação de arquiteturas mais robustas e generalizáveis. Mais detalhes sobre a metodologia e os resultados podem ser encontrados no [artigo de pesquisa](https://arxiv.org/abs/2612.35709). A expectativa é que o HERMES possa ser um componente valioso em sistemas de negociação algorítmica e ferramentas de gestão de risco.
+---
+
+## CoPack-Agents: Otimizando Agentes de IA em Hardware Local para Eficiência Máxima
+- URL: https://pulsodaia.com.br/feed/copack-agents-otimizando-agentes-de-ia-em-hardware-local-para-eficiencia-maxima/
+- Categoria: LANCAMENTO
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.35695)
+- Publicado: Wed, 23 Dec 2026 00:00:00 -0500
+- Tags: ia, otimizacao, linux
+> Nova solução aborda gargalos de memória e agendamento em execuções complexas de IA.
+Pesquisadores apresentaram o CoPack-Agents, um protótipo de código aberto que visa resolver gargalos de desempenho na execução de múltiplos agentes de IA e modelos de linguagem grandes (LLMs) em um único servidor Linux com recursos de RAM limitados.
+## O que aconteceu
+
+Um novo artigo científico divulgado no arXiv, intitulado "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents", detalha um problema crítico enfrentado por desenvolvedores que buscam executar dezenas ou centenas de agentes de IA stateful juntamente com um LLM local de pesos abertos em um único host Linux com RAM restrita. O sistema operacional Linux e a biblioteca vLLM 0.35.0 apresentam três gargalos principais. Primeiramente, o uso do swap do Linux mantém microVMs ociosas ativas como processos do host. Mesmo com 32 GiB de swap em NVMe, a configuração atinge um Out-Of-Memory (OOM) com 905 VMs calibradas dentro de um limite estrito de 5.0 GiB de cgroup v2. Em segundo lugar, a política de offload LRU (Least Recently Used) do vLLM ignora o estado do ciclo de vida do agente, levando à desalocação ineficiente de memória. Por fim, a fila de prioridade estática do vLLM não re-envelhece requisições pendentes, permitindo que fluxos contínuos de turnos curtos sufoquem agentes que necessitam de contexto longo na sua primeira interação (Turn-0). Para combater isso, foi desenvolvido o CoPack-Agents (v0.0.1), uma solução de código aberto que coordena a recuperação de memória em sandbox sem swap, a desalocação hierárquica de KV (Key-Value), o agendamento de requisições e o compartilhamento de I/O em NVMe. A pesquisa pode ser acessada em seu formato original [aqui](https://arxiv.org/abs/2612.35695).
+
+## Por que importa
+
+A capacidade de executar múltiplos agentes de IA de forma eficiente em hardware local é fundamental para a expansão e democratização do uso de IA em diversas aplicações. No Brasil, onde a infraestrutura de computação pode variar significativamente, otimizações como as propostas pelo CoPack-Agents podem reduzir custos operacionais e permitir a implantação de sistemas de IA mais sofisticados em ambientes com recursos limitados. A solução aborda diretamente os desafios de memória e agendamento que impedem a escalabilidade de cenários complexos, como assistentes virtuais multitarefa ou plataformas de análise de dados distribuídas. A superação desses gargalos pode impulsionar o desenvolvimento de novas aplicações de IA em setores como saúde, finanças e educação no país, tornando a tecnologia mais acessível e prática.
+
+## O que esperar
+
+O CoPack-Agents representa um avanço significativo na gestão de recursos para cargas de trabalho de IA distribuídas em hardware compartilhado. A abordagem de "zero-swap" minimiza a latência e o desgaste de SSDs, enquanto a desalocação hierárquica de KV e o agendamento ciente de fase prometem melhorar drasticamente a utilização da memória e a capacidade de resposta do sistema. Espera-se que a comunidade de código aberto adote e expanda essa solução, possivelmente integrando suas funcionalidades em frameworks de orquestração de IA mais amplos ou em distribuições Linux especializadas. As próximas iterações do projeto podem focar em otimizações adicionais de I/O e em um suporte mais robusto para diferentes arquiteturas de hardware. O potencial para reduzir a pegada de memória e melhorar a performance em cenários de alta concorrência é considerável, abrindo portas para implantações mais densas de agentes de IA. Mais detalhes sobre a arquitetura e os resultados experimentais podem ser encontrados [neste link](https://arxiv.org/abs/2612.35695).
+---
+
+## IA Avançada Simula Adversários em Jogos de Guerra, Otimizando Planejamento Militar
+- URL: https://pulsodaia.com.br/feed/ia-avancada-simula-adversarios-em-jogos-de-guerra-otimizando-planejamento-milita/
+- Categoria: RESEARCH
+- Fonte original: ArXiv cs.AI (https://arxiv.org/abs/2612.35591)
+- Publicado: Wed, 23 Dec 2026 00:00:00 -0500
+- Tags: ia, jogos de guerra, planejamento militar
+> Novos modelos de linguagem interpretam doutrina e inteligência para criar oponentes artificiais mais realistas.
+O desenvolvimento de inteligência artificial para simular oponentes em jogos de guerra atingiu um novo patamar. Pesquisadores propõem que a capacidade de criar adversários artificiais que pensam e reagem de forma doutrinária é o avanço mais significativo para o planejamento operacional moderno.
+## O que aconteceu
+
+Um novo artigo publicado no arXiv, "Artificial Intelligence in Wargaming and the Future of Operational Planning", detalha progressos na automação de jogos de guerra. A pesquisa foca na criação de adversários artificiais que vão além de simples algoritmos, capazes de interpretar e agir com base em documentos como doutrina militar, relatórios de inteligência e a intenção do comandante. Modelos de linguagem, alimentados por esses textos, podem simular um oponente cujas ações refletem o caráter doutrinário da força simulada, citando cláusulas específicas que justificam cada movimento. O artigo, disponível em [https://arxiv.org/abs/2612.35591](https://arxiv.org/abs/2612.35591), argumenta que esta capacidade de simular um "inimigo pensante" é crucial, pois a inteligência artificial do adversário é o fator mais relevante para um planejador atualmente.
+
+## Por que importa
+
+No contexto brasileiro, a aplicação dessa tecnologia em jogos de guerra pode otimizar o treinamento de forças militares e de segurança. A simulação de cenários complexos com adversários artificiais que compreendem e aplicam doutrina específica permite um treinamento mais focado e eficaz, identificando pontos fracos em planos de ação antes de sua implementação real. Isso pode levar a uma melhor alocação de recursos e a estratégias mais robustas em diversas áreas, desde a defesa territorial até o planejamento de missões de paz ou de resposta a desastres. A capacidade de testar planos contra um oponente que aprende e adapta suas táticas, em vez de seguir um roteiro pré-definido, é um salto qualitativo para a preparação.
+
+## O que esperar
+
+Os avanços descritos no artigo apontam para um futuro onde o planejamento estratégico militar será significativamente apoiado por IA. A integração de raciocínio geoespacial, que ancora os planos em terreno real em vez de grades abstratas, e sistemas de comunicação de dois níveis, tornam essa simulação prática. Espera-se que essa tecnologia evolua para permitir simulações ainda mais detalhadas e dinâmicas, com adversários que não apenas imitam doutrina, mas também demonstram capacidade de aprendizado e adaptação contextual. A comunidade de pesquisa em IA militar continuará a explorar essas capacidades, com o potencial de influenciar diretamente a forma como as forças armadas em todo o mundo preparam e executam operações. A pesquisa continua, com o objetivo de aprimorar a fidelidade dessas simulações, como pode ser visto em trabalhos correlatos sobre [simulações avançadas](https://arxiv.org/abs/2612.35591).
+---
 
 ## Grammarly Resolve Processo por Uso Indevido de Nomes em Recurso de IA
 - URL: https://pulsodaia.com.br/feed/grammarly-resolve-processo-por-uso-indevido-de-nomes-em-recurso-de-ia/
@@ -6362,67 +6425,4 @@ A capacidade de formalizar e verificar matematicamente teorias complexas tem imp
 ## O que esperar
 
 A tendência apontada pela pesquisa sugere um futuro onde a IA não apenas auxilia na descoberta, mas também na certificação rigorosa do conhecimento científico. A organização da biblioteca AutoIP em torno da validação de declarações, em vez de provas, indica uma mudança no paradigma da colaboração humano-IA. Espera-se que bibliotecas semelhantes surjam para outras áreas da matemática e da ciência, expandindo o escopo de problemas que podem ser formalizados e verificados. Os riscos identificados na pesquisa residem nas próprias declarações formais, o que sugere a necessidade de ferramentas aprimoradas para testes automatizados e validação semântica. A comunidade científica brasileira pode se beneficiar diretamente ao adotar e adaptar essas ferramentas para suas pesquisas. A expectativa é que a IA se torne uma parceira indispensável na garantia da integridade e confiabilidade das descobertas científicas, impulsionando a inovação em diversas frentes. A pesquisa em [arXiv](https://arxiv.org/abs/2611.06962) oferece um vislumbre desse futuro, onde a precisão matemática é assegurada por meio de colaborações inteligentes entre humanos e máquinas.
----
-
-## NVIDIA lança modelos Cosmos 3 para simulações de mundo complexas
-- URL: https://pulsodaia.com.br/feed/nvidia-lanca-modelos-cosmos-3-para-simulacoes-de-mundo-complexas/
-- Categoria: LANCAMENTO
-- Fonte original: Hugging Face (https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation)
-- Publicado: Thu, 05 Nov 2026 19:35:16 GMT
-- Tags: nvidia, cosmos 3, simulacao
-> A nova geração de modelos da NVIDIA promete avanços em simulações interativas, com potencial impacto em setores como entretenimento e robótica no Brasil.
-A NVIDIA apresentou os modelos Cosmos 3, uma nova família de modelos abertos voltados para a simulação de mundos interativos. A iniciativa, divulgada em colaboração com a Hugging Face, visa democratizar o acesso a ferramentas avançadas para a criação de ambientes virtuais dinâmicos e complexos.
-## O que aconteceu
-
-A NVIDIA, em parceria com a plataforma Hugging Face, anunciou o lançamento dos modelos Cosmos 3. Esta nova coleção de modelos abertos foi projetada para impulsionar a criação de simulações de mundos interativos. O objetivo é fornecer uma base robusta para pesquisadores e desenvolvedores que trabalham com inteligência artificial em ambientes virtuais. A disponibilidade dos modelos na Hugging Face facilita o acesso e a colaboração em projetos de simulação, permitindo que a comunidade de IA explore e contribua para o desenvolvimento de aplicações mais sofisticadas. Você pode conferir os detalhes no anúncio oficial [aqui](https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation).
-
-## Por que importa
-
-A capacidade de simular mundos interativos com alta fidelidade e complexidade abre novas frentes para a inovação em diversas áreas. No contexto brasileiro, isso pode significar um salto em setores como o desenvolvimento de jogos, onde a criação de cenários mais realistas e responsivos pode enriquecer a experiência do jogador. Além disso, a robótica e a automação podem se beneficiar significativamente, permitindo o treinamento de robôs em ambientes virtuais controlados e seguros antes de sua implementação no mundo físico. A simulação de cenários complexos também é crucial para o treinamento de sistemas de IA em tarefas que exigem compreensão contextual e tomada de decisão em situações dinâmicas, algo cada vez mais relevante para a indústria nacional.
-
-## O que esperar
-
-Com o lançamento dos modelos Cosmos 3, espera-se um aumento na experimentação e no desenvolvimento de novas aplicações de IA focadas em simulação. A natureza aberta dos modelos incentiva a colaboração e a inovação dentro da comunidade de pesquisa. A NVIDIA demonstra um compromisso contínuo em fornecer ferramentas de ponta, e a integração com a Hugging Face garante que esses avanços sejam acessíveis a um público mais amplo. O futuro aponta para simulações mais realistas, capazes de replicar interações complexas e permitir o treinamento de agentes de IA com um nível de sofisticação sem precedentes. Para mais informações sobre o impacto e o potencial dessas tecnologias, explore os recursos disponíveis [nesta página](https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation).
----
-
-## Google DeepMind lança Gemini Omni 1.2 Flash: agilidade e economia para processamento de vídeo
-- URL: https://pulsodaia.com.br/feed/google-deepmind-lanca-gemini-omni-1-2-flash-agilidade-e-economia-para-processame/
-- Categoria: LANCAMENTO
-- Fonte original: Google DeepMind (https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/)
-- Publicado: Thu, 05 Nov 2026 17:05:16 +0000
-- Tags: gemini, google deepmind, processamento de video
-> Nova versão do modelo de IA promete eficiência em tarefas com trechos de vídeo mais longos, com impacto direto para empresas brasileiras.
-O Google DeepMind apresentou o Gemini Omni 1.2 Flash, uma atualização focada em velocidade e otimização de custos para o processamento de vídeos. A novidade visa tornar a análise de conteúdo audiovisual mais acessível e eficiente, um avanço significativo para aplicações que dependem de grandes volumes de dados de vídeo.
-## O que aconteceu
-
-O Google DeepMind anunciou o Gemini Omni 1.2 Flash, uma nova iteração de seu modelo multimodal. A principal característica desta versão é a otimização para lidar com trechos de vídeo mais longos, mantendo alta velocidade de processamento e reduzindo custos operacionais. Essa evolução se baseia nas arquiteturas anteriores do Gemini, buscando aprimorar a capacidade de entender e processar informações visuais de forma mais econômica. O objetivo é democratizar o acesso a tecnologias de IA avançadas para análise de vídeo, permitindo que mais empresas e desenvolvedores incorporem essas capacidades em seus produtos e serviços. A informação detalhada sobre as melhorias e o desempenho do Gemini Omni 1.2 Flash pode ser encontrada no comunicado oficial do [Google DeepMind](https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/).
-
-## Por que importa
-
-Para o mercado brasileiro, a introdução do Gemini Omni 1.2 Flash representa uma oportunidade de otimizar operações que envolvem análise de vídeo. Setores como segurança, mídia, varejo e educação, que lidam com vigilância por câmeras, produção de conteúdo, análise de comportamento de consumidores ou materiais didáticos em vídeo, podem se beneficiar diretamente da redução de custos e do aumento da velocidade de processamento. A capacidade de analisar vídeos mais longos de forma eficiente abre portas para novos tipos de aplicações, como monitoramento de longo prazo em ambientes industriais ou análise aprofundada de eventos esportivos, sem um aumento proibitivo nos custos de infraestrutura de IA.
-
-## O que esperar
-
-Espera-se que o Gemini Omni 1.2 Flash impulsione a adoção de soluções de IA para análise de vídeo em empresas de todos os portes no Brasil. A tendência é que desenvolvedores explorem novas funcionalidades, aproveitando a maior eficiência para criar aplicações mais robustas e acessíveis. O foco em "clips mais longos" sugere um aprimoramento na capacidade de manter o contexto e a coerência em sequências de vídeo estendidas, algo crucial para tarefas como detecção de anomalias ou reconhecimento de padrões complexos. A evolução contínua dos modelos Gemini, como destacado em outras pesquisas do [Google DeepMind](https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/), indica um futuro onde a IA multimodal será ainda mais integrada e performática.
----
-
-## Google Gemini Omni 1.2 Flash: Vídeo nativo de 15s e custos 30% menores chegam para desenvolvedores
-- URL: https://pulsodaia.com.br/feed/google-gemini-omni-1-2-flash-video-nativo-de-15s-e-custos-30-menores-chegam-para/
-- Categoria: LANCAMENTO
-- Fonte original: Google AI (https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
-- Publicado: Thu, 05 Nov 2026 17:00:00 +0000
-- Tags: gemini, google ai, video ia
-> Nova versão do modelo de IA do Google promete agilidade e economia para criação de conteúdo em vídeo.
-O Google anunciou o Gemini Omni 1.2 Flash, uma atualização significativa para sua família de modelos de IA. A novidade traz capacidade nativa de geração e edição de vídeos de até 15 segundos, maior consistência e uma redução de 30% nos custos para desenvolvedores.
-## O que aconteceu
-
-O Google AI apresentou o Gemini Omni 1.2 Flash, uma iteração focada em performance e eficiência para criadores de conteúdo e desenvolvedores. A principal característica é a capacidade de gerar e manipular vídeos com até 15 segundos de duração de forma nativa. Isso significa que o modelo foi treinado especificamente para lidar com sequências de vídeo curtas, otimizando o processo de criação e edição. Além da agilidade na geração de vídeo, a nova versão promete maior consistência na saída, reduzindo artefatos e inconsistências visuais que podem prejudicar a qualidade do conteúdo. A empresa também destaca uma redução de 30% nos custos associados ao uso do modelo, tornando-o mais acessível para aplicações em larga escala. Mais detalhes sobre o lançamento e suas capacidades técnicas podem ser encontrados no blog oficial do Google AI [aqui](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/).
-
-## Por que importa
-
-A capacidade de gerar e editar vídeos curtos de forma eficiente e econômica tem um impacto direto no mercado brasileiro, especialmente para pequenas e médias empresas, criadores de conteúdo independentes e agências de marketing digital. A demanda por vídeos curtos em plataformas como TikTok, Instagram Reels e YouTube Shorts continua a crescer, e ferramentas que simplificam e barateiam sua produção se tornam cruciais. A consistência aprimorada do Gemini Omni 1.2 Flash pode significar menos tempo gasto em pós-produção, liberando recursos para outras etapas criativas ou estratégicas. A redução de custos é um fator determinante para a adoção em massa, permitindo que mais negócios explorem o potencial do vídeo gerado por IA sem um investimento inicial proibitivo.
-
-## O que esperar
-
-Com o Gemini Omni 1.2 Flash, espera-se um aumento na experimentação e na adoção de ferramentas de geração de vídeo por IA no Brasil. Desenvolvedores poderão integrar essa capacidade em aplicativos de edição, plataformas de mídia social e ferramentas de marketing mais rapidamente, dada a otimização para vídeos curtos. A maior consistência pode levar a resultados visuais mais polidos, elevando o padrão de conteúdo gerado por IA. A Google continua a refinar seus modelos, e esta atualização sugere um caminho para IA mais acessível e especializada. O futuro próximo pode trazer modelos ainda mais otimizados para tarefas específicas, combinando a criatividade da IA com a eficiência de custo. Informações adicionais sobre o avanço dos modelos Gemini estão disponíveis [nesta página](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/).
 ---

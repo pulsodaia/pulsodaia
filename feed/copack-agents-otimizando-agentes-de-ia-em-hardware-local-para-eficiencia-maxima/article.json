@@ -1,0 +1,52 @@
+{
+  "id": "oai:arXiv.org:2612.35695v1",
+  "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+  "url": "https://arxiv.org/abs/2612.35695",
+  "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits the idle VM process completely. A quantized ETA eviction policy (auto_belady) uses observed queue-w",
+  "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "CoPack-Agents: Otimizando Agentes de IA em Hardware Local para Eficiência Máxima",
+  "subtitle": "Nova solução aborda gargalos de memória e agendamento em execuções complexas de IA.",
+  "eyebrow_category": "LANCAMENTO",
+  "lead": "Pesquisadores apresentaram o CoPack-Agents, um protótipo de código aberto que visa resolver gargalos de desempenho na execução de múltiplos agentes de IA e modelos de linguagem grandes (LLMs) em um único servidor Linux com recursos de RAM limitados.",
+  "body_markdown": "## O que aconteceu\n\nUm novo artigo científico divulgado no arXiv, intitulado \"CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents\", detalha um problema crítico enfrentado por desenvolvedores que buscam executar dezenas ou centenas de agentes de IA stateful juntamente com um LLM local de pesos abertos em um único host Linux com RAM restrita. O sistema operacional Linux e a biblioteca vLLM 0.35.0 apresentam três gargalos principais. Primeiramente, o uso do swap do Linux mantém microVMs ociosas ativas como processos do host. Mesmo com 32 GiB de swap em NVMe, a configuração atinge um Out-Of-Memory (OOM) com 905 VMs calibradas dentro de um limite estrito de 5.0 GiB de cgroup v2. Em segundo lugar, a política de offload LRU (Least Recently Used) do vLLM ignora o estado do ciclo de vida do agente, levando à desalocação ineficiente de memória. Por fim, a fila de prioridade estática do vLLM não re-envelhece requisições pendentes, permitindo que fluxos contínuos de turnos curtos sufoquem agentes que necessitam de contexto longo na sua primeira interação (Turn-0). Para combater isso, foi desenvolvido o CoPack-Agents (v0.0.1), uma solução de código aberto que coordena a recuperação de memória em sandbox sem swap, a desalocação hierárquica de KV (Key-Value), o agendamento de requisições e o compartilhamento de I/O em NVMe. A pesquisa pode ser acessada em seu formato original [aqui](https://arxiv.org/abs/2612.35695).\n\n## Por que importa\n\nA capacidade de executar múltiplos agentes de IA de forma eficiente em hardware local é fundamental para a expansão e democratização do uso de IA em diversas aplicações. No Brasil, onde a infraestrutura de computação pode variar significativamente, otimizações como as propostas pelo CoPack-Agents podem reduzir custos operacionais e permitir a implantação de sistemas de IA mais sofisticados em ambientes com recursos limitados. A solução aborda diretamente os desafios de memória e agendamento que impedem a escalabilidade de cenários complexos, como assistentes virtuais multitarefa ou plataformas de análise de dados distribuídas. A superação desses gargalos pode impulsionar o desenvolvimento de novas aplicações de IA em setores como saúde, finanças e educação no país, tornando a tecnologia mais acessível e prática.\n\n## O que esperar\n\nO CoPack-Agents representa um avanço significativo na gestão de recursos para cargas de trabalho de IA distribuídas em hardware compartilhado. A abordagem de \"zero-swap\" minimiza a latência e o desgaste de SSDs, enquanto a desalocação hierárquica de KV e o agendamento ciente de fase prometem melhorar drasticamente a utilização da memória e a capacidade de resposta do sistema. Espera-se que a comunidade de código aberto adote e expanda essa solução, possivelmente integrando suas funcionalidades em frameworks de orquestração de IA mais amplos ou em distribuições Linux especializadas. As próximas iterações do projeto podem focar em otimizações adicionais de I/O e em um suporte mais robusto para diferentes arquiteturas de hardware. O potencial para reduzir a pegada de memória e melhorar a performance em cenários de alta concorrência é considerável, abrindo portas para implantações mais densas de agentes de IA. Mais detalhes sobre a arquitetura e os resultados experimentais podem ser encontrados [neste link](https://arxiv.org/abs/2612.35695).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Um novo artigo científico divulgado no arXiv, intitulado \"CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents\", detalha um problema crítico enfrentado por desenvolvedores que buscam executar dezenas ou centenas de agentes de IA stateful juntamente com um LLM local de pesos abertos em um único host Linux com RAM restrita. O sistema operacional Linux e a biblioteca vLLM 0.35.0 apresentam três gargalos principais. Primeiramente, o uso do swap do Linux mantém microVMs ociosas ativas como processos do host. Mesmo com 32 GiB de swap em NVMe, a configuração atinge um Out-Of-Memory (OOM) com 905 VMs calibradas dentro de um limite estrito de 5.0 GiB de cgroup v2. Em segundo lugar, a política de offload LRU (Least Recently Used) do vLLM ignora o estado do ciclo de vida do agente, levando à desalocação ineficiente de memória. Por fim, a fila de prioridade estática do vLLM não re-envelhece requisições pendentes, permitindo que fluxos contínuos de turnos curtos sufoquem agentes que necessitam de contexto longo na sua primeira interação (Turn-0). Para combater isso, foi desenvolvido o CoPack-Agents (v0.0.1), uma solução de código aberto que coordena a recuperação de memória em sandbox sem swap, a desalocação hierárquica de KV (Key-Value), o agendamento de requisições e o compartilhamento de I/O em NVMe. A pesquisa pode ser acessada em seu formato original <a href=\"https://arxiv.org/abs/2612.35695\" target=\"_blank\" rel=\"external noopener\">aqui</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>A capacidade de executar múltiplos agentes de IA de forma eficiente em hardware local é fundamental para a expansão e democratização do uso de IA em diversas aplicações. No Brasil, onde a infraestrutura de computação pode variar significativamente, otimizações como as propostas pelo CoPack-Agents podem reduzir custos operacionais e permitir a implantação de sistemas de IA mais sofisticados em ambientes com recursos limitados. A solução aborda diretamente os desafios de memória e agendamento que impedem a escalabilidade de cenários complexos, como assistentes virtuais multitarefa ou plataformas de análise de dados distribuídas. A superação desses gargalos pode impulsionar o desenvolvimento de novas aplicações de IA em setores como saúde, finanças e educação no país, tornando a tecnologia mais acessível e prática.</p>\n\n<h2>O que esperar</h2>\n\n<p>O CoPack-Agents representa um avanço significativo na gestão de recursos para cargas de trabalho de IA distribuídas em hardware compartilhado. A abordagem de \"zero-swap\" minimiza a latência e o desgaste de SSDs, enquanto a desalocação hierárquica de KV e o agendamento ciente de fase prometem melhorar drasticamente a utilização da memória e a capacidade de resposta do sistema. Espera-se que a comunidade de código aberto adote e expanda essa solução, possivelmente integrando suas funcionalidades em frameworks de orquestração de IA mais amplos ou em distribuições Linux especializadas. As próximas iterações do projeto podem focar em otimizações adicionais de I/O e em um suporte mais robusto para diferentes arquiteturas de hardware. O potencial para reduzir a pegada de memória e melhorar a performance em cenários de alta concorrência é considerável, abrindo portas para implantações mais densas de agentes de IA. Mais detalhes sobre a arquitetura e os resultados experimentais podem ser encontrados <a href=\"https://arxiv.org/abs/2612.35695\" target=\"_blank\" rel=\"external noopener\">neste link</a>.</p>",
+  "tags": [
+    "ia",
+    "otimizacao",
+    "linux"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "agentes de IA",
+    "LLM",
+    "vLLM",
+    "Linux",
+    "otimização de memória",
+    "KV scheduling",
+    "CoPack-Agents"
+  ],
+  "meta_description_seo": "CoPack-Agents resolve gargalos de memória e agendamento para múltiplos agentes de IA em hardware local, otimizando o uso de recursos.",
+  "faq": [
+    {
+      "q": "Qual o principal problema que o CoPack-Agents busca resolver?",
+      "a": "O CoPack-Agents visa resolver gargalos de desempenho ao executar múltiplos agentes de IA e LLMs em um único servidor Linux com RAM limitada, abordando ineficiências no swap, offload de memória e agendamento de requisições."
+    },
+    {
+      "q": "Como o CoPack-Agents melhora a gestão de memória?",
+      "a": "Ele implementa recuperação de memória em sandbox sem swap, desalocação hierárquica de KV e um agendamento de requisições ciente do ciclo de vida do agente para otimizar o uso de recursos."
+    },
+    {
+      "q": "O que significa \"zero-swap\" no contexto do CoPack-Agents?",
+      "a": "\"Zero-swap\" indica que o sistema evita o uso da memória de paginação (swap) do disco, que é significativamente mais lenta e pode causar gargalos, priorizando a gestão eficiente da RAM disponível."
+    }
+  ],
+  "written_at": "2026-12-23T08:42:46.585Z",
+  "slug": "copack-agents-otimizando-agentes-de-ia-em-hardware-local-para-eficiencia-maxima",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
