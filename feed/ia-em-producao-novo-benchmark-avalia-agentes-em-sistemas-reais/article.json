@@ -1,0 +1,50 @@
+{
+  "id": "oai:arXiv.org:2612.37838v1",
+  "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+  "url": "https://arxiv.org/abs/2612.37838",
+  "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live",
+  "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "IA em Produção: Novo Benchmark Avalia Agentes em Sistemas Reais",
+  "subtitle": "Pesquisadores propõem métrica para testar a performance de IA em cenários de engenharia de produção.",
+  "eyebrow_category": "LANCAMENTO",
+  "lead": "Agentes de inteligência artificial estão cada vez mais presentes em tarefas de engenharia complexas e do mundo real. Contudo, a avaliação desses sistemas frequentemente se limita a testes estáticos, sem refletir as dinâmicas de sistemas em produção. Uma nova proposta busca preencher essa lacuna.",
+  "body_markdown": "## O que aconteceu\n\nUm novo artigo publicado no arXiv, intitulado \"Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems\", introduz o Production Engineering Benchmark (PEB). Este benchmark é composto por 41 tarefas que simulam o trabalho cotidiano em áreas como engenharia de dados, infraestrutura, machine learning e SRE (Site Reliability Engineering). Diferente de avaliações anteriores, que frequentemente se concentram em cenários de resposta a incidentes em ambientes controlados, o PEB visa avaliar a capacidade dos agentes de IA em interagir com sistemas em funcionamento, passar por processos de liberação de código e garantir a estabilidade em um ambiente dinâmico. A proposta surge da necessidade de medir a eficácia de agentes de IA em situações de produção, onde eles modificam sistemas em execução e servem usuários. Você pode conferir os detalhes da pesquisa original [aqui](https://arxiv.org/abs/2612.37838).\n\n## Por que importa\n\nA adoção de IA em operações de engenharia de produção no Brasil, assim como globalmente, cresce exponencialmente. Empresas buscam automatizar tarefas repetitivas, otimizar a infraestrutura e responder mais rapidamente a problemas. No entanto, a falta de benchmarks adequados para testar agentes de IA em cenários de produção reais dificulta a confiança e a escalabilidade dessas soluções. Um sistema de avaliação como o PEB permite identificar os pontos fortes e fracos dos agentes antes de sua implementação em larga escala, mitigando riscos e garantindo que a IA contribua efetivamente para a eficiência operacional. A capacidade de um agente de IA de navegar por um fluxo de lançamento de software, por exemplo, é crucial para sua adoção em equipes de desenvolvimento e operações no mercado brasileiro, onde a agilidade e a confiabilidade são requisitos fundamentais.\n\n## O que esperar\n\nCom o PEB, espera-se um avanço significativo na forma como a performance de agentes de IA em ambientes de produção é avaliada. A pesquisa abre caminho para o desenvolvimento de agentes mais robustos e confiáveis, capazes de lidar com as complexidades da engenharia de sistemas em tempo real. Isso pode levar a uma maior adoção de IA em setores críticos da economia, desde telecomunicações até serviços financeiros. A comunidade de pesquisa e desenvolvimento de IA terá uma ferramenta mais precisa para comparar diferentes abordagens e modelos. A expectativa é que, com benchmarks como este, a IA em produção se torne cada vez mais previsível e segura. Mais informações sobre a metodologia e as tarefas propostas podem ser encontradas no artigo [Production Engineering Benchmark (PEB)](https://arxiv.org/abs/2612.37838).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Um novo artigo publicado no arXiv, intitulado \"Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems\", introduz o Production Engineering Benchmark (PEB). Este benchmark é composto por 41 tarefas que simulam o trabalho cotidiano em áreas como engenharia de dados, infraestrutura, machine learning e SRE (Site Reliability Engineering). Diferente de avaliações anteriores, que frequentemente se concentram em cenários de resposta a incidentes em ambientes controlados, o PEB visa avaliar a capacidade dos agentes de IA em interagir com sistemas em funcionamento, passar por processos de liberação de código e garantir a estabilidade em um ambiente dinâmico. A proposta surge da necessidade de medir a eficácia de agentes de IA em situações de produção, onde eles modificam sistemas em execução e servem usuários. Você pode conferir os detalhes da pesquisa original <a href=\"https://arxiv.org/abs/2612.37838\" target=\"_blank\" rel=\"external noopener\">aqui</a>.</p>\n\n<h2>Por que importa</h2>\n\n<p>A adoção de IA em operações de engenharia de produção no Brasil, assim como globalmente, cresce exponencialmente. Empresas buscam automatizar tarefas repetitivas, otimizar a infraestrutura e responder mais rapidamente a problemas. No entanto, a falta de benchmarks adequados para testar agentes de IA em cenários de produção reais dificulta a confiança e a escalabilidade dessas soluções. Um sistema de avaliação como o PEB permite identificar os pontos fortes e fracos dos agentes antes de sua implementação em larga escala, mitigando riscos e garantindo que a IA contribua efetivamente para a eficiência operacional. A capacidade de um agente de IA de navegar por um fluxo de lançamento de software, por exemplo, é crucial para sua adoção em equipes de desenvolvimento e operações no mercado brasileiro, onde a agilidade e a confiabilidade são requisitos fundamentais.</p>\n\n<h2>O que esperar</h2>\n\n<p>Com o PEB, espera-se um avanço significativo na forma como a performance de agentes de IA em ambientes de produção é avaliada. A pesquisa abre caminho para o desenvolvimento de agentes mais robustos e confiáveis, capazes de lidar com as complexidades da engenharia de sistemas em tempo real. Isso pode levar a uma maior adoção de IA em setores críticos da economia, desde telecomunicações até serviços financeiros. A comunidade de pesquisa e desenvolvimento de IA terá uma ferramenta mais precisa para comparar diferentes abordagens e modelos. A expectativa é que, com benchmarks como este, a IA em produção se torne cada vez mais previsível e segura. Mais informações sobre a metodologia e as tarefas propostas podem ser encontradas no artigo <a href=\"https://arxiv.org/abs/2612.37838\" target=\"_blank\" rel=\"external noopener\">Production Engineering Benchmark (PEB)</a>.</p>",
+  "tags": [
+    "ia em producao",
+    "benchmark",
+    "engenharia de sistemas"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.9,
+  "seo_keywords": [
+    "inteligência artificial",
+    "engenharia de software",
+    "sistemas em produção",
+    "avaliação de IA",
+    "benchmark"
+  ],
+  "meta_description_seo": "Novo benchmark avalia agentes de IA em sistemas de produção reais, simulando tarefas de engenharia e garantindo confiabilidade.",
+  "faq": [
+    {
+      "q": "O que é o Production Engineering Benchmark (PEB)?",
+      "a": "O PEB é um conjunto de 41 tarefas desenvolvido para avaliar a performance de agentes de inteligência artificial em cenários de engenharia de produção, simulando o trabalho em sistemas que estão em operação."
+    },
+    {
+      "q": "Por que o PEB é diferente de outros benchmarks de IA?",
+      "a": "Diferente de testes estáticos, o PEB foca em avaliar a capacidade dos agentes de IA de interagir com sistemas em produção, passar por processos de liberação e manter a estabilidade em ambientes dinâmicos."
+    },
+    {
+      "q": "Qual o objetivo principal do PEB?",
+      "a": "O principal objetivo é fornecer uma métrica mais realista e aplicável para a avaliação de agentes de IA em contextos de engenharia de produção, antes de sua implementação em larga escala."
+    }
+  ],
+  "written_at": "2026-12-24T05:42:17.903Z",
+  "slug": "ia-em-producao-novo-benchmark-avalia-agentes-em-sistemas-reais",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}

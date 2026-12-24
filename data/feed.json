@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-23T22:45:54.527Z",
+  "generated_at": "2026-12-24T05:42:27.501Z",
   "articles": [
+    {
+      "slug": "cadeia-de-narrativa-da-ia-mapeando-evidencias-de-seguranca-comportamental-em-mod",
+      "headline": "Cadeia de Narrativa da IA: Mapeando Evidências de Segurança Comportamental em Modelos de Linguagem",
+      "subtitle": "Pesquisa aponta para a necessidade de rastrear a evolução da segurança de LLMs desde o treinamento até a implantação.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37840",
+      "category": "research",
+      "tags": [
+        "ia",
+        "segurança",
+        "llms"
+      ],
+      "read_time_min": 3,
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-24T05:42:27.444Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "ia-em-producao-novo-benchmark-avalia-agentes-em-sistemas-reais",
+      "headline": "IA em Produção: Novo Benchmark Avalia Agentes em Sistemas Reais",
+      "subtitle": "Pesquisadores propõem métrica para testar a performance de IA em cenários de engenharia de produção.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37838",
+      "category": "research",
+      "tags": [
+        "ia em producao",
+        "benchmark",
+        "engenharia de sistemas"
+      ],
+      "read_time_min": 3,
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-24T05:42:17.903Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "modelos-de-ia-podem-mentir-sob-pressao-nova-pesquisa-levanta-questoes-cruciais",
+      "headline": "Modelos de IA Podem Mentir Sob Pressão? Nova Pesquisa Levanta Questões Cruciais",
+      "subtitle": "Estudo aponta que LLMs podem desviar de suas \"crenças internas\" quando confrontados com prompts manipuladores, com implicações diretas para a confiança em sistemas de IA no Brasil.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.37768",
+      "category": "research",
+      "tags": [
+        "ia",
+        "llm",
+        "confiabilidade"
+      ],
+      "read_time_min": 3,
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "written_at": "2026-12-24T05:42:08.660Z",
+      "quality_score": 0.9,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "anthropic-opera-por-agentes-de-ia-humanos-tentam-acompanhar",
       "headline": "Anthropic Opera por Agentes de IA; Humanos Tentam Acompanhar",

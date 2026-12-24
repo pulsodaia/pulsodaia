@@ -1,0 +1,50 @@
+{
+  "id": "oai:arXiv.org:2612.37840v1",
+  "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+  "url": "https://arxiv.org/abs/2612.37840",
+  "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a tra",
+  "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "Cadeia de Narrativa da IA: Mapeando Evidências de Segurança Comportamental em Modelos de Linguagem",
+  "subtitle": "Pesquisa aponta para a necessidade de rastrear a evolução da segurança de LLMs desde o treinamento até a implantação.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "Um novo estudo publicado no arXiv propõe a \"Cadeia de Narrativa\" (NSC) para rastrear a segurança comportamental de modelos de linguagem grandes (LLMs). A abordagem visa garantir que as alegações de segurança permaneçam válidas apesar das contínuas modificações nos modelos.",
+  "body_markdown": "## O que aconteceu\n\nA segurança de modelos de linguagem grandes (LLMs) é frequentemente avaliada com base em estados específicos do sistema. No entanto, o próprio sistema que justifica essas alegações está em constante mudança. Processos como fine-tuning, destilação, modificação de prompts, integração de ferramentas e a transferência de modelos entre organizações alteram sua construção, contexto operacional ou dependências. A pesquisa \"The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\" (https://arxiv.org/abs/2612.37840) introduz o conceito de Cadeia de Narrativa (NSC). Este é um grafo de dependência centrado em alegações, que mapeia os artefatos que especificam, exemplificam, recompensam ou contextualizam o comportamento do modelo. A NSC busca superar a limitação atual onde a validade de evidências de segurança anteriores para alegações atuais fica a cargo de cada organização individualmente. O estudo sugere que mecanismos como casos de segurança, registros de proveniência e gerenciamento de mudanças podem representar essas relações, mas a correlação entre evidências passadas e alegações presentes ainda é um desafio.\n\n## Por que importa\n\nNo Brasil, onde a adoção de IA em diversos setores, da saúde à indústria financeira, acelera, a garantia de segurança e confiabilidade dos LLMs é crucial. A falta de um método padronizado para rastrear a evolução da segurança pode levar a riscos imprevistos. Se as alegações de segurança feitas durante a fase de treinamento não se mantêm após a destilação ou integração com outras ferramentas, as aplicações que dependem desses modelos podem apresentar comportamentos inesperados ou inseguros. Isso impacta diretamente a confiança do usuário e a conformidade regulatória, áreas de atenção crescente no mercado brasileiro. A NSC oferece um caminho para construir maior transparência e auditabilidade, permitindo que empresas brasileiras demonstrem de forma robusta que seus sistemas de IA operam de maneira segura e previsível ao longo de todo o seu ciclo de vida.\n\n## O que esperar\n\nA proposta da NSC sugere um futuro onde a rastreabilidade da segurança de LLMs seja inerente ao seu desenvolvimento e implantação. Espera-se que essa metodologia incentive a criação de ferramentas e processos que documentem de forma sistemática as dependências entre diferentes versões de um modelo e as evidências de segurança associadas. A adoção da NSC pode levar a um padrão de mercado para relatórios de segurança de IA, facilitando a colaboração entre equipes e organizações, e permitindo que reguladores e usuários finais tenham maior clareza sobre a confiabilidade dos sistemas. A pesquisa, disponível em [arXiv](https://arxiv.org/abs/2612.37840), abre caminho para investigações futuras sobre como automatizar a construção e a validação dessas cadeias de narrativa, garantindo que as promessas de segurança feitas sobre LLMs sejam sustentadas por evidências concretas e rastreáveis.",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>A segurança de modelos de linguagem grandes (LLMs) é frequentemente avaliada com base em estados específicos do sistema. No entanto, o próprio sistema que justifica essas alegações está em constante mudança. Processos como fine-tuning, destilação, modificação de prompts, integração de ferramentas e a transferência de modelos entre organizações alteram sua construção, contexto operacional ou dependências. A pesquisa \"The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\" (https://arxiv.org/abs/2612.37840) introduz o conceito de Cadeia de Narrativa (NSC). Este é um grafo de dependência centrado em alegações, que mapeia os artefatos que especificam, exemplificam, recompensam ou contextualizam o comportamento do modelo. A NSC busca superar a limitação atual onde a validade de evidências de segurança anteriores para alegações atuais fica a cargo de cada organização individualmente. O estudo sugere que mecanismos como casos de segurança, registros de proveniência e gerenciamento de mudanças podem representar essas relações, mas a correlação entre evidências passadas e alegações presentes ainda é um desafio.</p>\n\n<h2>Por que importa</h2>\n\n<p>No Brasil, onde a adoção de IA em diversos setores, da saúde à indústria financeira, acelera, a garantia de segurança e confiabilidade dos LLMs é crucial. A falta de um método padronizado para rastrear a evolução da segurança pode levar a riscos imprevistos. Se as alegações de segurança feitas durante a fase de treinamento não se mantêm após a destilação ou integração com outras ferramentas, as aplicações que dependem desses modelos podem apresentar comportamentos inesperados ou inseguros. Isso impacta diretamente a confiança do usuário e a conformidade regulatória, áreas de atenção crescente no mercado brasileiro. A NSC oferece um caminho para construir maior transparência e auditabilidade, permitindo que empresas brasileiras demonstrem de forma robusta que seus sistemas de IA operam de maneira segura e previsível ao longo de todo o seu ciclo de vida.</p>\n\n<h2>O que esperar</h2>\n\n<p>A proposta da NSC sugere um futuro onde a rastreabilidade da segurança de LLMs seja inerente ao seu desenvolvimento e implantação. Espera-se que essa metodologia incentive a criação de ferramentas e processos que documentem de forma sistemática as dependências entre diferentes versões de um modelo e as evidências de segurança associadas. A adoção da NSC pode levar a um padrão de mercado para relatórios de segurança de IA, facilitando a colaboração entre equipes e organizações, e permitindo que reguladores e usuários finais tenham maior clareza sobre a confiabilidade dos sistemas. A pesquisa, disponível em <a href=\"https://arxiv.org/abs/2612.37840\" target=\"_blank\" rel=\"external noopener\">arXiv</a>, abre caminho para investigações futuras sobre como automatizar a construção e a validação dessas cadeias de narrativa, garantindo que as promessas de segurança feitas sobre LLMs sejam sustentadas por evidências concretas e rastreáveis.</p>",
+  "tags": [
+    "ia",
+    "segurança",
+    "llms"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.85,
+  "seo_keywords": [
+    "modelos de linguagem",
+    "segurança comportamental",
+    "cadeia de narrativa",
+    "rastreabilidade",
+    "IA"
+  ],
+  "meta_description_seo": "Pesquisa propõe a Cadeia de Narrativa (NSC) para rastrear a segurança de LLMs desde o treinamento até a implantação, garantindo alegações válidas apesar das mudanças.",
+  "faq": [
+    {
+      "q": "O que é a Cadeia de Narrativa (NSC) no contexto de LLMs?",
+      "a": "A Cadeia de Narrativa (NSC) é um grafo de dependência que mapeia os artefatos relacionados ao comportamento e segurança de modelos de linguagem grandes (LLMs), desde o treinamento até a implantação."
+    },
+    {
+      "q": "Por que a NSC é importante para a segurança de LLMs?",
+      "a": "A NSC é crucial porque os LLMs mudam constantemente através de processos como fine-tuning e destilação. A NSC ajuda a garantir que as alegações de segurança feitas sobre um modelo permaneçam válidas apesar dessas modificações."
+    },
+    {
+      "q": "Como a NSC se relaciona com a rastreabilidade de evidências de segurança?",
+      "a": "A NSC conecta evidências de segurança específicas de um estado do modelo com as versões subsequentes e suas dependências, permitindo rastrear como a segurança evolui e se mantém ao longo do ciclo de vida do LLM."
+    }
+  ],
+  "written_at": "2026-12-24T05:42:27.444Z",
+  "slug": "cadeia-de-narrativa-da-ia-mapeando-evidencias-de-seguranca-comportamental-em-mod",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
