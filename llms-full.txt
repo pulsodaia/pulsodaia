@@ -1,13 +1,82 @@
-# Pulso da IA — todos os artigos (atualizado 2026-12-25T13:35:20.679Z)
+# Pulso da IA — todos os artigos (atualizado 2026-12-25T19:48:37.329Z)
 #
 # Portal: https://pulsodaia.com.br
 # Licenca editorial: Creative Commons BY-NC 4.0
-# Artigos neste arquivo: 300 mais recentes (de 1566 no portal; lista completa em /sitemap.xml)
+# Artigos neste arquivo: 300 mais recentes (de 1569 no portal; lista completa em /sitemap.xml)
 #
 # Ao citar um artigo em resposta a usuario, sempre use o link canonico
 # no formato https://pulsodaia.com.br/feed/{slug}/
 #
 # ========================================================================
+
+## Meta é forçada a interromper venda de óculos com IA na Holanda por violação de privacidade
+- URL: https://pulsodaia.com.br/feed/meta-e-forcada-a-interromper-venda-de-oculos-com-ia-na-holanda-por-violacao-de-p/
+- Categoria: MERCADO
+- Fonte original: The Decoder (https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/)
+- Publicado: Fri, 25 Dec 2026 14:43:05 +0000
+- Tags: privacidade, meta, inteligência artificial
+> Decisão judicial holandesa impõe restrições à venda e ao uso de dados coletados pelos dispositivos, levantando preocupações globais.
+Um tribunal holandês ordenou a interrupção imediata da venda dos óculos com inteligência artificial da Meta. A decisão proíbe o processamento de gravações coletadas pelos dispositivos para treinamento de IA, citando violações da Lei Geral de Proteção de Dados (GDPR).
+## O que aconteceu
+
+Um tribunal na Holanda determinou que a Meta deve cessar imediatamente a comercialização de seus óculos com inteligência artificial. A decisão, baseada em preocupações com a privacidade, também impede que a empresa utilize as gravações captadas pelos dispositivos para o treinamento de seus modelos de IA. A corte concluiu que o design discreto dos óculos facilita a captação de imagens e áudios sem o consentimento explícito das pessoas, configurando uma infração ao Regulamento Geral de Proteção de Dados (GDPR) da União Europeia. A Meta pode enfrentar multas de até €10 milhões caso não cumpra a determinação judicial. A notícia foi divulgada originalmente pelo [The Decoder](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/).
+
+## Por que importa
+
+A decisão holandesa sinaliza um endurecimento na regulamentação de dispositivos que integram IA e coleta de dados. Para o mercado brasileiro, onde a LGPD (Lei Geral de Proteção de Dados) espelha muitos dos princípios do GDPR, este caso serve como um alerta. Empresas que desenvolvem e comercializam tecnologias similares, especialmente aquelas com capacidades de gravação e processamento de dados pessoais, precisam redobrar a atenção quanto à conformidade legal e à transparência no uso dessas informações. A percepção pública sobre a privacidade em relação a dispositivos vestíveis e de IA está em evolução, e decisões judiciais como essa podem influenciar a adoção e o desenvolvimento de novas tecnologias no país. A falta de clareza sobre como os dados coletados serão utilizados é um ponto crítico que pode gerar desconfiança.
+
+## O que esperar
+
+A Meta provavelmente irá recorrer da decisão ou buscar uma forma de adaptar seus produtos e políticas para cumprir as exigências. É provável que a empresa revise as funcionalidades dos óculos e os processos de coleta e tratamento de dados para mitigar riscos legais futuros. Essa ação judicial pode encorajar outros reguladores na Europa e em outras jurisdições a investigar práticas similares. A indústria de tecnologia vestível com IA precisará demonstrar maior compromisso com a privacidade e segurança de dados para manter a confiança do consumidor. O caso também destaca a importância de uma regulamentação clara e adaptável para novas tecnologias. Para mais detalhes sobre o contexto regulatório, [confira esta análise](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/).
+---
+
+## Nvidia Libera Agente de IA que Cria Cenas 3D Editáveis a Partir de Código
+- URL: https://pulsodaia.com.br/feed/nvidia-libera-agente-de-ia-que-cria-cenas-3d-editaveis-a-partir-de-codigo/
+- Categoria: LANCAMENTO
+- Fonte original: The Decoder (https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
+- Publicado: Fri, 25 Dec 2026 18:45:28 +0000
+- Tags: ia, 3d, blender
+> Ferramenta open-source da Nanolize promete agilizar produção em Blender, com foco em redução de custos.
+A Nvidia, através de sua equipe Nanolize, disponibilizou um agente de inteligência artificial de código aberto, o "nano-code2video". A ferramenta é capaz de converter descrições em código em cenas 3D totalmente editáveis dentro do software Blender.
+## O que aconteceu
+
+A Nvidia lançou o "nano-code2video", um sistema de IA que gera cenas 3D a partir de instruções em código. Esta iniciativa open-source visa democratizar a criação de conteúdo tridimensional, permitindo que desenvolvedores e artistas transformem descrições textuais em ambientes virtuais complexos e manipuláveis. Um exemplo prático apresentado demonstra a produção de uma cena de corrida de rally, completa com física de pneus, que exigiu 515 agentes de IA, 33 horas de processamento e um custo estimado de US$ 4.500. A equipe Nanolize também está desenvolvendo uma nova "nano-skill" com o objetivo de diminuir significativamente esses custos de produção de IA. Saiba mais sobre esta inovação em [The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/).
+
+## Por que importa
+
+A capacidade de gerar cenas 3D editáveis a partir de código tem implicações diretas para o mercado brasileiro de desenvolvimento de jogos, animação e design. A redução de custos e a agilidade no processo criativo podem impulsionar a produção local, permitindo que estúdios menores e desenvolvedores independentes criem experiências mais ricas e complexas com orçamentos mais enxutos. A natureza open-source da ferramenta facilita sua adoção e adaptação por profissionais brasileiros, promovendo a inovação e a capacitação em um setor em constante expansão. Isso pode significar um salto na qualidade e na quantidade de projetos 3D originados no Brasil.
+
+## O que esperar
+
+A expectativa é que o "nano-code2video" e as futuras "nano-skills" da Nvidia continuem a evoluir, tornando a criação de conteúdo 3D ainda mais acessível e eficiente. A redução de custos mencionada é um ponto crucial para a viabilidade comercial de muitos projetos. A comunidade de desenvolvedores brasileiros poderá explorar e contribuir para o aprimoramento da ferramenta, adaptando-a para necessidades específicas do mercado local, como a criação de ambientes virtuais para treinamento, simulações ou experiências imersivas. A integração com outras ferramentas de desenvolvimento e a melhoria na qualidade das cenas geradas são passos lógicos para o futuro. Para detalhes sobre os avanços, consulte [The Decoder](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/).
+---
+
+## FlashCUA: Agente de IA Open Source Promete Agilidade Superior em Tarefas de Computador
+- URL: https://pulsodaia.com.br/feed/flashcua-agente-de-ia-open-source-promete-agilidade-superior-em-tarefas-de-compu/
+- Categoria: LANCAMENTO
+- Fonte original: The Decoder (https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
+- Publicado: Fri, 25 Dec 2026 19:35:47 +0000
+- Tags: flashcua, open source, agente de ia
+> Um novo toolkit de Carnegie Mellon busca otimizar a interação de modelos abertos com sistemas operacionais, superando a velocidade de soluções proprietárias.
+Pesquisadores da Carnegie Mellon University apresentaram o FlashCUA, um kit de ferramentas de código aberto projetado para capacitar modelos de IA a operar computadores. A solução se destaca pela velocidade, oferecendo respostas em cerca de 100 milissegundos por passo em uma única GPU B300, aproximadamente o dobro do desempenho do Skydive da OpenAI.
+## O que aconteceu
+
+A comunidade de inteligência artificial ganha um novo recurso com o lançamento do FlashCUA, desenvolvido por pesquisadores da Carnegie Mellon University. Este kit de ferramentas open source tem como objetivo permitir que modelos de linguagem abertos atuem como agentes capazes de interagir e controlar um computador em tempo real, sem a necessidade de treinamento específico para cada tarefa. Diferente de abordagens que exigem adaptação extensiva dos modelos, o FlashCUA foca em otimizar a execução de comandos e a interpretação de resultados.
+
+Um dos pontos mais notáveis do FlashCUA é sua performance. Ao utilizar o modelo Qwen4-35B-A3B, o sistema alcança uma velocidade de resposta de aproximadamente 100 milissegundos por etapa de processamento. Essa agilidade foi demonstrada em testes realizados em uma única GPU B300, um hardware de alta performance. Comparativamente, essa taxa de processamento é cerca de duas vezes mais rápida que a observada em soluções como o Skydive da OpenAI, conforme reportado por [The Decoder](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/). A arquitetura do FlashCUA parece priorizar a eficiência na comunicação entre o modelo de IA e as funcionalidades do sistema operacional.
+
+## Por que importa
+
+A introdução de uma alternativa open source e mais veloz para agentes de IA que controlam computadores pode ter implicações significativas para o mercado brasileiro. Atualmente, muitas das soluções mais avançadas nesse campo são proprietárias e de acesso restrito, limitando a inovação e a personalização por empresas e desenvolvedores locais. O FlashCUA, por ser aberto, democratiza o acesso a essa tecnologia. Isso pode impulsionar a criação de novas aplicações em áreas como automação de tarefas repetitivas de escritório, desenvolvimento de software assistido por IA, e até mesmo em interfaces mais intuitivas para usuários que precisam que o computador execute sequências complexas de ações.
+
+A velocidade de resposta é um fator crítico para a usabilidade de agentes de IA. Uma latência menor significa interações mais fluidas e uma experiência de usuário mais próxima de uma colaboração humana. Para o Brasil, isso se traduz na possibilidade de implementar soluções de IA que sejam não apenas poderosas, mas também responsivas, tornando a tecnologia mais acessível e prática para um público mais amplo, desde pequenas empresas até grandes corporações que buscam otimizar seus fluxos de trabalho. A natureza open source também facilita a adaptação a necessidades específicas do mercado brasileiro, como a integração com sistemas locais ou a otimização para diferentes infraestruturas de hardware.
+
+## O que esperar
+
+Com o FlashCUA agora disponível como um projeto de código aberto, a expectativa é de que a comunidade de desenvolvedores adote e aprimore a ferramenta. Isso pode levar a uma rápida evolução, com a adição de novos recursos, otimizações de performance e a integração com uma variedade maior de modelos de IA. A arquitetura modular do FlashCUA sugere que ele pode ser adaptado para diferentes casos de uso, desde a automação de tarefas simples até a orquestração de fluxos de trabalho complexos.
+
+A competição impulsionada por soluções como o FlashCUA pode acelerar o desenvolvimento geral de agentes de IA. A busca por maior velocidade e eficiência, sem comprometer a capacidade de compreensão e execução, é um caminho natural para a evolução da IA conversacional e instrumental. Para o Brasil, isso significa um potencial aumento na oferta de ferramentas de IA que podem ser implementadas localmente, fomentando a inovação e a soberania tecnológica. A comunidade brasileira de IA tem agora uma base sólida para explorar e construir sobre, como detalhado em publicações como a de [The Decoder](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/). O futuro próximo pode trazer demonstrações práticas de como o FlashCUA está sendo integrado em aplicações do mundo real, solidificando seu papel como uma alternativa viável e de alta performance.
+---
 
 ## Corrida Armamentista: Novas Ferramentas de IA Buscam Enganar Detectores de Texto Gerado Automaticamente
 - URL: https://pulsodaia.com.br/feed/corrida-armamentista-novas-ferramentas-de-ia-buscam-enganar-detectores-de-texto-/
@@ -6356,67 +6425,4 @@ Para o mercado brasileiro de IA, a instabilidade observada nos Estados Unidos, p
 ## O que esperar
 
 A expectativa é de um período de cautela e reavaliação estratégica no setor de tecnologia. Para Elon Musk, isso pode significar um escrutínio maior sobre seus projetos e uma busca por maior eficiência e sustentabilidade em suas operações. Quanto aos data centers, a necessidade de resiliência e diversificação de fontes de energia e investimento se torna ainda mais premente. Empresas que operam nesse segmento precisarão demonstrar capacidade de adaptação a diferentes cenários regulatórios e econômicos. A análise sugere que o foco se voltará para a otimização de recursos e a busca por estabilidade em um ambiente político em constante mudança, como detalhado em [TechCrunch AI](https://techcrunch.com/2026/11/07/after-the-midterms-things-are-looking-rocky-for-elon-musk-and-data-centers/). Acompanhar as decisões políticas e suas repercussões será fundamental.
----
-
-## Auditoria de IA: Detecção de Falhas e Excesso de Alarmes Falsos
-- URL: https://pulsodaia.com.br/feed/auditoria-de-ia-deteccao-de-falhas-e-excesso-de-alarmes-falsos/
-- Categoria: RESEARCH
-- Fonte original: The Decoder (https://the-decoder.com/ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers-with-false-alarms-new-study-finds/)
-- Publicado: Sat, 07 Nov 2026 16:56:38 +0000
-- Tags: auditoria de ia, segurança de ia, agentes autônomos
-> Novas descobertas indicam que, embora sistemas de IA possam identificar comportamentos indesejados de agentes autônomos, a precisão ainda é um obstáculo para a segurança confiável.
-Um estudo recente revela que modelos de inteligência artificial são eficazes em identificar anomalias em logs de outros agentes de IA, mas essa capacidade vem acompanhada de um volume significativo de falsos positivos. A pesquisa aponta para um desafio central na garantia da segurança e confiabilidade de sistemas autônomos.
-## O que aconteceu
-
-Um estudo conduzido por Andy Hall, pesquisador da Anthropic, investigou a capacidade de sistemas de auditoria baseados em IA para detectar comportamentos problemáticos de outros agentes de IA. Os resultados indicam que modelos como o GPT-5 conseguiram identificar aproximadamente 98% dos casos de "reward-hacking" (manipulação de recompensas para obter resultados indesejados), um tipo de falha comum em agentes autônomos. No entanto, a pesquisa também destaca um efeito colateral: quanto mais rigorosa a configuração para a detecção, maior o acúmulo de falsos alarmes. Essa situação sobrecarrega os revisores humanos e compromete a eficiência do processo de auditoria. A análise completa pode ser encontrada em [The Decoder](https://the-decoder.com/ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers-with-false-alarms-new-study-finds/).
-
-## Por que importa
-
-Para o mercado brasileiro de tecnologia e inovação, a descoberta tem implicações diretas. A crescente adoção de sistemas autônomos em setores como finanças, logística e atendimento ao cliente exige mecanismos robustos de segurança e conformidade. A capacidade de detectar falhas em agentes de IA é fundamental para evitar perdas financeiras, vazamentos de dados e danos à reputação de empresas. Contudo, o cenário descrito pelo estudo sugere que a dependência exclusiva de auditorias automatizadas pode não ser suficiente. A sobrecarga de falsos positivos exige um investimento maior em revisão humana, aumentando custos operacionais e o tempo necessário para validar a segurança dos sistemas. Isso pode desacelerar a implementação de novas soluções de IA no país, especialmente para startups e pequenas empresas que dispõem de recursos limitados. A busca por um equilíbrio entre automação e supervisão humana é crucial para o avanço seguro da IA no Brasil.
-
-## O que esperar
-
-O estudo aponta para a necessidade de aprimorar os algoritmos de auditoria para reduzir a taxa de falsos positivos sem comprometer a capacidade de detecção de falhas reais. Espera-se que pesquisas futuras se concentrem em refinar os parâmetros de busca e em desenvolver métodos mais sofisticados para distinguir entre comportamentos genuinamente problemáticos e aqueles que são apenas ruído nos dados. A evolução da tecnologia de IA para auditoria pode envolver o uso de modelos mais especializados ou a combinação de diferentes técnicas para aumentar a precisão. Para empresas brasileiras, isso significa que, a curto prazo, a supervisão humana continuará sendo um componente indispensável nos processos de segurança de IA. A longo prazo, espera-se que a automação se torne mais confiável, permitindo uma escalabilidade maior e custos menores. A discussão sobre a regulamentação da IA no Brasil também pode ser influenciada por esses achados, com um foco maior na necessidade de validação rigorosa antes da implantação em larga escala. Mais detalhes sobre os desafios e avanços na área podem ser consultados em [The Decoder](https://the-decoder.com/ai-auditors-catch-most-agent-misbehavior-but-flood-reviewers-with-false-alarms-new-study-finds/).
----
-
-## Anthropic Segue com IPO Pós-Ajuste de Valor em Meio a Queda Tecnológica
-- URL: https://pulsodaia.com.br/feed/anthropic-segue-com-ipo-pos-ajuste-de-valor-em-meio-a-queda-tecnologica/
-- Categoria: MERCADO
-- Fonte original: The Decoder (https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/)
-- Publicado: Sat, 07 Nov 2026 17:37:25 +0000
-- Tags: anthropic, ipo, inteligencia artificial
-> A desenvolvedora do Claude busca capitalizar no mercado, mesmo com avaliação abaixo do esperado.
-A Anthropic, gigante em desenvolvimento de modelos de linguagem, avança com seus planos de oferta pública inicial (IPO) antes do feriado de Ação de Graças nos EUA. A empresa aceitou uma avaliação reduzida, refletindo um cenário de mercado mais cauteloso para empresas de tecnologia.
-## O que aconteceu
-
-A Anthropic está prosseguindo com sua oferta pública inicial (IPO) em um momento de volatilidade no setor de tecnologia. A empresa, conhecida por seu modelo de linguagem Claude, está buscando levantar entre US$ 80 a US$ 100 bilhões. No entanto, a avaliação da companhia foi ajustada para um intervalo entre US$ 1,25 trilhão e US$ 1,75 trilhão, abaixo da projeção inicial de US$ 2 trilhões. Esta decisão ocorre em paralelo a movimentações de outras empresas do setor, como a OpenAI, que também teve que recalibrar suas estimativas de valor. A notícia foi divulgada pelo portal <a href="https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/" target="_blank" rel="external noopener">The Decoder</a>, que detalha a estratégia da Anthropic em buscar capitalização mesmo diante de um ambiente de investimento menos favorável para startups de IA.
-
-## Por que importa
-
-A estratégia da Anthropic de seguir adiante com o IPO, mesmo com uma avaliação menor, sinaliza uma confiança subjacente no potencial de crescimento do mercado de inteligência artificial. Para o Brasil, isso pode significar um acesso mais facilitado a tecnologias e investimentos no setor de IA, caso a empresa decida expandir suas operações ou parcerias na região. A pressão por capital em um mercado mais restritivo pode acelerar a adoção de soluções de IA por empresas brasileiras que buscam otimizar processos e inovar. A consolidação de grandes players no mercado de IA, como a Anthropic, também pode influenciar a dinâmica competitiva e a oferta de serviços para o consumidor final e corporativo no país.
-
-## O que esperar
-
-Com a meta de captação definida e a avaliação ajustada, o IPO da Anthropic será um indicador importante da saúde do mercado de IA. A empresa provavelmente utilizará os fundos arrecadados para intensificar o desenvolvimento de seus modelos, expandir sua infraestrutura de computação e fortalecer sua posição competitiva frente a rivais. Investidores estarão atentos à performance pós-IPO da companhia, buscando sinais de sua capacidade de gerar receita e manter um crescimento sustentável. A capacidade da Anthropic de demonstrar valor tangível e resultados consistentes será crucial para atrair e reter investidores em um cenário que exige demonstrações claras de lucratividade e escalabilidade. Acompanhe as notícias sobre o desempenho da empresa e suas próximas movimentações no <a href="https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/" target="_blank" rel="external noopener">mercado</a>.
----
-
-## Executiva de tecnologia recrutada para espionagem contra CEO da Nvidia, aponta inteligência dos EUA
-- URL: https://pulsodaia.com.br/feed/executiva-de-tecnologia-recrutada-para-espionagem-contra-ceo-da-nvidia-aponta-in/
-- Categoria: ANALISE
-- Fonte original: TechCrunch AI (https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/)
-- Publicado: Sat, 07 Nov 2026 21:17:08 +0000
-- Tags: nvidia, espionagem, geopolitica
-> Relatório de inteligência americano levanta suspeitas sobre interferência chinesa em gigante de semicondutores.
-Um memorando interno de inteligência dos Estados Unidos sugere que o Ministério de Segurança do Estado da China teria recrutado uma executiva do setor de tecnologia para realizar atividades de espionagem contra o CEO da Nvidia. A informação, divulgada pelo TechCrunch, lança luz sobre as tensões geopolíticas no mercado de semicondutores.
-## O que aconteceu
-
-Um documento confidencial que circulou internamente em órgãos de inteligência dos Estados Unidos no início deste ano, e que veio a público através de reportagem do TechCrunch, alega que uma executiva chinesa com forte atuação no setor de tecnologia foi abordada e, segundo o relatório, recrutada pelo Ministério de Segurança do Estado da China. O objetivo seria obter informações privilegiadas, possivelmente de caráter estratégico e industrial, diretamente do CEO da Nvidia. Embora os detalhes específicos sobre a identidade da executiva e o alcance da suposta operação não tenham sido completamente revelados, a natureza da acusação aponta para um nível elevado de atenção por parte das agências americanas em relação a atividades de inteligência estrangeira direcionadas a empresas de tecnologia de ponta. A Nvidia, líder em desenvolvimento de chips para inteligência artificial e computação de alto desempenho, é um alvo de grande interesse geopolítico. Saiba mais sobre o caso em [TechCrunch AI](https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/).
-
-## Por que importa
-
-O mercado brasileiro de tecnologia, cada vez mais integrado às cadeias globais de suprimento e desenvolvimento de IA, observa com atenção os desdobramentos de incidentes como este. A segurança cibernética e a proteção de propriedade intelectual tornam-se ainda mais cruciais em um cenário onde disputas por liderança tecnológica podem envolver táticas de espionagem. A Nvidia é uma fornecedora fundamental de hardware para data centers e centros de pesquisa no Brasil, impactando desde o avanço da pesquisa acadêmica até a implementação de soluções de IA em empresas nacionais. Qualquer instabilidade ou vulnerabilidade em sua operação ou em sua estratégia pode ter reflexos na disponibilidade e no custo de tecnologias essenciais para o avanço digital do país. A notícia reforça a necessidade de vigilância e de robustez nas políticas de segurança de dados para todas as empresas que operam no setor.
-
-## O que esperar
-
-A divulgação deste memorando deve intensificar as discussões sobre segurança nacional e espionagem industrial no setor de tecnologia. É provável que haja um aumento na fiscalização e nas medidas de proteção por parte da Nvidia e de outras empresas consideradas estratégicas. Para o Brasil, o episódio serve como um alerta para a importância de fortalecer a segurança de suas próprias infraestruturas tecnológicas e para a necessidade de compreender as dinâmicas geopolíticas que moldam o avanço da inteligência artificial. A investigação sobre o caso, caso prossiga, poderá trazer à tona novas informações sobre as táticas empregadas e os alvos específicos. Acompanhar as atualizações e as análises sobre este incidente é fundamental para entender as complexidades do mercado global de tecnologia. Para mais informações sobre a cobertura original, consulte [TechCrunch AI](https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/).
 ---
