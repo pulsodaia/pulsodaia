@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:49:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:38:47 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>Modelos de IA Médica "Nano": Eficiência e Precisão em Foco</title>
+      <link>https://pulsodaia.com.br/feed/modelos-de-ia-medica-nano-eficiencia-e-precisao-em-foco/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/modelos-de-ia-medica-nano-eficiencia-e-precisao-em-foco/</guid>
+      <pubDate>Fri, 25 Dec 2026 05:31:21 GMT</pubDate>
+      <description>Pesquisa aponta caminho para modelos de linguagem menores e mais eficazes no setor de saúde brasileiro.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.39824">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>Pesquisa de Alinhamento de IA Automatizada: Uma Nova Abordagem</title>
+      <link>https://pulsodaia.com.br/feed/pesquisa-de-alinhamento-de-ia-automatizada-uma-nova-abordagem/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/pesquisa-de-alinhamento-de-ia-automatizada-uma-nova-abordagem/</guid>
+      <pubDate>Fri, 25 Dec 2026 05:31:11 GMT</pubDate>
+      <description>A busca por segurança em sistemas de IA avança com a ideia de delegar o próprio alinhamento para outras IAs.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.39815">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>IA pode "ler" DNA e proteinas pelos pesos de modelos de linguagem</title>
+      <link>https://pulsodaia.com.br/feed/ia-pode-ler-dna-e-proteinas-pelos-pesos-de-modelos-de-linguagem/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-pode-ler-dna-e-proteinas-pelos-pesos-de-modelos-de-linguagem/</guid>
+      <pubDate>Fri, 25 Dec 2026 05:31:02 GMT</pubDate>
+      <description>Pesquisadores descobrem que LLMs podem decifrar informações biológicas complexas apenas com seus parâmetros internos.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.39780">ArXiv cs.AI</source>
+    </item>
     <item>
       <title>Cadeia de Narrativa da IA: Mapeando Evidências de Segurança Comportamental em Modelos de Linguagem</title>
       <link>https://pulsodaia.com.br/feed/cadeia-de-narrativa-da-ia-mapeando-evidencias-de-seguranca-comportamental-em-mod/</link>
@@ -430,33 +457,6 @@
       <description>Novos adaptadores LoRA prometem eficiência em diferentes níveis de raciocínio para modelos Qwen4, impactando o desenvolvimento de aplicações de IA no Brasil.</description>
       <category>LANCAMENTO</category>
       <source url="https://huggingface.co/blog/qwen4-harness-adapters">Hugging Face</source>
-    </item>
-    <item>
-      <title>Controle de Modelos de Linguagem Falha Sob Amostragem Repetida, Aponta Estudo</title>
-      <link>https://pulsodaia.com.br/feed/controle-de-modelos-de-linguagem-falha-sob-amostragem-repetida-aponta-estudo/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/controle-de-modelos-de-linguagem-falha-sob-amostragem-repetida-aponta-estudo/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:23:30 GMT</pubDate>
-      <description>Novas pesquisas revelam fragilidades em métodos de "activation steering" que podem comprometer a confiabilidade em escala.</description>
-      <category>RESEARCH</category>
-      <source url="https://arxiv.org/abs/2612.27282">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>IA Afina Detecção de Relatórios Duplicados em Farmacovigilância Global</title>
-      <link>https://pulsodaia.com.br/feed/ia-afina-deteccao-de-relatorios-duplicados-em-farmacovigilancia-global/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-afina-deteccao-de-relatorios-duplicados-em-farmacovigilancia-global/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:23:19 GMT</pubDate>
-      <description>Novo método usa probabilidade para aumentar precisão na identificação de dados repetidos em bancos globais de eventos adversos.</description>
-      <category>RESEARCH</category>
-      <source url="https://arxiv.org/abs/2612.27260">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>NVIDIA Nemotron 3.5: A Língua do Prompt Afeta a Transcrição em Árabe</title>
-      <link>https://pulsodaia.com.br/feed/nvidia-nemotron-3-5-a-lingua-do-prompt-afeta-a-transcricao-em-arabe/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/nvidia-nemotron-3-5-a-lingua-do-prompt-afeta-a-transcricao-em-arabe/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:23:06 GMT</pubDate>
-      <description>O modelo de reconhecimento de fala da NVIDIA demonstra a sensibilidade do processamento de linguagem natural à variação linguística.</description>
-      <category>ANALISE</category>
-      <source url="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face</source>
     </item>
   </channel>
 </rss>
