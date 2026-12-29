@@ -1,0 +1,51 @@
+{
+  "id": "oai:arXiv.org:2612.41482v1",
+  "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+  "url": "https://arxiv.org/abs/2612.41482",
+  "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B",
+  "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "ReBound Otimiza Mamba: Menos Custo Computacional, Performance Preservada",
+  "subtitle": "Pesquisa propõe método para acelerar processamento em modelos de linguagem Mamba, com potencial impacto na eficiência de aplicações de IA no Brasil.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "Um novo método de poda chamado ReBound promete reduzir significativamente o custo computacional do processo de preenchimento (prefill) em modelos de linguagem Mamba. A técnica, descrita em um artigo recente no arXiv, busca otimizar a eficiência sem comprometer a precisão.",
+  "body_markdown": "## O que aconteceu\n\nPesquisadores apresentaram o ReBound, uma abordagem de treinamento livre para otimizar o preenchimento de prompts em modelos Mamba. A arquitetura Mamba, conhecida por sua eficiência em decodificação autorregressiva, ainda enfrenta um gargalo no prefill, onde cada token de prompt é processado em todas as camadas. O ReBound aborda essa questão executando a camada Mamba selecionada em seu comprimento total e, em seguida, removendo representações de fronteira de baixo impacto antes de passá-las para as camadas subsequentes. A métrica de pontuação para essa poda considera a média de canais, a energia de atualização seletiva e a proximidade com a leitura autorregressiva final. Uma etapa de calibração via KL sweep é empregada para selecionar a camada mais precoce que pode ser podada sem impacto comportamental significativo. Os resultados preliminares indicam que, com uma redução de 10% nos FLOPs em um modelo Mamba-1 2.8B, o ReBound alcança 68.0% de precisão na avaliação lm-evaluation-harness, uma queda de apenas 0.62 pontos em relação à linha de base. Além disso, a perplexidade na continuação de texto no WikiText-103 aumentou apenas 0.61%. A pesquisa completa, disponível em [arXiv:2612.41482](https://arxiv.org/abs/2612.41482), detalha a metodologia e os experimentos.\n\n## Por que importa\n\nA otimização do processamento em modelos de linguagem é um fator crucial para a adoção e escalabilidade de soluções de IA no Brasil. Reduzir o custo computacional, como proposto pelo ReBound, pode tornar modelos mais complexos e poderosos acessíveis a um número maior de empresas e desenvolvedores. Isso se traduz em aplicações mais rápidas e econômicas em áreas como processamento de linguagem natural, análise de dados e geração de conteúdo. A capacidade de processar prompts de forma mais eficiente pode acelerar o desenvolvimento de chatbots mais responsivos, sistemas de recomendação aprimorados e ferramentas de análise de texto mais ágeis, impactando diretamente a competitividade do mercado brasileiro de tecnologia. A abordagem de treinamento livre também simplifica a implementação, exigindo menos recursos de ajuste fino.\n\n## O que esperar\n\nA pesquisa sugere um caminho promissor para tornar os modelos Mamba ainda mais eficientes. A capacidade de reduzir o uso de recursos computacionais sem perdas significativas de desempenho abre portas para a implantação em dispositivos com menor capacidade de processamento ou para a redução de custos operacionais em larga escala. Espera-se que trabalhos futuros explorem a aplicação do ReBound em modelos Mamba maiores e em diferentes tarefas de linguagem natural. A comunidade de pesquisa em IA no Brasil pode se beneficiar diretamente dessas otimizações, acelerando a experimentação e a criação de novas aplicações. A validação em benchmarks adicionais e a exploração de cenários de uso mais amplos são os próximos passos lógicos. Para mais detalhes técnicos e resultados, consulte o artigo original em [arXiv:2612.41482](https://arxiv.org/abs/2612.41482).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Pesquisadores apresentaram o ReBound, uma abordagem de treinamento livre para otimizar o preenchimento de prompts em modelos Mamba. A arquitetura Mamba, conhecida por sua eficiência em decodificação autorregressiva, ainda enfrenta um gargalo no prefill, onde cada token de prompt é processado em todas as camadas. O ReBound aborda essa questão executando a camada Mamba selecionada em seu comprimento total e, em seguida, removendo representações de fronteira de baixo impacto antes de passá-las para as camadas subsequentes. A métrica de pontuação para essa poda considera a média de canais, a energia de atualização seletiva e a proximidade com a leitura autorregressiva final. Uma etapa de calibração via KL sweep é empregada para selecionar a camada mais precoce que pode ser podada sem impacto comportamental significativo. Os resultados preliminares indicam que, com uma redução de 10% nos FLOPs em um modelo Mamba-1 2.8B, o ReBound alcança 68.0% de precisão na avaliação lm-evaluation-harness, uma queda de apenas 0.62 pontos em relação à linha de base. Além disso, a perplexidade na continuação de texto no WikiText-103 aumentou apenas 0.61%. A pesquisa completa, disponível em <a href=\"https://arxiv.org/abs/2612.41482\" target=\"_blank\" rel=\"external noopener\">arXiv:2612.41482</a>, detalha a metodologia e os experimentos.</p>\n\n<h2>Por que importa</h2>\n\n<p>A otimização do processamento em modelos de linguagem é um fator crucial para a adoção e escalabilidade de soluções de IA no Brasil. Reduzir o custo computacional, como proposto pelo ReBound, pode tornar modelos mais complexos e poderosos acessíveis a um número maior de empresas e desenvolvedores. Isso se traduz em aplicações mais rápidas e econômicas em áreas como processamento de linguagem natural, análise de dados e geração de conteúdo. A capacidade de processar prompts de forma mais eficiente pode acelerar o desenvolvimento de chatbots mais responsivos, sistemas de recomendação aprimorados e ferramentas de análise de texto mais ágeis, impactando diretamente a competitividade do mercado brasileiro de tecnologia. A abordagem de treinamento livre também simplifica a implementação, exigindo menos recursos de ajuste fino.</p>\n\n<h2>O que esperar</h2>\n\n<p>A pesquisa sugere um caminho promissor para tornar os modelos Mamba ainda mais eficientes. A capacidade de reduzir o uso de recursos computacionais sem perdas significativas de desempenho abre portas para a implantação em dispositivos com menor capacidade de processamento ou para a redução de custos operacionais em larga escala. Espera-se que trabalhos futuros explorem a aplicação do ReBound em modelos Mamba maiores e em diferentes tarefas de linguagem natural. A comunidade de pesquisa em IA no Brasil pode se beneficiar diretamente dessas otimizações, acelerando a experimentação e a criação de novas aplicações. A validação em benchmarks adicionais e a exploração de cenários de uso mais amplos são os próximos passos lógicos. Para mais detalhes técnicos e resultados, consulte o artigo original em <a href=\"https://arxiv.org/abs/2612.41482\" target=\"_blank\" rel=\"external noopener\">arXiv:2612.41482</a>.</p>",
+  "tags": [
+    "mamba",
+    "otimizacao",
+    "eficiencia"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.85,
+  "seo_keywords": [
+    "Mamba",
+    "prefill",
+    "poda",
+    "otimizacao computacional",
+    "modelos de linguagem",
+    "IA"
+  ],
+  "meta_description_seo": "ReBound otimiza modelos Mamba com poda eficiente, reduzindo custo computacional sem perda de performance. Pesquisa promissora para IA.",
+  "faq": [
+    {
+      "q": "O que o método ReBound faz nos modelos Mamba?",
+      "a": "O ReBound otimiza o processo de preenchimento (prefill) em modelos Mamba, removendo partes de baixo impacto nas camadas intermediárias para reduzir o processamento computacional."
+    },
+    {
+      "q": "Qual o impacto do ReBound na performance dos modelos?",
+      "a": "Segundo a pesquisa, o ReBound mantém a precisão dos modelos, com uma queda mínima na avaliação lm-evaluation-harness e um aumento insignificante na perplexidade de continuação de texto."
+    },
+    {
+      "q": "Essa otimização é aplicável a outros modelos de IA?",
+      "a": "O ReBound foi especificamente desenvolvido para a arquitetura Mamba. Sua aplicação direta em outras arquiteturas pode exigir adaptações significativas."
+    }
+  ],
+  "written_at": "2026-12-29T17:49:44.240Z",
+  "slug": "rebound-otimiza-mamba-menos-custo-computacional-performance-preservada",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}
