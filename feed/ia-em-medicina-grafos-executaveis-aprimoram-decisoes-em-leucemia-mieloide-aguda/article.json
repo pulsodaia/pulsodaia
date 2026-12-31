@@ -1,0 +1,51 @@
+{
+  "id": "oai:arXiv.org:2612.47207v1",
+  "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+  "url": "https://arxiv.org/abs/2612.47207",
+  "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented ",
+  "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "source_id": "arxiv-cs-ai",
+  "source_name": "ArXiv cs.AI",
+  "category": "research",
+  "source_type": "research-direto",
+  "headline": "IA em Medicina: Grafos Executáveis Aprimoram Decisões em Leucemia Mieloide Aguda",
+  "subtitle": "Pesquisa aponta para um caminho mais preciso na aplicação do conhecimento médico por modelos de linguagem.",
+  "eyebrow_category": "RESEARCH",
+  "lead": "Um estudo no arXiv propõe o uso de grafos executáveis para melhorar a capacidade de modelos de linguagem grandes (LLMs) em traduzir conhecimento clínico em avaliações e recomendações de tratamento específicas para casos de Leucemia Mieloide Aguda (LMA). A abordagem busca aumentar a fidelidade entre o conhecimento absorvido e a ação clínica.",
+  "body_markdown": "## O que aconteceu\n\nPesquisadores apresentaram um novo benchmark, o AMLbench, com 165 questões baseadas em diretrizes clínicas, e uma ferramenta chamada Guideline2Action. Esta ferramenta separa as informações clínicas, regras de decisão e ações, permitindo a criação de grafos executáveis. Sete modelos de linguagem foram testados em cinco fluxos de trabalho diferentes, incluindo abordagens com geração aumentada por recuperação (RAG) e duas condições que utilizavam a ferramenta Guideline2Action. A avaliação focou em separar a pontuação em nível de alegação, analisando conhecimento, avaliação clínica, manejo e segurança. Análises faseadas compararam as saídas geradas pelos modelos com as anotações de especialistas. Este trabalho, publicado no [arXiv](https://arxiv.org/abs/2612.47207), demonstra que a estrutura de grafos executáveis pode ser crucial para a precisão em domínios complexos como a medicina.\n\n## Por que importa\n\nA aplicação da inteligência artificial na área da saúde no Brasil, assim como globalmente, enfrenta o desafio de garantir que os modelos não apenas processem grandes volumes de dados, mas também apliquem esse conhecimento de forma clinicamente relevante e segura. A LMA, por exemplo, exige decisões rápidas e precisas baseadas em diretrizes médicas complexas. A capacidade de um LLM de interpretar um caso específico e sugerir o melhor curso de ação, considerando todas as nuances, é fundamental. A metodologia proposta, ao estruturar o conhecimento médico em grafos executáveis, promete reduzir a ambiguidade e os erros de interpretação, aumentando a confiança na tomada de decisão clínica assistida por IA. Para o cenário brasileiro, isso pode significar um avanço na democratização do acesso a diagnósticos e tratamentos mais precisos, especialmente em regiões com menor disponibilidade de especialistas.\n\n## O que esperar\n\nA pesquisa sugere que a incorporação de estruturas de conhecimento mais explícitas e executáveis, como os grafos propostos, é um caminho promissor para aprimorar o desempenho de LLMs em tarefas médicas. A expectativa é que futuras investigações explorem a escalabilidade dessa abordagem para outras especialidades médicas e a integração mais profunda com sistemas de prontuário eletrônico. A validação clínica em larga escala e a adaptação regulatória serão passos essenciais para a adoção dessas ferramentas em hospitais e clínicas. Os resultados indicam que a combinação de LLMs com raciocínio baseado em regras e conhecimento estruturado pode ser mais eficaz do que o uso isolado de modelos puramente probabilísticos. Você pode conferir mais detalhes sobre a metodologia e os resultados no [estudo original](https://arxiv.org/abs/2612.47207).",
+  "body_html": "<h2>O que aconteceu</h2>\n\n<p>Pesquisadores apresentaram um novo benchmark, o AMLbench, com 165 questões baseadas em diretrizes clínicas, e uma ferramenta chamada Guideline2Action. Esta ferramenta separa as informações clínicas, regras de decisão e ações, permitindo a criação de grafos executáveis. Sete modelos de linguagem foram testados em cinco fluxos de trabalho diferentes, incluindo abordagens com geração aumentada por recuperação (RAG) e duas condições que utilizavam a ferramenta Guideline2Action. A avaliação focou em separar a pontuação em nível de alegação, analisando conhecimento, avaliação clínica, manejo e segurança. Análises faseadas compararam as saídas geradas pelos modelos com as anotações de especialistas. Este trabalho, publicado no <a href=\"https://arxiv.org/abs/2612.47207\" target=\"_blank\" rel=\"external noopener\">arXiv</a>, demonstra que a estrutura de grafos executáveis pode ser crucial para a precisão em domínios complexos como a medicina.</p>\n\n<h2>Por que importa</h2>\n\n<p>A aplicação da inteligência artificial na área da saúde no Brasil, assim como globalmente, enfrenta o desafio de garantir que os modelos não apenas processem grandes volumes de dados, mas também apliquem esse conhecimento de forma clinicamente relevante e segura. A LMA, por exemplo, exige decisões rápidas e precisas baseadas em diretrizes médicas complexas. A capacidade de um LLM de interpretar um caso específico e sugerir o melhor curso de ação, considerando todas as nuances, é fundamental. A metodologia proposta, ao estruturar o conhecimento médico em grafos executáveis, promete reduzir a ambiguidade e os erros de interpretação, aumentando a confiança na tomada de decisão clínica assistida por IA. Para o cenário brasileiro, isso pode significar um avanço na democratização do acesso a diagnósticos e tratamentos mais precisos, especialmente em regiões com menor disponibilidade de especialistas.</p>\n\n<h2>O que esperar</h2>\n\n<p>A pesquisa sugere que a incorporação de estruturas de conhecimento mais explícitas e executáveis, como os grafos propostos, é um caminho promissor para aprimorar o desempenho de LLMs em tarefas médicas. A expectativa é que futuras investigações explorem a escalabilidade dessa abordagem para outras especialidades médicas e a integração mais profunda com sistemas de prontuário eletrônico. A validação clínica em larga escala e a adaptação regulatória serão passos essenciais para a adoção dessas ferramentas em hospitais e clínicas. Os resultados indicam que a combinação de LLMs com raciocínio baseado em regras e conhecimento estruturado pode ser mais eficaz do que o uso isolado de modelos puramente probabilísticos. Você pode conferir mais detalhes sobre a metodologia e os resultados no <a href=\"https://arxiv.org/abs/2612.47207\" target=\"_blank\" rel=\"external noopener\">estudo original</a>.</p>",
+  "tags": [
+    "ia na medicina",
+    "leucemia mieloide aguda",
+    "modelos de linguagem"
+  ],
+  "read_time_min": 3,
+  "quality_score": 0.85,
+  "seo_keywords": [
+    "inteligência artificial",
+    "saúde",
+    "modelos de linguagem grandes",
+    "LMA",
+    "grafos executáveis",
+    "pesquisa médica"
+  ],
+  "meta_description_seo": "IA em Medicina: Grafos executáveis aprimoram a tomada de decisão de LLMs em Leucemia Mieloide Aguda, segundo estudo no arXiv.",
+  "faq": [
+    {
+      "q": "Como a IA pode ajudar na decisão de tratamento para Leucemia Mieloide Aguda?",
+      "a": "Modelos de linguagem grandes, quando combinados com grafos executáveis que representam diretrizes clínicas, podem traduzir conhecimento médico em recomendações de tratamento mais precisas e específicas para cada paciente."
+    },
+    {
+      "q": "O que são grafos executáveis neste contexto?",
+      "a": "São estruturas que representam o conhecimento médico de forma organizada, separando achados clínicos, regras de decisão e ações, permitindo que a IA siga um raciocínio lógico para chegar a uma conclusão."
+    },
+    {
+      "q": "Qual o benefício de usar essa abordagem em relação a modelos de IA tradicionais?",
+      "a": "A estrutura de grafos executáveis aumenta a fidelidade entre o conhecimento absorvido pela IA e a aplicação prática, reduzindo a probabilidade de erros de interpretação e aumentando a confiabilidade das recomendações clínicas."
+    }
+  ],
+  "written_at": "2026-12-31T12:03:43.236Z",
+  "slug": "ia-em-medicina-grafos-executaveis-aprimoram-decisoes-em-leucemia-mieloide-aguda",
+  "hero_image": "hero.png",
+  "hero_source_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+}

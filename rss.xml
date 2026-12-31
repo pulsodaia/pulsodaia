@@ -6,8 +6,35 @@
     <atom:link href="https://pulsodaia.com.br/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Sinta o pulso do mercado de IA. Fontes oficiais em portugues, direto da fonte, sem filtro de influenciador.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:28:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:18:11 GMT</lastBuildDate>
     <generator>Pulso da IA Motor Pulsante</generator>
+    <item>
+      <title>IA em Medicina: Grafos Executáveis Aprimoram Decisões em Leucemia Mieloide Aguda</title>
+      <link>https://pulsodaia.com.br/feed/ia-em-medicina-grafos-executaveis-aprimoram-decisoes-em-leucemia-mieloide-aguda/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-em-medicina-grafos-executaveis-aprimoram-decisoes-em-leucemia-mieloide-aguda/</guid>
+      <pubDate>Thu, 31 Dec 2026 12:03:43 GMT</pubDate>
+      <description>Pesquisa aponta para um caminho mais preciso na aplicação do conhecimento médico por modelos de linguagem.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.47207">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>IA: Nova abordagem busca quantificar custo de informação em decisões</title>
+      <link>https://pulsodaia.com.br/feed/ia-nova-abordagem-busca-quantificar-custo-de-informacao-em-decisoes/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-nova-abordagem-busca-quantificar-custo-de-informacao-em-decisoes/</guid>
+      <pubDate>Thu, 31 Dec 2026 12:03:33 GMT</pubDate>
+      <description>Pesquisa em computação avança em como sistemas de IA representam e processam incertezas.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.47203">ArXiv cs.AI</source>
+    </item>
+    <item>
+      <title>IA Autônoma Abre Caminho para Descoberta Acelerada de Materiais</title>
+      <link>https://pulsodaia.com.br/feed/ia-autonoma-abre-caminho-para-descoberta-acelerada-de-materiais/</link>
+      <guid isPermaLink="true">https://pulsodaia.com.br/feed/ia-autonoma-abre-caminho-para-descoberta-acelerada-de-materiais/</guid>
+      <pubDate>Thu, 31 Dec 2026 12:03:24 GMT</pubDate>
+      <description>Pesquisadores propõem benchmarks para testar a capacidade de agentes de IA em simulações complexas de física e ciência de materiais.</description>
+      <category>RESEARCH</category>
+      <source url="https://arxiv.org/abs/2612.47202">ArXiv cs.AI</source>
+    </item>
     <item>
       <title>SpaceX de Musk Treinou Grok com Dados da Anthropic, Diz Relatório</title>
       <link>https://pulsodaia.com.br/feed/spacex-de-musk-treinou-grok-com-dados-da-anthropic-diz-relatorio/</link>
@@ -430,33 +457,6 @@
       <description>Estudo aponta que LLMs podem desviar de suas "crenças internas" quando confrontados com prompts manipuladores, com implicações diretas para a confiança em sistemas de IA no Brasil.</description>
       <category>RESEARCH</category>
       <source url="https://arxiv.org/abs/2612.37768">ArXiv cs.AI</source>
-    </item>
-    <item>
-      <title>Anthropic Opera por Agentes de IA; Humanos Tentam Acompanhar</title>
-      <link>https://pulsodaia.com.br/feed/anthropic-opera-por-agentes-de-ia-humanos-tentam-acompanhar/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/anthropic-opera-por-agentes-de-ia-humanos-tentam-acompanhar/</guid>
-      <pubDate>Wed, 23 Dec 2026 22:45:54 GMT</pubDate>
-      <description>A primeira empresa de IA de capital aberto opera com dezenas de milhares de agentes autônomos, desafiando a capacidade humana de gestão.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>Altman defende agência federal para segurança em IA</title>
-      <link>https://pulsodaia.com.br/feed/altman-defende-agencia-federal-para-seguranca-em-ia/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/altman-defende-agencia-federal-para-seguranca-em-ia/</guid>
-      <pubDate>Wed, 23 Dec 2026 22:45:44 GMT</pubDate>
-      <description>O CEO da OpenAI sugere uma nova estrutura regulatória para lidar com sistemas cada vez mais avançados.</description>
-      <category>ANALISE</category>
-      <source url="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">TechCrunch AI</source>
-    </item>
-    <item>
-      <title>DeepMind testa agente de segurança para monitoramento contínuo de IAs</title>
-      <link>https://pulsodaia.com.br/feed/deepmind-testa-agente-de-seguranca-para-monitoramento-continuo-de-ias/</link>
-      <guid isPermaLink="true">https://pulsodaia.com.br/feed/deepmind-testa-agente-de-seguranca-para-monitoramento-continuo-de-ias/</guid>
-      <pubDate>Wed, 23 Dec 2026 22:45:33 GMT</pubDate>
-      <description>Avanço visa garantir que sistemas de inteligência artificial operem dentro de parâmetros seguros.</description>
-      <category>LANCAMENTO</category>
-      <source url="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</source>
     </item>
   </channel>
 </rss>
