@@ -1,6 +1,64 @@
 {
-  "generated_at": "2027-01-01T09:33:20.799Z",
+  "generated_at": "2027-01-01T23:28:21.268Z",
   "articles": [
+    {
+      "slug": "anthropic-expoe-vazamento-de-dados-de-conversas-e-localizacao-do-claude",
+      "headline": "Anthropic expõe vazamento de dados de conversas e localização do Claude",
+      "subtitle": "Empresa admite envio indevido de informações para plataforma antifraude por mais de dois anos.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "category": "mercado",
+      "tags": [
+        "anthropic",
+        "claude",
+        "vazamento de dados"
+      ],
+      "read_time_min": 3,
+      "published_at": "2027-01-01T11:56:47-05:00",
+      "written_at": "2027-01-01T23:28:21.169Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
+    {
+      "slug": "plaud-confirma-vazamento-de-dados-gravacoes-e-transcricoes-de-conversas-podem-te",
+      "headline": "Plaud confirma vazamento de dados: gravações e transcrições de conversas podem ter sido expostas",
+      "subtitle": "O incidente levanta preocupações sobre a segurança de dados em dispositivos de gravação com IA.",
+      "eyebrow_category": "ANALISE",
+      "source_name": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "category": "mercado",
+      "tags": [
+        "vazamento de dados",
+        "ia",
+        "privacidade",
+        "segurança"
+      ],
+      "read_time_min": 3,
+      "published_at": "2027-01-01T16:08:31-05:00",
+      "written_at": "2027-01-01T23:28:11.931Z",
+      "quality_score": 0.8,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "modelcontext-protocol-atualiza-ferramentas-essenciais-para-desenvolvedores-de-ia",
+      "headline": "ModelContext Protocol Atualiza Ferramentas Essenciais para Desenvolvedores de IA",
+      "subtitle": "Nova versão do framework MCP Server traz melhorias em componentes chave para a construção de aplicações de inteligência artificial.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "MCP Spec",
+      "source_url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+      "category": "claude-code",
+      "tags": [
+        "mcp",
+        "modelcontext protocol",
+        "ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "2027-01-01T21:21:39Z",
+      "written_at": "2027-01-01T23:28:01.891Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.jpg"
+    },
     {
       "slug": "ia-novo-estudo-aborda-como-modelos-lembram-informacoes-passadas",
       "headline": "IA: Novo estudo aborda como modelos lembram informações passadas",
