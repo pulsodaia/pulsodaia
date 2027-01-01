@@ -1,6 +1,65 @@
 {
-  "generated_at": "2027-01-01T01:19:03.062Z",
+  "generated_at": "2027-01-01T09:33:20.799Z",
   "articles": [
+    {
+      "slug": "ia-novo-estudo-aborda-como-modelos-lembram-informacoes-passadas",
+      "headline": "IA: Novo estudo aborda como modelos lembram informações passadas",
+      "subtitle": "Pesquisa acadêmica investiga a capacidade de modelos de linguagem em reter e acessar dados fornecidos em conversas anteriores.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.49257",
+      "category": "research",
+      "tags": [
+        "memoria de ia",
+        "modelos de linguagem",
+        "pesquisa em ia"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "written_at": "2027-01-01T09:33:20.651Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "banco-de-dados-para-conformidade-de-agentes-de-ia-seguranca-e-auditoria-sob-nova",
+      "headline": "Banco de Dados para Conformidade de Agentes de IA: Segurança e Auditoria sob Novas Leis",
+      "subtitle": "Uma nova solução de banco de dados busca garantir que agentes de IA operem em conformidade com regulamentações rigorosas na Europa e em outras jurisdições.",
+      "eyebrow_category": "LANCAMENTO",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.49247",
+      "category": "research",
+      "tags": [
+        "ia",
+        "conformidade",
+        "privacidade",
+        "gdpr",
+        "eu ai act"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "written_at": "2027-01-01T09:33:10.850Z",
+      "quality_score": 0.85,
+      "hero_image": "hero.png"
+    },
+    {
+      "slug": "slmcoach-otimiza-inferencia-de-modelos-de-linguagem-pequenos-com-cache-inteligen",
+      "headline": "SLMCoach Otimiza Inferência de Modelos de Linguagem Pequenos com Cache Inteligente",
+      "subtitle": "Nova abordagem busca reduzir gargalos de memória e latência em dispositivos com recursos limitados.",
+      "eyebrow_category": "RESEARCH",
+      "source_name": "ArXiv cs.AI",
+      "source_url": "https://arxiv.org/abs/2612.49216",
+      "category": "research",
+      "tags": [
+        "slm",
+        "inferencia",
+        "caching"
+      ],
+      "read_time_min": 3,
+      "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "written_at": "2027-01-01T09:32:59.952Z",
+      "quality_score": 0.88,
+      "hero_image": "hero.png"
+    },
     {
       "slug": "matematica-e-o-novo-codigo-ia-resolve-hipotese-de-riemann-e-gera-crise-de-propos",
       "headline": "Matemática é o Novo Código: IA Resolve Hipótese de Riemann e Gera Crise de Propósito",
